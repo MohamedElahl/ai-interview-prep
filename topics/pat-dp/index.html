@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: dynamic programming: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Dynamic programming solves a problem from the answers to smaller versions of itself and stores each answer so it is computed once. It applies when two things…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-dp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: dynamic programming">
+<meta property="og:description" content="Dynamic programming solves a problem from the answers to smaller versions of itself and stores each answer so it is computed once. It applies when two things…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-dp/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-dp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: dynamic programming: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-dp";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: dynamic programming","description":"Dynamic programming solves a problem from the answers to smaller versions of itself and stores each answer so it is computed once. It applies when two things…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-dp/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: dynamic programming</h1>
+<p class="lead">Dynamic programming solves a problem from the answers to smaller versions of itself and stores each answer so it is computed once. It applies when two things are true:</p>
+<p><a class="btn primary big" href="../../#/topic/pat-dp">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognising a DP problem <span class="muted small">· 10 steps</span></li><li>Building a DP solution in four steps <span class="muted small">· 10 steps</span></li><li>A worked problem traced by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Grids: paths and costs <span class="muted small">· 7 steps</span></li><li>Two strings: longest common subsequence <span class="muted small">· 7 steps</span></li><li>Choices with a capacity: 0/1 knapsack <span class="muted small">· 7 steps</span></li><li>Mock interview: houses in a circle <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is dynamic programming and how do you know a problem needs it? <span class="lv lv-easy">Easy</span></li><li>Walk me through how you would solve the minimum number of coins problem. <span class="lv lv-medium">Medium</span></li><li>Explain top-down memoisation versus bottom-up tabulation and when you prefer each. <span class="lv lv-medium">Medium</span></li><li>How would you make a longest increasing subsequence solution faster than O(n squared)? <span class="lv lv-hard">Hard</span></li><li>Explain how to count the ways to climb n stairs taking 1 or 2 steps at a time. <span class="lv lv-easy">Easy</span></li><li>Solve house robber on a street: no two adjacent houses may both be robbed. <span class="lv lv-easy">Easy</span></li><li>Walk me through computing the edit distance between two words. <span class="lv lv-medium">Medium</span></li><li>Count the paths from the top-left to the bottom-right of a grid with obstacles, moving only right or down. <span class="lv lv-medium">Medium</span></li><li>Explain the 0/1 knapsack DP and why the one-dimensional version loops over capacity backwards. <span class="lv lv-hard">Hard</span></li><li>Given a string and a dictionary, decide whether the string can be split into dictionary words. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-dp">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Spell checkers, diff tools and DNA alignment compute edit distance or longest common subsequence with a table, so two long texts are compared without trying every alignment</li><li>Resource planning such as budget allocation, cutting stock or choosing ads for a fixed space is a knapsack-style table that finds the best total value under a limit</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p><strong>Dynamic programming</strong> solves a problem from the answers to smaller versions of itself and <strong>stores each answer</strong> so it is computed once. It applies when two things are true:</p>
+<ul><li><strong>Overlapping subproblems:</strong> a plain recursion asks the same smaller question many times. Naive fib(5) computes fib(2) three times and fib(1) five times; fib(40) makes over 300 million calls.</li><li><strong>Optimal substructure:</strong> the best answer is built from best answers to the smaller questions.</li></ul>
+<p>Typical wording: &quot;number of ways&quot;, &quot;minimum cost&quot;, &quot;maximum value&quot;, &quot;longest&quot;, &quot;can it be done&quot;. Greedy is tempting for these, but often wrong: with coins [1, 3, 4] and amount 6, largest-first takes 4 + 1 + 1, while 3 + 3 uses two coins. DP tries every choice at every step but reuses results, so it stays polynomial.</p>
+<h2>Four steps</h2>
+<ol><li><strong>State:</strong> say in words what <code>dp[i]</code> (or <code>dp[i][j]</code>) means.</li><li><strong>Transition:</strong> how a state follows from smaller states.</li><li><strong>Base cases</strong> and the fill order.</li><li><strong>Answer:</strong> which cell, or the best over all cells.</li></ol>
+<p>Cost = number of states × work per state. Edit distance: n × m states, O(1) each. Coin change: amount × number of coins.</p>
+<h2>Top-down and bottom-up</h2>
+<pre><code>from functools import lru_cache
+@lru_cache(maxsize=None)
+def ways(n):                      # top-down
+    if n &lt;= 1:
+        return 1
+    return ways(n - 1) + ways(n - 2)
+
+def ways_bottom_up(n):            # bottom-up, O(1) space
+    a, b = 1, 1
+    for _ in range(n - 1):
+        a, b = b, a + b
+    return b</code></pre>
+<p>Top-down is closest to the recurrence and computes only the states it needs. Bottom-up avoids Python’s recursion limit and makes it easy to keep only the last row.</p>
+<h2>Worked example 1: fewest coins</h2>
+<p>Coins [1, 3, 4], amount 6. <code>best[a] = min(best[a − c] + 1)</code> over coins c ≤ a, with <code>best[0] = 0</code>.</p>
+<table><tr><th>a</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>best</td><td>0</td><td>1</td><td>2</td><td>1</td><td>1</td><td>2</td><td>2</td></tr></table>
+<p>best[6] = best[3] + 1 = 2 (3 + 3). Greedy would have said 3. The table has 7 states with 3 options each.</p>
+<h2>Worked example 2: counting coin combinations</h2>
+<p>Coins [1, 2, 5], amount 5, <code>ways[0] = 1</code>, coin loop <strong>outside</strong>:</p>
+<table><tr><th>After coin</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td></tr><tr><td>5</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td><td>4</td></tr></table>
+<p>Four combinations. With the loops swapped, the same code counts ordered sequences and gives 9.</p>
+<h2>Worked example 3: longest increasing subsequence</h2>
+<p><code>[3, 1, 4, 1, 5, 9, 2, 6]</code>, <code>dp[i]</code> = longest increasing subsequence ending at i: [1, 1, 2, 1, 3, 4, 2, 4]. The answer is the <strong>maximum</strong>, 4 (3, 4, 5, 9). This is O(n²); keeping the smallest tail for each length and binary searching gives O(n log n).</p>
+<h2>Common shapes</h2>
+<table><tr><th>Shape</th><th>State</th><th>Example</th></tr><tr><td>Line</td><td>dp[i] over a prefix</td><td>stairs, house robber, decode ways, word break</td></tr><tr><td>Grid</td><td>dp[r][c]</td><td>unique paths, minimum path sum</td></tr><tr><td>Two strings</td><td>dp[i][j] over two prefixes</td><td>LCS, edit distance</td></tr><tr><td>Interval</td><td>dp[i][j] over s[i..j]</td><td>longest palindromic subsequence</td></tr><tr><td>Capacity</td><td>dp[c]</td><td>0/1 knapsack, coin change, subset sum</td></tr></table>
+<h2>Complexity</h2>
+<table><tr><th>Problem</th><th>Time</th><th>Space</th></tr><tr><td>Stairs, house robber</td><td>O(n)</td><td>O(1)</td></tr><tr><td>Coin change</td><td>O(amount × coins)</td><td>O(amount)</td></tr><tr><td>LCS, edit distance</td><td>O(n · m)</td><td>O(min(n, m)) with two rows</td></tr><tr><td>0/1 knapsack</td><td>O(n · W)</td><td>O(W)</td></tr><tr><td>LIS</td><td>O(n²), or O(n log n)</td><td>O(n)</td></tr></table>
+<h2>Common mistakes</h2>
+<ul><li><strong>No clear state:</strong> if you cannot say what dp[i] means in one sentence, the transition will be wrong.</li><li><strong>Wrong base case,</strong> such as ways[0] = 0, which zeroes every count.</li><li><strong>Returning dp[−1] when the answer is the maximum over all i</strong> (LIS).</li><li><strong>Loop order:</strong> for combinations the coin loop goes outside; for 0/1 knapsack the capacity loop runs downwards.</li><li><strong>Infinity leaking out:</strong> return −1 when best[amount] is still infinite.</li><li><strong>Deep recursion</strong> in a memoised solution on n = 100,000: switch to bottom-up.</li></ul>
+<h2>How to talk about it</h2>
+<p>Start with the brute-force recursion and point out the repeated calls. Define the state in words, give the transition and base cases, estimate states × work, then say whether you would write it top-down or bottom-up and how to cut the memory to one or two rows.</p>
+<h2>Check yourself</h2>
+<ul><li>What two properties make DP applicable? <em>Overlapping subproblems and optimal substructure.</em></li><li>Why does the 0/1 knapsack loop capacity downwards? <em>So each item is counted at most once.</em></li><li>How many ways are there to climb 5 steps taking 1, 2 or 3 at a time? <em>13.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-dp">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

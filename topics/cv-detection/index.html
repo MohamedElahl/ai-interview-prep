@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Object detection and segmentation: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Detection and segmentation are the core of most applied vision jobs. Expect to code IoU or NMS on a whiteboard, to explain how mAP is built from precision…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/cv-detection/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Object detection and segmentation">
+<meta property="og:description" content="Detection and segmentation are the core of most applied vision jobs. Expect to code IoU or NMS on a whiteboard, to explain how mAP is built from precision…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/cv-detection/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-cv-detection.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Object detection and segmentation: Topic · Computer vision and NLP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/cv-detection";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Object detection and segmentation","description":"Detection and segmentation are the core of most applied vision jobs. Expect to code IoU or NMS on a whiteboard, to explain how mAP is built from precision…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/cv-detection/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Computer vision and NLP</p>
+<h1>Object detection and segmentation</h1>
+<p class="lead">Detection and segmentation are the core of most applied vision jobs. Expect to code IoU or NMS on a whiteboard, to explain how mAP is built from precision and recall, and to reason about what to do when a detector fails in the field. Most mistakes in real projects are not in the network but in box formats, thresholds and evaluation, so interviewers probe those.</p>
+<p><a class="btn primary big" href="../../#/topic/cv-detection">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Boxes and overlap <span class="muted small">· 10 steps</span></li><li>How detectors work <span class="muted small">· 10 steps</span></li><li>Measuring detectors and segmentation <span class="muted small">· 10 steps</span></li><li>Detection in the real world: interview level <span class="muted small">· 11 steps</span></li><li>Grids, loss functions and decoding <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: counting free parking bays <span class="muted small">· 11 steps</span></li><li>Interview drill: detection <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How does YOLO detect objects, and how is it evaluated? <span class="lv lv-medium">Medium</span></li><li>Your detector works in the lab but fails in the field. What do you check? <span class="lv lv-hard">Hard</span></li><li>Explain how you would evaluate a segmentation model. <span class="lv lv-medium">Medium</span></li><li>What is IoU and how is it used in detection? <span class="lv lv-easy">Easy</span></li><li>What is the difference between image classification, object detection, semantic segmentation and instance segmentation? <span class="lv lv-easy">Easy</span></li><li>What do precision, recall and average precision mean for a detector? <span class="lv lv-easy">Easy</span></li><li>Compare one-stage and two-stage detectors, and anchor-based and anchor-free approaches. <span class="lv lv-medium">Medium</span></li><li>How do you improve detection of small objects and handle heavy class imbalance? <span class="lv lv-medium">Medium</span></li><li>Design the perception model for a camera-based safety feature. How do you set thresholds, handle false negatives and meet latency? <span class="lv lv-hard">Hard</span></li><li>Your labelled detection data seems noisy. How do you find and fix label problems, and how do you decide what to label next? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=cv-detection">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/object-detector">Real-time object detector</a></li><li><a href="../../#/project/segmentation">Semantic segmentation with U-Net</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Detection and segmentation are the core of most applied vision jobs. Expect to code IoU or NMS on a whiteboard, to explain how mAP is built from precision and recall, and to reason about what to do when a detector fails in the field. Most mistakes in real projects are not in the network but in box formats, thresholds and evaluation, so interviewers probe those.</p>
+<h2>Tasks and boxes</h2>
+<p><strong>Classification</strong> gives one label per image. <strong>Detection</strong> gives a box, a class and a confidence score for every object. <strong>Semantic segmentation</strong> gives a class per pixel, <strong>instance segmentation</strong> a separate mask per object, and <strong>panoptic</strong> segmentation both. A box is four numbers, either corners <code>[x1, y1, x2, y2]</code> or centre <code>[cx, cy, w, h]</code>; mixing the two, or using normalised labels as pixels, is a classic silent bug.</p>
+<h2>Intersection over union</h2>
+<p>IoU is the overlap area divided by the union area. It decides whether a prediction matches a ground-truth box, usually at IoU ≥ 0.5.</p>
+<p>Drag the dashed box and watch the IoU change.</p>
+<h3>Worked example: IoU</h3>
+<p>Ground truth A = [2, 2, 6, 6] and prediction B = [4, 3, 8, 7]. Both have area 16. The overlap runs from x = 4 to 6 (2 wide) and y = 3 to 6 (3 high), so the intersection is 6 and the union 16 + 16 − 6 = 26. IoU = 6 / 26 ≈ <strong>0.23</strong>, a false positive at the 0.5 threshold. Always clamp negative widths and heights to zero; otherwise two distant boxes can produce a positive &quot;overlap&quot;.</p>
+<h2>How detectors work</h2>
+<ul><li><strong>Two-stage (Faster R-CNN):</strong> propose regions, then classify and refine each. Accurate, slower.</li><li><strong>One-stage (YOLO, SSD, RetinaNet):</strong> predict boxes and classes on a grid in one pass. Real-time.</li><li><strong>Transformer-based (DETR):</strong> set prediction matched one-to-one to the ground truth, with no NMS.</li></ul>
+<p>A modern one-stage detector has a <strong>backbone</strong> (features), a <strong>neck</strong> (combines scales, so small objects use high-resolution maps) and a <strong>head</strong> (boxes, objectness, classes). A head with stride <code>s</code> on an <code>n</code>-pixel image has <code>n / s</code> cells per side; for a 640 input with strides 8, 16 and 32 that is 6,400 + 1,600 + 400 = 8,400 cells, almost all of them background. <strong>Focal loss</strong> multiplies the cross-entropy by <code>(1 − p)^γ</code>, so an easy background cell with p = 0.99 is weighted by 0.0001 while a hard example with p = 0.3 keeps about half its loss. Box losses such as <strong>GIoU</strong> and <strong>CIoU</strong> still give a gradient when boxes do not overlap, unlike plain IoU.</p>
+<h2>Non-maximum suppression</h2>
+<p>A detector fires several boxes per object. NMS sorts them by score, keeps the best, removes boxes whose IoU with it exceeds a threshold and repeats. With threshold 0.5, two boxes shifted by one pixel from a 10 × 10 box (IoU 0.82) are removed and a distant box survives. NMS normally runs <strong>per class</strong>; in crowds it can delete real neighbours, which <strong>soft-NMS</strong> softens by lowering scores instead of deleting.</p>
+<h2>Metrics</h2>
+<p>For one class, sort detections by confidence, mark each true or false positive, and trace <strong>precision</strong> (correct / predicted) against <strong>recall</strong> (found / real). <strong>AP</strong> is the area under that curve after taking, at each recall, the best precision at that recall or higher. <strong>mAP</strong> averages over classes; <strong>mAP@0.5:0.95</strong> also averages over IoU thresholds, so it punishes loose boxes.</p>
+<h3>Worked example: AP from five detections</h3>
+<p>Three objects; ranked detections are TP, TP, FP, TP, FP. Precision runs 1, 1, 0.67, 0.75, 0.6 and recall 1/3, 2/3, 2/3, 1, 1. The interpolated curve is 1.0 up to recall 2/3 and 0.75 from 2/3 to 1, so AP = 2/3 × 1 + 1/3 × 0.75 ≈ <strong>0.92</strong>. The final false positive cost nothing because all objects were already found. Compute mAP with a very low confidence threshold (about 0.001); cutting at 0.5 truncates the curve and lowers the score.</p>
+<h2>Segmentation</h2>
+<p>U-Net, DeepLab and Mask R-CNN are the standard models. Metrics are per-class IoU and the <strong>Dice</strong> coefficient, <code>2 × overlap / (|A| + |B|)</code>, related by Dice = 2 IoU / (1 + IoU). Pixel accuracy is misleading when a small object sits on a large background.</p>
+<h2>In the field</h2>
+<p>Failures cluster in small or distant objects, occlusion, rare classes, label noise and domain shift such as night or rain. Overall numbers hide them: a recall of 0.85 on 2,000 pedestrians can be 0.92 by day and 0.64 at night. Break results down by size, class and condition, look at failure images, and fix data before changing the architecture. For small objects, keep pixels: cutting a 1920-pixel frame into tiles before resizing to 640 doubles an object’s size compared with resizing the whole frame. Split data by video or location, never by frame. For applications such as parking bays, measure the quantity users see (the free-bay count per condition) and smooth it over frames, and use bay <strong>coverage</strong> rather than IoU when the object is bigger than the region. For detection in 3D, see the point-cloud and BEV fusion topics, where boxes gain a height and a heading.</p>
+<h2>Common mistakes</h2>
+<ul><li>Mixing corner and centre formats, or not mapping letterboxed boxes back: with a 0.5 scale and 140 rows of padding, y = 200 in the input is y = 120 in the original.</li><li>Forgetting to clamp negative overlap in IoU.</li><li>Class-agnostic NMS deleting a person beside a bicycle, or per-class NMS keeping a &quot;car&quot; and a &quot;truck&quot; box on one vehicle.</li><li>Missing boxes in the labels, which teach the model to ignore real objects.</li><li>Judging by accuracy or one overall mAP instead of precision, recall and slices.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Boxes [0, 0, 4, 4] and [1, 1, 5, 5]: what is the IoU? <em>Overlap 9, union 23, so about 0.39.</em></li><li>What does raising the NMS IoU threshold from 0.5 to 0.9 do? <em>Fewer boxes are suppressed, so more duplicates survive.</em></li><li>mAP@0.5 is 0.80 but mAP@0.5:0.95 is 0.35. What does that mean? <em>Objects are found but boxes are loose; work on localisation.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/cv-detection">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

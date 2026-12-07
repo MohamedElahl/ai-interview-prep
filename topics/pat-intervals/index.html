@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: sorting, intervals and greedy: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="Interval problems look hard because every range seems to interact with every other. Sorting fixes that: once intervals are ordered by start (or by end), only…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-intervals/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: sorting, intervals and greedy">
+<meta property="og:description" content="Interval problems look hard because every range seems to interact with every other. Sorting fixes that: once intervals are ordered by start (or by end), only…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-intervals/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-intervals.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: sorting, intervals and greedy: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-intervals";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: sorting, intervals and greedy","description":"Interval problems look hard because every range seems to interact with every other. Sorting fixes that: once intervals are ordered by start (or by end), only…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-intervals/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: sorting, intervals and greedy</h1>
+<p class="lead">Interval problems look hard because every range seems to interact with every other. Sorting fixes that: once intervals are ordered by start (or by end), only neighbours can interact, and one pass finishes the job. Sorting costs O(n log n) and usually dominates.</p>
+<p><a class="btn primary big" href="../../#/topic/pat-intervals">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognise interval and greedy problems <span class="muted small">· 10 steps</span></li><li>The template, step by step <span class="muted small">· 10 steps</span></li><li>Worked problem: trace it by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Insert an interval <span class="muted small">· 7 steps</span></li><li>Sweep line with events <span class="muted small">· 7 steps</span></li><li>Why greedy works: the exchange argument <span class="muted small">· 7 steps</span></li><li>Mock interview: intersecting two schedules <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Walk me through merging overlapping intervals and give the complexity. <span class="lv lv-easy">Easy</span></li><li>How do you compute the minimum number of meeting rooms? Compare two approaches. <span class="lv lv-medium">Medium</span></li><li>Why does picking the interval that ends earliest give the maximum number of non-overlapping intervals? <span class="lv lv-medium">Medium</span></li><li>How do you decide between a greedy solution and dynamic programming, and how do you convince an interviewer that a greedy is correct? <span class="lv lv-hard">Hard</span></li><li>When do two intervals overlap, and how do you compute their intersection? <span class="lv lv-easy">Easy</span></li><li>How do you check whether a person can attend all of a list of meetings? <span class="lv lv-easy">Easy</span></li><li>Insert a new interval into a sorted list of non-overlapping intervals. <span class="lv lv-medium">Medium</span></li><li>What is the fewest number of arrows needed to burst a set of balloons given as intervals? <span class="lv lv-medium">Medium</span></li><li>Find the maximum number of intervals that overlap at any moment, for example peak concurrent calls in a day of logs. <span class="lv lv-hard">Hard</span></li><li>Find the minimum number of jumps to reach the end of an array where each value is the maximum jump length from that index. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-intervals">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Calendar and room-booking systems merge busy periods and count overlapping events to find free slots and the number of rooms needed</li><li>Job schedulers and CDNs use greedy rules such as earliest deadline first or longest-reach-first to pick the next task or edge server</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>Interval problems look hard because every range seems to interact with every other. <strong>Sorting</strong> fixes that: once intervals are ordered by start (or by end), only neighbours can interact, and one pass finishes the job. Sorting costs O(n log n) and usually dominates.</p>
+<p>Many interval problems are also <strong>greedy</strong>: at each step make the locally best choice and never undo it. Greedy is fast and short to code, but it is only correct when you can justify it, usually with an <strong>exchange argument</strong>: take any optimal answer, swap its first choice for the greedy choice, and show it stays valid and no worse. If you cannot, look for a counterexample, and fall back to dynamic programming if you find one (coins [1, 3, 4] for amount 6: greedy takes 4 + 1 + 1, the best is 3 + 3).</p>
+<p>Which sort order?</p>
+<ul><li><strong>By start</strong> to merge, insert, or check that meetings do not clash.</li><li><strong>By end</strong> to keep the most non-overlapping intervals, remove the fewest, or burst balloons with the fewest arrows: the earliest end leaves the most room for the rest.</li><li><strong>Starts and ends separately</strong>, or a heap of end times, or +1/−1 events, to count how many run at once (meeting rooms, peak load).</li></ul>
+<p>Always ask whether <strong>touching</strong> counts. Meetings [1, 5] and [5, 8] usually do not clash; closed ranges [1, 5] and [5, 8] share the point 5 when merging.</p>
+<h2>Template: merge</h2>
+<pre><code>out = []
+for start, end in sorted(intervals):
+    if out and start &lt;= out[-1][1]:
+        out[-1][1] = max(out[-1][1], end)   # max: the new one may be inside
+    else:
+        out.append([start, end])</code></pre>
+<h2>Template: keep the most non-overlapping</h2>
+<pre><code>kept, last_end = 0, float(&quot;-inf&quot;)
+for start, end in sorted(intervals, key=lambda iv: iv[1]):
+    if start &gt;= last_end:
+        kept += 1
+        last_end = end
+removed = len(intervals) - kept</code></pre>
+<h2>Worked example 1: merging</h2>
+<p><code>[[5, 7], [1, 4], [2, 3], [6, 9], [11, 12]]</code> sorted: [1, 4], [2, 3], [5, 7], [6, 9], [11, 12].</p>
+<table><tr><th>Interval</th><th>Overlaps last?</th><th>out after</th></tr><tr><td>[1, 4]</td><td>(empty)</td><td>[[1, 4]]</td></tr><tr><td>[2, 3]</td><td>yes</td><td>[[1, 4]]</td></tr><tr><td>[5, 7]</td><td>no</td><td>[[1, 4], [5, 7]]</td></tr><tr><td>[6, 9]</td><td>yes</td><td>[[1, 4], [5, 9]]</td></tr><tr><td>[11, 12]</td><td>no</td><td>[[1, 4], [5, 9], [11, 12]]</td></tr></table>
+<p>Without <code>max</code>, [2, 3] would shrink the first range to [1, 3].</p>
+<h2>Worked example 2: minimum meeting rooms</h2>
+<p>Meetings <code>[[1, 5], [2, 6], [4, 8], [6, 9], [8, 10]]</code>. Sorted starts [1, 2, 4, 6, 8], sorted ends [5, 6, 8, 9, 10], j points at the earliest end not yet used.</p>
+<table><tr><th>Start</th><th>ends[j]</th><th>Action</th><th>Rooms</th></tr><tr><td>1</td><td>5</td><td>new room</td><td>1</td></tr><tr><td>2</td><td>5</td><td>new room</td><td>2</td></tr><tr><td>4</td><td>5</td><td>new room</td><td>3</td></tr><tr><td>6</td><td>5</td><td>reuse, j = 1</td><td>3</td></tr><tr><td>8</td><td>6</td><td>reuse, j = 2</td><td>3</td></tr></table>
+<p>Answer <strong>3</strong>: between 4 and 5 three meetings run together.</p>
+<h2>Worked example 3: keep the most</h2>
+<p>Intervals [1, 4], [3, 5], [0, 6], [5, 7], [8, 9], [5, 9] sorted by end: take [1, 4] (end 4), skip [3, 5] and [0, 6], take [5, 7] (end 7), skip [5, 9], take [8, 9]. Kept <strong>3</strong>, so removing <strong>3</strong> is the minimum. Sorting by start would take [0, 6] first and keep only 2.</p>
+<h2>Complexity</h2>
+<table><tr><th>Problem</th><th>Time</th><th>Space</th></tr><tr><td>Merge, can-attend, keep-most, arrows</td><td>O(n log n)</td><td>O(n) for the output or sort</td></tr><tr><td>Insert into an already sorted list</td><td>O(n)</td><td>O(n)</td></tr><tr><td>Meeting rooms (two arrays, heap or events)</td><td>O(n log n)</td><td>O(n)</td></tr><tr><td>Intersect two sorted lists</td><td>O(m + n)</td><td>O(m + n) for the output</td></tr><tr><td>Jump game, gas station, partition labels</td><td>O(n)</td><td>O(1) or O(alphabet)</td></tr></table>
+<h2>Classic problem types</h2>
+<ul><li>Merge intervals, insert interval, interval list intersections.</li><li>Can attend all meetings, minimum meeting rooms, peak concurrency with a sweep line.</li><li>Non-overlapping intervals, minimum arrows, maximum number of events.</li><li>Assign cookies (sort both, give each child the smallest cookie that fits).</li><li>Greedy on arrays: jump game, gas station, partition labels, water the garden with the fewest taps.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>Wrong boundary:</strong> <code>&lt;</code> versus <code>&lt;=</code> decides whether touching intervals clash.</li><li><strong>Forgetting <code>max</code></strong> when merging, so a contained interval shrinks the range.</li><li><strong>Sorting by start</strong> when the greedy needs the earliest end.</li><li><strong>Wrong tie rule in a sweep:</strong> at equal times, process ends before starts if touching may share.</li><li><strong>Mutating the caller’s list</strong> by sorting it in place; use <code>sorted</code>.</li><li><strong>Trusting a greedy without a proof</strong> or a counterexample search.</li></ul>
+<h2>How to talk about it</h2>
+<p>Clarify the boundary rule, state the brute force (all pairs, O(n²)), say which order you sort by and why, code the single pass, and give the complexity. For a greedy, give the exchange argument in one sentence and, if you can, the counterexample that breaks the wrong order.</p>
+<h2>Check yourself</h2>
+<ul><li>Why does keeping the earliest-ending interval never hurt? <em>It leaves at least as much room as the first choice of any optimal answer, so it can replace it.</em></li><li>How many rooms do [[1, 3], [3, 5], [5, 7]] need if touching meetings may share? <em>One.</em></li><li>What is the overlap of [2, 6] and [4, 9]? <em>[4, 6].</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-intervals">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

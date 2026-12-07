@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Automotive sensors: camera, radar, lidar, ultrasonic: lessons and interview questions |…</title>
+<meta name="description" content="Automotive and robotics teams (driver assistance, parking, in-cabin) expect you to know what each sensor measures, the physics behind it, where it fails and…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/sensors/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Automotive sensors: camera, radar, lidar, ultrasonic">
+<meta property="og:description" content="Automotive and robotics teams (driver assistance, parking, in-cabin) expect you to know what each sensor measures, the physics behind it, where it fails and…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/sensors/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-sensors.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Automotive sensors: camera, radar, lidar, ultrasonic: Topic · Sensor fusion and perception">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/sensors";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Automotive sensors: camera, radar, lidar, ultrasonic","description":"Automotive and robotics teams (driver assistance, parking, in-cabin) expect you to know what each sensor measures, the physics behind it, where it fails and…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/sensors/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Sensor fusion and perception</p>
+<h1>Automotive sensors: camera, radar, lidar, ultrasonic</h1>
+<p class="lead">Automotive and robotics teams (driver assistance, parking, in-cabin) expect you to know what each sensor measures, the physics behind it, where it fails and why sensors are combined. Good answers carry numbers: how far, how fast, how fine. Most questions reduce to a few formulas you should be able to use without notes.</p>
+<p><a class="btn primary big" href="../../#/topic/sensors">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>3</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>The eyes and ears of a car <span class="muted small">· 10 steps</span></li><li>Measuring distance and speed <span class="muted small">· 10 steps</span></li><li>Strengths, weaknesses and weather <span class="muted small">· 10 steps</span></li><li>Signal chain and interview level <span class="muted small">· 11 steps</span></li><li>Beyond the basics: lidar, bandwidth and angle <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: automatic emergency braking <span class="muted small">· 12 steps</span></li><li>Interview drill: sensors <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Compare camera, radar, lidar and ultrasonic sensors for driver assistance. <span class="lv lv-easy">Easy</span></li><li>How does an FMCW radar measure range, velocity and angle? <span class="lv lv-medium">Medium</span></li><li>How would you detect that a radar is blocked by mud or ice? <span class="lv lv-hard">Hard</span></li><li>How does a lidar measure distance, and what do you get from it? <span class="lv lv-easy">Easy</span></li><li>Why are ultrasonic sensors used for parking but not for highway driving? <span class="lv lv-easy">Easy</span></li><li>What is the Doppler effect and how does a radar use it? <span class="lv lv-medium">Medium</span></li><li>How can a camera estimate the distance to the car ahead? <span class="lv lv-medium">Medium</span></li><li>What is a point cloud and how would you process lidar data for object detection? <span class="lv lv-medium">Medium</span></li><li>A radar reports a stationary object in the road that is not really there, for example under a bridge or because of multipath. How do you deal with ghost detections? <span class="lv lv-hard">Hard</span></li><li>How would you choose the sensor set for a highway driving assistant, and justify it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=sensors">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/sensor-fusion">Camera and lidar or radar fusion</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/sensors/">Sensor range and stopping distance</a></p>
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Automotive and robotics teams (driver assistance, parking, in-cabin) expect you to know what each sensor measures, the physics behind it, where it fails and why sensors are combined. Good answers carry numbers: how far, how fast, how fine. Most questions reduce to a few formulas you should be able to use without notes.</p>
+<h2>The four sensors</h2>
+<p>Each sensor rests on different physics. A <strong>camera</strong> is passive: it records light from the scene, so it sees colour and texture but no direct range, and it suffers at night, in glare and in fog. <strong>Radar</strong> sends radio waves around 77 GHz and measures range, radial speed and angle; it works in rain and fog but resolves angle poorly. <strong>Lidar</strong> times laser pulses to build a precise 3-D point cloud, at higher cost and with losses in heavy rain and fog. <strong>Ultrasonic</strong> sensors time pulses of sound; they are cheap and precise over a few metres, which is why they serve parking.</p>
+<table><tr><th>Sensor</th><th>Measures</th><th>Strong at</th><th>Weak at</th><th>Typical range</th></tr><tr><td>Camera</td><td>Colour image</td><td>Classification, lanes, signs, texture</td><td>Depth, night, glare, fog</td><td>Up to about 150 m</td></tr><tr><td>Radar</td><td>Range, radial speed, angle</td><td>Speed, bad weather, long range</td><td>Angular resolution, stationary clutter</td><td>0.2 to 250 m</td></tr><tr><td>Lidar</td><td>3-D point cloud</td><td>Precise shape and distance</td><td>Cost, heavy rain and fog</td><td>Up to about 200 m</td></tr><tr><td>Ultrasonic</td><td>Distance</td><td>Very short range, low cost</td><td>Range, speed, wind</td><td>0.2 to 5 m</td></tr></table>
+<h2>Explore the scene</h2>
+<p>Switch sensors on and off, change the weather and move the lead car. See which objects each sensor still detects.</p>
+<h2>Key formulas</h2>
+<ul><li><strong>Time of flight:</strong> <code>distance = speed × time / 2</code>. Sound is about 343 m/s (roughly 331 + 0.6 × T in °C); light and radio are 3 × 10⁸ m/s, so a lidar echo from 30 m takes 200 ns.</li><li><strong>Radar Doppler:</strong> <code>v = f_doppler × c / (2 × f_carrier)</code>. At 77 GHz, 1 m/s is about 513 Hz. Only the radial part of the motion is seen.</li><li><strong>Range resolution:</strong> <code>c / (2 × bandwidth)</code>. 1 GHz resolves 15 cm and 4 GHz 3.75 cm.</li><li><strong>Angular resolution:</strong> roughly wavelength / aperture; the cross-range width of a cell is <code>range × angle</code>.</li><li><strong>Camera depth from size:</strong> <code>distance = f × real height / pixel height</code>.</li></ul>
+<h3>Worked example: one radar target</h3>
+<p>A 77 GHz FMCW radar sweeps 1 GHz in 50 µs, a slope of 2 × 10¹³ Hz/s. A car gives a 4 MHz beat tone, so its range is <code>c × f_b / (2 × slope)</code> = 3e8 × 4e6 / 4e13 = <strong>30 m</strong>. Its Doppler shift is 5,133 Hz, so it closes at about <strong>10 m/s</strong>. It sits 2° off the boresight; a 2° beam is 30 × 0.035 ≈ 1 m wide there, so a neighbouring car 3.5 m away is separable. At 100 m the same two cars are only 2° apart and may merge into one detection.</p>
+<h2>Radar signal chain</h2>
+<p>An FMCW radar transmits chirps whose frequency rises steadily. Mixing the echo with the transmitted chirp gives a beat frequency proportional to range; an FFT over the samples of one chirp gives range bins and an FFT across chirps gives Doppler. <strong>CFAR</strong> then keeps the cells of this range-Doppler map that stand out from the local noise, phase differences across antennas give each detection’s angle, and the detections are clustered and tracked. Chirp timing limits the speeds you can measure: with 50 µs chirps the maximum unambiguous speed is about λ / (4 Tc) ≈ 19.5 m/s, and 128 chirps give about 0.3 m/s resolution.</p>
+<h2>Coordinate frames and calibration</h2>
+<p>Every sensor reports in its own frame. Convert to the vehicle frame (x forward, y left) with the sensor’s mounting position and rotation, the <strong>extrinsic calibration</strong>. Errors have signatures: an offset that grows with range is a rotation, an offset that stays constant is a translation, and an object that trails behind fast traffic is a timestamp problem.</p>
+<h3>Worked example: a yaw error</h3>
+<p>Reflectors straight ahead at 10, 30 and 50 m are reported 0.26, 0.79 and 1.31 m to the side. The ratio is a constant 0.026, so the radar is rotated by atan(0.026) ≈ <strong>1.5°</strong>. At 100 m that error would put a car 2.6 m sideways, in the wrong lane. A constant 0.4 m at every range would instead point to a wrong lateral mounting offset.</p>
+<h2>Sensor health</h2>
+<p>Real systems monitor blockage (mud, ice), misalignment and interference. Blockage detection is commonly a classifier on windowed statistics such as detection count, signal strength and maximum range, compared with what the speed and scene lead you to expect; an empty desert road also has few detections. Radar also produces <strong>ghosts</strong> from multipath, for example a reflection off a guard rail that appears at about twice the distance, and strong stationary returns from bridges and signs, which is why emergency braking needs a confirmed track and camera evidence.</p>
+<h2>From sensors to decisions</h2>
+<p>At 20 m/s with 8 m/s² of braking, stopping takes 25 m, and every 0.1 s of latency adds 2 m. Monocular range error grows quickly with distance: with f = 1,000 and a 1.5 m car, one pixel is about 1.7 m of error at 50 m and 7 m at 100 m. This is why radar supplies range and closing speed, the camera supplies class and lane, and both feed the fusion and tracking stages described in the Kalman and fusion topics. LiDAR point clouds are covered in depth in the 3D perception topics.</p>
+<h2>Common mistakes</h2>
+<ul><li>Forgetting to halve the round-trip time, so every distance doubles.</li><li>Passing degrees to <code>sin</code> and <code>cos</code>, which expect radians.</li><li>Using a fixed speed of sound in cold or hot weather.</li><li>Stamping data on arrival instead of at measurement: 80 ms at 20 m/s is 1.6 m.</li><li>Treating a radar’s radial speed as the full speed of a crossing object.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>What range resolution does 1.5 GHz of bandwidth give? <em>3e8 / 3e9 = 0.1 m.</em></li><li>Why does radar keep working in fog? <em>Millimetre waves are barely scattered by small water droplets, unlike light.</em></li><li>An ultrasonic echo returns after 0.02 s at 343 m/s. How far is the object? <em>343 × 0.02 / 2 = 3.43 m.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/sensors">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

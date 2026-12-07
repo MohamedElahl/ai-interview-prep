@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trees and ensembles: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Gradient-boosted trees win most tabular problems in industry, so expect to explain how a tree chooses its questions, why forests and boosting improve on a…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/trees/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Trees and ensembles">
+<meta property="og:description" content="Gradient-boosted trees win most tabular problems in industry, so expect to explain how a tree chooses its questions, why forests and boosting improve on a…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/trees/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-trees.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trees and ensembles: Topic · Core machine learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/trees";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Trees and ensembles","description":"Gradient-boosted trees win most tabular problems in industry, so expect to explain how a tree chooses its questions, why forests and boosting improve on a…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/trees/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Core machine learning</p>
+<h1>Trees and ensembles</h1>
+<p class="lead">Gradient-boosted trees win most tabular problems in industry, so expect to explain how a tree chooses its questions, why forests and boosting improve on a single tree, how to tune them, and how to explain what they learned.</p>
+<p><a class="btn primary big" href="../../#/topic/trees">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Decisions as questions <span class="muted small">· 10 steps</span></li><li>Overfitting and forests <span class="muted small">· 10 steps</span></li><li>Gradient boosting <span class="muted small">· 10 steps</span></li><li>Interpretation and interview level <span class="muted small">· 11 steps</span></li><li>Deeper trees: entropy, splits and out-of-bag <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: predicting machine failures <span class="muted small">· 13 steps</span></li><li>Interview drill: trees and ensembles <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Compare random forests and gradient boosting. <span class="lv lv-medium">Medium</span></li><li>How does a decision tree decide where to split? <span class="lv lv-medium">Medium</span></li><li>Why do gradient-boosted trees still beat deep learning on many tabular problems? <span class="lv lv-hard">Hard</span></li><li>What is a decision tree, and how does it make a prediction? <span class="lv lv-easy">Easy</span></li><li>What is bagging, and why does it reduce variance? <span class="lv lv-easy">Easy</span></li><li>Do tree-based models need feature scaling, and how do they handle categorical and missing values? <span class="lv lv-easy">Easy</span></li><li>How do you stop a decision tree from overfitting? <span class="lv lv-medium">Medium</span></li><li>How would you tune a gradient-boosted tree model such as XGBoost or LightGBM? <span class="lv lv-medium">Medium</span></li><li>Explain how gradient boosting works, step by step. <span class="lv lv-hard">Hard</span></li><li>Why can impurity-based feature importance from a tree model mislead you, and what do you use instead? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=trees">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/churn-prediction">Customer churn prediction</a></li><li><a href="../../#/project/fraud-detection">Card fraud detection</a></li><li><a href="../../#/project/demand-forecast">Retail demand forecasting</a></li><li><a href="../../#/project/recsys">Two-stage recommender</a></li><li><a href="../../#/project/tree-to-c">From a Python model to embedded C</a></li><li><a href="../../#/project/fairness-audit">Fairness audit of a classifier</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Gradient-boosted trees win most tabular problems in industry, so expect to explain how a tree chooses its questions, why forests and boosting improve on a single tree, how to tune them, and how to explain what they learned.</p>
+<h2>Decision trees</h2>
+<p>A decision tree predicts by asking yes/no questions about the features, one after another: &quot;income above 30k?&quot;, then &quot;age under 25?&quot;, then a prediction. Each question is a <strong>split</strong>, the first is the <strong>root</strong> and the end points are <strong>leaves</strong>. A classification leaf predicts the majority class (or the class shares); a regression leaf predicts the mean of its training targets.</p>
+<p>The tree is built greedily from the top. At each node it tries candidate thresholds on every feature, usually halfway between neighbouring sorted values, and keeps the split whose children are purest:</p>
+<ul><li><strong>Gini impurity</strong>: 1 − Σp². 0 for a pure node, 0.5 for a 50/50 split of two classes.</li><li><strong>Entropy</strong>: −Σp·log2(p). 0 for a pure node, 1 bit for 50/50 of two classes, 2 bits for four equal classes.</li><li>A split is scored by the <strong>weighted</strong> impurity of its children, each counted by its share of the samples.</li><li>Regression trees choose the split that most reduces the squared error.</li></ul>
+<p><strong>Worked example: scoring a split.</strong> A node holds 10 applicants, 6 repaid and 4 defaulted: Gini = 1 − (0.36 + 0.16) = 0.48. The split &quot;income &gt; 30k&quot; sends 5 to the left (all repaid, Gini 0) and 5 to the right (1 repaid, 4 defaulted, Gini 1 − (0.04 + 0.64) = 0.32). Weighted Gini = 0.5 × 0 + 0.5 × 0.32 = 0.16, a decrease of 0.32. Another split with children of 4 (3 and 1, Gini 0.375) and 6 (3 and 3, Gini 0.5) scores 0.4 × 0.375 + 0.6 × 0.5 = 0.45, so the tree prefers the income split.</p>
+<p><strong>Worked example: a regression split.</strong> x = 1, 2, 3, 4 and y = 5, 6, 20, 21. Splitting at 2.5 leaves {5, 6} and {20, 21}, with a total squared error of 0.5 + 0.5 = 1; the other thresholds leave about 140.7. The leaves predict 5.5 and 20.5, so for x = 10 the tree still says 20.5: trees <strong>cannot extrapolate</strong> beyond the range of their training targets.</p>
+<p>Trees need no feature scaling, handle mixed features and are easy to explain. Their weakness is <strong>variance</strong>: grown without limits, a tree memorises the training data, and a small change in the data can change the top splits and so the whole tree. Control it with <code>max_depth</code>, <code>min_samples_leaf</code> and pruning.</p>
+<h2>Random forest (bagging)</h2>
+<p>Train many deep trees, each on a <strong>bootstrap sample</strong> (rows drawn with replacement) and with a random subset of features considered at each split (for classification often √p, so 10 of 100 features), then average them.</p>
+<p>Why it works: if each tree has variance σ² and two trees are correlated by ρ, the average of B trees has variance ρσ² + (1 − ρ)σ² / B. With ρ = 0.3 and 100 trees that is about 0.31σ² instead of σ². More trees only shrink the second term, so adding trees does not cause overfitting; random feature subsets lower ρ.</p>
+<p>A bootstrap sample of n rows leaves out about 1/e ≈ 37% of them. These <strong>out-of-bag</strong> rows give each tree a free validation set, and the forest an out-of-bag score.</p>
+<h2>Gradient boosting</h2>
+<p>Boosting trains shallow trees <strong>one after another</strong>. Each new tree fits what the ensemble still gets wrong (for squared error, the residuals; in general, the negative gradient of the loss), and its output is added with a small <strong>learning rate</strong>.</p>
+<p><strong>Worked example: two rounds.</strong> Targets 10, 20, 30, 40, learning rate 0.5. Start from the mean, 25: residuals −15, −5, 5, 15 and MSE 125. A one-split tree predicts −10 for the first two rows and +10 for the last two. New predictions: 20, 20, 30, 30. Residuals −10, 0, 0, 10 and MSE 50. The next tree is trained on those residuals.</p>
+<p>Key settings: learning rate and number of trees (a smaller rate needs more trees; use <strong>early stopping</strong> on validation data), depth, row subsampling and column subsampling. Libraries such as XGBoost, LightGBM and CatBoost also handle missing values by learning which branch they should follow.</p>
+<table><tr><th></th><th>Random forest</th><th>Gradient boosting</th></tr><tr><td>Trees built</td><td>Independently, in parallel</td><td>Sequentially</td></tr><tr><td>Mainly reduces</td><td>Variance</td><td>Bias</td></tr><tr><td>Tuning effort</td><td>Low</td><td>Higher</td></tr><tr><td>Typical accuracy</td><td>Good</td><td>Usually best on tabular data</td></tr></table>
+<h2>Imbalanced data</h2>
+<p>On a 99 / 1 problem a tree can predict the majority class everywhere. <code>class_weight=&quot;balanced&quot;</code> sets each class’s weight to n / (classes × class count): with 990 normal rows and 10 failures, about 0.505 and 50. Evaluate with precision, recall and the cost of each error.</p>
+<h2>Feature importance</h2>
+<p>Split-based importance is biased towards features with many distinct values, such as IDs. Prefer <strong>permutation importance</strong>: shuffle one column on validation data and measure the drop in score. A drop near zero means the model gets nothing useful from it. Correlated features share the credit, so each can look unimportant on its own. <strong>SHAP</strong> values give each feature’s contribution to each prediction. Importance describes the model, not causation.</p>
+<h2>Common mistakes</h2>
+<ul><li>Letting a tree grow without limits and trusting its training score.</li><li>Choosing the number of boosting rounds on the test set instead of validation data with early stopping.</li><li>Expecting a forest to extrapolate a growing trend; predict the change or add trend features.</li><li>Encoding categories as arbitrary integers, which creates a fake order.</li><li>Reading split importance of an ID column as meaningful.</li><li>Forgetting <code>random_state</code>, so results change on every run.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>What is the Gini impurity of a node that is 80% class A and 20% class B? <em>1 − (0.64 + 0.04) = 0.32.</em></li><li>Why does a random forest overfit less than one deep tree? <em>Averaging many decorrelated trees cancels much of their individual variance.</em></li><li>In boosting with learning rate 0.1, the prediction is 50, the truth 60, and the next tree predicts the residual exactly. What is the new prediction? <em>51.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/trees">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

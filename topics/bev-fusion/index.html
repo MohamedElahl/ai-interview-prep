@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camera-LiDAR-radar fusion in bird’s-eye view: lessons and interview questions | AI…</title>
+<meta name="description" content="Fusion questions test whether you understand both the geometry (calibration, timing, frames) and the learning (BEV representations, attention), and whether…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/bev-fusion/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Camera-LiDAR-radar fusion in bird’s-eye view">
+<meta property="og:description" content="Fusion questions test whether you understand both the geometry (calibration, timing, frames) and the learning (BEV representations, attention), and whether…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/bev-fusion/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-bev-fusion.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Camera-LiDAR-radar fusion in bird’s-eye view: Topic · 3D perception and open-vocabulary vision">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/bev-fusion";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Camera-LiDAR-radar fusion in bird’s-eye view","description":"Fusion questions test whether you understand both the geometry (calibration, timing, frames) and the learning (BEV representations, attention), and whether…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/bev-fusion/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · 3D perception and open-vocabulary vision</p>
+<h1>Camera-LiDAR-radar fusion in bird’s-eye view</h1>
+<p class="lead">Fusion questions test whether you understand both the geometry (calibration, timing, frames) and the learning (BEV representations, attention), and whether you design for sensor failure.</p>
+<p><a class="btn primary big" href="../../#/topic/bev-fusion">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why fuse three sensors <span class="muted small">· 7 steps</span></li><li>Calibration and timing <span class="muted small">· 8 steps</span></li><li>Bird’s-eye view <span class="muted small">· 7 steps</span></li><li>Attention-based fusion <span class="muted small">· 7 steps</span></li><li>Adding radar and robustness <span class="muted small">· 7 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 7 steps</span></li><li>Case study: a trimodal research vehicle <span class="muted small">· 7 steps</span></li><li>Interview drill: sensor fusion <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Why fuse camera, LiDAR and radar instead of using one sensor? <span class="lv lv-easy">Easy</span></li><li>What is BEV fusion, and why is bird’s-eye view a good common space? <span class="lv lv-easy">Easy</span></li><li>How do you project LiDAR points into a camera image? <span class="lv lv-easy">Easy</span></li><li>How do camera-only methods lift image features into BEV? <span class="lv lv-medium">Medium</span></li><li>Explain cross-attention and how it is used in sensor fusion. <span class="lv lv-medium">Medium</span></li><li>What can go wrong with calibration and timing in fusion, and how do you detect it? <span class="lv lv-medium">Medium</span></li><li>How do you make a fusion network robust to a failed or degraded sensor? <span class="lv lv-medium">Medium</span></li><li>Compare early, feature-level and late fusion for a production driving system. <span class="lv lv-hard">Hard</span></li><li>Your camera-LiDAR fusion detector is accurate on the validation set but its range estimates for far objects are poor in road tests. How do you investigate? <span class="lv lv-hard">Hard</span></li><li>Design a trimodal open-vocabulary 3D perception system for a research vehicle. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=bev-fusion">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>3D detection in autonomous driving stacks</li><li>Multi-sensor perception for robots and shuttles</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/open-vocab-3d">Search a driving scene in 3D with text</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Fusion questions test whether you understand both the geometry (calibration, timing, frames) and the learning (BEV representations, attention), and whether you design for sensor failure.</p>
+<h2>Why three sensors</h2>
+<table><tr><th>Sensor</th><th>Strength</th><th>Weakness</th></tr><tr><td>Camera</td><td>Appearance, classes, signs, lights</td><td>Depth, darkness, glare</td></tr><tr><td>LiDAR</td><td>Precise 3D geometry</td><td>Sparse at range, heavy rain and fog, dirt</td></tr><tr><td>Radar</td><td>Radial velocity, all weather</td><td>Coarse angles, ghost reflections</td></tr></table>
+<p>Worked example: a cyclist at dusk in rain. The camera says &quot;cyclist, 2 degrees left, about 38 m&quot;; LiDAR says 9 points at 45.2 m; radar says closing at 1.8 m/s. Fused, every attribute comes from the sensor best at it, and the camera’s 7 m depth error disappears. Fusion also gives <strong>redundancy</strong> when a sensor fails.</p>
+<h2>Calibration and timing</h2>
+<p><strong>Intrinsics</strong> (K: focal lengths, principal point, distortion) map camera coordinates to pixels; <strong>extrinsics</strong> give each sensor’s pose. Projection: transform with the extrinsic, drop points with non-positive depth, multiply by K, divide by depth, keep points inside the image.</p>
+<p>Worked example: fx = fy = 1,000, cx = 960, cy = 540; the camera-frame point (2, −0.5, 20) lands at u = 1,000 × 2 / 20 + 960 = <strong>1,060</strong>, v = 1,000 × −0.5 / 20 + 540 = <strong>515</strong>. A 0.2-degree yaw error is about 3.5 pixels at any range, which is half a pedestrian at 80 m.</p>
+<p>Timing matters as much: 40 ms apart at 30 m/s is 1.2 m. Use hardware triggering, per-point timestamps, one clock and motion compensation.</p>
+<h2>Bird’s-eye view</h2>
+<p><strong>BEV fusion</strong> puts every branch onto one top-down grid (for example 100 m by 100 m at 0.5 m: 40,000 cells), combines them and runs detection and segmentation heads. It is metric, LiDAR and radar map in directly, and planning is top-down.</p>
+<p>Cameras must be <strong>lifted</strong>. Depth-based methods (lift-splat) predict a depth distribution per pixel and place its feature along the ray; an unsure distribution smears the feature, which is why camera-only BEV is weak in depth. Attention-based methods let BEV queries project into the images and attend to nearby features.</p>
+<h2>Cross-attention</h2>
+<p><code>weights = softmax(Q Kᵀ / √d)</code>, <code>out = weights V</code>. Queries come from one source (BEV cells, LiDAR proposals), keys and values from another (camera tokens). Example: scores (2, 1, 0) give weights 0.67, 0.24, 0.09. Full attention from 40,000 cells to 30,000 tokens is 1.2 billion scores per head, so <strong>deformable attention</strong> samples only a few locations near each query’s projected point.</p>
+<h2>Radar and robustness</h2>
+<p>Radar velocity is <strong>radial</strong>: a car crossing in front shows almost none. Radar is usually encoded as point features in BEV or associated with objects. Its value appears where the others degrade: in one ablation it added 1 mAP point in clear weather and 11 in heavy rain.</p>
+<p>Networks over-rely on the easiest sensor, so train with <strong>modality dropout</strong> and corruptions (dirt, rain, glare, calibration jitter), monitor sensor health at run time, and evaluate each failure case separately.</p>
+<h2>Fusion levels</h2>
+<table><tr><th>Level</th><th>Pros</th><th>Cons</th></tr><tr><td>Early (raw)</td><td>Most information</td><td>Most sensitive to calibration and timing</td></tr><tr><td>Mid (BEV features)</td><td>Best accuracy, learns interactions</td><td>One large model, harder to validate</td></tr><tr><td>Late (object lists)</td><td>Modular, testable, swappable</td><td>Loses information</td></tr></table>
+<p>Production stacks often pair a learned BEV fusion with a simpler, independent safety path.</p>
+<h2>Common mistakes</h2>
+<ul><li>Extrinsics used in the wrong direction; camera y-down versus vehicle z-up mixed.</li><li>Fisheye images not undistorted; points behind the camera not removed.</li><li>Timestamps from different clocks or taken at packet arrival.</li></ul>
+<p>The <strong>overlay test</strong> finds most of these: project LiDAR onto the image. Offsets that grow with distance mean rotation error; constant offsets mean translation; offsets only on moving objects mean timing (1 m behind cars at 15 m/s is about 67 ms).</p>
+<h2>Check yourself</h2>
+<ul><li>Why BEV? <em>Metric space shared by all sensors and by the planner.</em></li><li>Why deformable attention? <em>Full cross-attention between BEV cells and image tokens is far too expensive.</em></li><li>How do you make fusion robust to a dead sensor? <em>Modality dropout, corruption training, health monitoring and per-failure evaluation.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/bev-fusion">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sensor range and stopping distance calculator | AI Interview Prep</title>
+<meta name="description" content="Is a sensor setup good enough to stop in time? Camera pixels, lidar points and radar resolution. Free calculator with the formulas explained and what to say…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/tools/sensors/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Sensor range and stopping distance">
+<meta property="og:description" content="Is a sensor setup good enough to stop in time? Camera pixels, lidar points and radar resolution. Free calculator with the formulas explained and what to say…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/tools/sensors/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/tool-sensors.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sensor range and stopping distance: AI engineering calculator">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/tools/sensors";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">AI engineering calculator</p>
+<h1>Sensor range and stopping distance</h1>
+<p class="lead">Is a sensor setup good enough to stop in time? Camera pixels, lidar points and radar resolution.</p>
+<p><a class="btn primary big" href="../../#/tools/sensors">Open the calculator</a></p>
+<h2>What you enter</h2><p>Speed · Reaction time (perception + actuation) · Braking deceleration · Sensor range · Object width · Camera horizontal field of view · Camera horizontal resolution · Pixels a detector needs · Lidar horizontal resolution · Radar bandwidth</p>
+<h2>How it is worked out</h2><article class="lesson"><ul><li><strong>Stopping distance</strong> = speed × reaction time + speed² ÷ (2 × deceleration). Around 6 m/s² is firm braking on a dry road.</li><li><strong>Camera pixels on an object</strong> = resolution × object width ÷ (2 × distance × tan(field of view ÷ 2)). A narrower lens or more pixels puts more pixels on far objects.</li><li><strong>Lidar points across an object</strong> = object width ÷ (distance × angular resolution in radians).</li><li><strong>Radar range resolution</strong> = speed of light ÷ (2 × bandwidth): 1 GHz gives 15 cm.</li><li>This is a straight-road, single-object estimate; real systems add tracking delay and safety margins.</li></ul></article>
+<h2>Say it in an interview</h2><p>I size sensors backwards from stopping distance: at the target speed, each sensor must detect the smallest relevant object, like a pedestrian, early enough to react and brake, with margin. That sets the range, resolution and field of view.</p>
+<h2>Learn more</h2><ul><li><a href="../../topics/sensors/">Automotive sensors: camera, radar, lidar, ultrasonic</a></li><li><a href="../../topics/fusion-arch/">Sensor fusion architectures</a></li><li><a href="../../topics/point-clouds/">Point clouds and LiDAR perception</a></li><li><a href="../../topics/kalman/">Kalman filters and tracking</a></li></ul>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

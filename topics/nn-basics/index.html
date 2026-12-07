@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neural network basics: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="You should be able to explain a forward and backward pass on a whiteboard, count the parameters of a small network, compute a softmax and a cross-entropy by…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/nn-basics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Neural network basics">
+<meta property="og:description" content="You should be able to explain a forward and backward pass on a whiteboard, count the parameters of a small network, compute a softmax and a cross-entropy by…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/nn-basics/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-nn-basics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neural network basics: Topic · Deep learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/nn-basics";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Neural network basics","description":"You should be able to explain a forward and backward pass on a whiteboard, count the parameters of a small network, compute a softmax and a cross-entropy by…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/nn-basics/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deep learning</p>
+<h1>Neural network basics</h1>
+<p class="lead">You should be able to explain a forward and backward pass on a whiteboard, count the parameters of a small network, compute a softmax and a cross-entropy by hand, and implement a dense layer in numpy. Follow-ups probe why networks fail to train: vanishing gradients, dead units, bad initialisation and the train/eval switch.</p>
+<p><a class="btn primary big" href="../../#/topic/nn-basics">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>The neuron <span class="muted small">· 10 steps</span></li><li>Forward pass and loss <span class="muted small">· 10 steps</span></li><li>Backpropagation <span class="muted small">· 10 steps</span></li><li>Making deep networks train: interview level <span class="muted small">· 11 steps</span></li><li>Initialisation, normalisation and counting parameters <span class="muted small">· 10 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: reading handwritten digits at a bank <span class="muted small">· 12 steps</span></li><li>Interview drill: fundamentals under pressure <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain backpropagation. <span class="lv lv-medium">Medium</span></li><li>What are vanishing and exploding gradients, and how do you address them? <span class="lv lv-medium">Medium</span></li><li>Your model trains but validation loss starts rising while training loss keeps falling. What do you do? <span class="lv lv-hard">Hard</span></li><li>What is an activation function, and why do networks need non-linear ones? <span class="lv lv-easy">Easy</span></li><li>What do epoch, batch size and iteration mean in neural network training? <span class="lv lv-easy">Easy</span></li><li>How do you choose a loss function for regression, binary classification and multi-class classification? <span class="lv lv-easy">Easy</span></li><li>Why does weight initialisation matter, and what are Xavier and He initialisation? <span class="lv lv-medium">Medium</span></li><li>Compare SGD with momentum and Adam. When would you use each? <span class="lv lv-medium">Medium</span></li><li>How does batch normalisation work, why does it help, and where does it cause trouble? <span class="lv lv-hard">Hard</span></li><li>How do batch size and learning rate interact, and what do warm-up and learning-rate schedules do? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=nn-basics">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/image-classifier">Image classifier with transfer learning</a></li><li><a href="../../#/project/rl-agent">Train a reinforcement-learning agent</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>You should be able to explain a forward and backward pass on a whiteboard, count the parameters of a small network, compute a softmax and a cross-entropy by hand, and implement a dense layer in numpy. Follow-ups probe why networks fail to train: vanishing gradients, dead units, bad initialisation and the train/eval switch.</p>
+<h2>Neurons, layers and activations</h2>
+<p>A <strong>neuron</strong> takes a weighted sum of its inputs, adds a <strong>bias</strong> and applies an <strong>activation</strong>. A <strong>layer</strong> does this for many neurons at once, which on a batch is one matrix product: <code>y = x @ W + b</code>, with <code>x</code> of shape (batch, inputs) and <code>W</code> of shape (inputs, outputs). A dense layer from n inputs to m outputs has n × m + m parameters.</p>
+<p>Activations matter because two linear layers in a row are still one linear map; without a non-linearity, depth adds nothing. <strong>ReLU</strong>, <code>max(0, x)</code>, is the default for hidden layers: cheap, and its gradient is 1 for positive inputs, so it does not saturate. <strong>Sigmoid</strong> gives one probability for a yes/no output; <strong>softmax</strong> gives probabilities over several classes; <strong>tanh</strong> squashes to −1 to 1.</p>
+<h2>Loss: softmax and cross-entropy</h2>
+<p>Softmax turns logits into probabilities: exponentiate, then divide by the sum. <strong>Cross-entropy</strong> is −ln of the probability given to the correct class: near 0 when confident and right, very large when confident and wrong. <strong>MSE</strong> is the usual loss for regression.</p>
+<h3>Worked example: three logits</h3>
+<p>Logits [2, 1, 0] exponentiate to about 7.389, 2.718 and 1, summing to 11.107, so the probabilities are about [0.665, 0.245, 0.090]. If the true class is the first, the loss is −ln(0.665) ≈ 0.41; if it is the last, −ln(0.090) ≈ 2.41. Subtracting the maximum logit first ([0, −1, −2]) gives identical probabilities and avoids overflow in <code>exp</code>. A useful sanity check: a K-class model that guesses uniformly has loss ln(K), about 2.3 for ten classes, so that is what the first training step should show.</p>
+<h2>Backpropagation</h2>
+<p>Training needs the gradient of the loss with respect to every weight. <strong>Backpropagation</strong> gets it with the chain rule: the forward pass stores activations, then the gradient flows backwards, and each layer computes the gradient for its own weights and passes one to the layer before. Each intermediate gradient is computed once and reused, so the backward pass costs about the same as one or two forward passes.</p>
+<p>For a dense layer, given <code>dout = dL/dy</code>:</p>
+<pre><code>dx = dout @ W.T      # passed to the previous layer
+dW = x.T @ dout      # gradient for the weights
+db = dout.sum(axis=0)</code></pre>
+<p>For softmax combined with cross-entropy, the gradient with respect to the logits is simply <code>probabilities − one_hot</code>. ReLU passes the gradient unchanged where its input was positive and blocks it where it was negative.</p>
+<h3>Worked example: one step on one neuron</h3>
+<p>Take y = w·x + b with loss (y − t)², and x = 2, w = 3, b = 1, t = 5. The forward pass gives y = 7 and a loss of 4. Then dL/dy = 2(7 − 5) = 4, so dL/dw = 4 × 2 = 8 and dL/db = 4. With learning rate 0.1 the update gives w = 2.2 and b = 0.6, and the new prediction is 2.2 × 2 + 0.6 = 5.0: the loss has dropped to 0. The gradient passed back to the input would be dL/dx = 4 × 3 = 12.</p>
+<h2>Why deep networks can fail to train</h2>
+<p>The gradient reaching an early layer is a product of many local derivatives. If they are mostly below 1 it <strong>vanishes</strong>: a sigmoid’s derivative is at most 0.25, and 0.25¹⁰ is about one in a million. If they are above 1 it <strong>explodes</strong>.</p>
+<ul><li><strong>ReLU</strong> keeps a derivative of 1 on active paths.</li><li><strong>Residual connections</strong> compute x + f(x), whose derivative is 1 + f′(x), so the identity path always carries gradient.</li><li><strong>Initialisation</strong> sets the starting scale: He uses a standard deviation of sqrt(2 / fan_in) for ReLU (0.2 for 50 inputs); Xavier suits tanh and sigmoid. All-zero weights make every unit in a layer identical forever.</li><li><strong>Normalisation</strong> keeps activations in a steady range. Batch norm standardises each feature across the batch, then applies learnable gamma and beta; at inference it uses running averages. Layer norm standardises each sample over its features, so it does not depend on the batch.</li><li><strong>Gradient clipping</strong> limits explosions; a lower learning rate or leaky ReLU revives <strong>dead ReLUs</strong>.</li></ul>
+<h2>Regularisation</h2>
+<p><strong>Dropout</strong> zeroes a random share p of activations during training and scales the survivors by 1 / (1 − p), so nothing changes at inference, where it is off. <strong>Weight decay</strong> penalises large weights. A big gap between training and validation accuracy calls for regularisation or more data, not more layers.</p>
+<h2>Common mistakes</h2>
+<ul><li>Forgetting <code>model.eval()</code> before validation, so dropout stays on and batch norm uses batch statistics.</li><li>Shape broadcasting: predictions of shape (32, 1) minus targets of shape (32,) silently become a (32, 32) table. A perfect model then scores a positive loss and is pulled towards the mean.</li><li><code>[nn.Linear(64, 64)] * 3</code> builds one shared layer, not three.</li><li>Feeding raw pixels from 0 to 255, so the first loss is far above ln(K).</li><li>Applying softmax before a loss that already includes it.</li><li><code>total_loss += loss</code> instead of <code>loss.item()</code>, which keeps every graph in memory.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>How many parameters does a dense network 784 → 256 → 128 → 10 with biases have? <em>200,960 + 32,896 + 1,290 = 235,146.</em></li><li>What is the gradient of softmax plus cross-entropy with respect to the logits? <em>The probabilities minus the one-hot label.</em></li><li>Why does a residual connection help gradients flow? <em>Its derivative is 1 + f′(x), so the identity term passes the gradient through even when the branch contributes little.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/nn-basics">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

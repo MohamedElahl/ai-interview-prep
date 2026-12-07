@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Classic NLP and text metrics: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Even with large language models everywhere, interviewers expect the classic toolbox: how text becomes numbers, why TF-IDF plus logistic regression is still a…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/nlp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Classic NLP and text metrics">
+<meta property="og:description" content="Even with large language models everywhere, interviewers expect the classic toolbox: how text becomes numbers, why TF-IDF plus logistic regression is still a…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/nlp/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-nlp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Classic NLP and text metrics: Topic · Computer vision and NLP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/nlp";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Classic NLP and text metrics","description":"Even with large language models everywhere, interviewers expect the classic toolbox: how text becomes numbers, why TF-IDF plus logistic regression is still a…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/nlp/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Computer vision and NLP</p>
+<h1>Classic NLP and text metrics</h1>
+<p class="lead">Even with large language models everywhere, interviewers expect the classic toolbox: how text becomes numbers, why TF-IDF plus logistic regression is still a strong baseline, how embeddings and attention work, how generated text is scored, and how to fine-tune cheaply. The follow-up is nearly always &quot;how would you know it works?&quot;, so connect every method to a metric and a baseline.</p>
+<p><a class="btn primary big" href="../../#/topic/nlp">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Text to numbers <span class="muted small">· 10 steps</span></li><li>Meaning and context <span class="muted small">· 10 steps</span></li><li>Measuring generated text <span class="muted small">· 10 steps</span></li><li>Fine-tuning and interview level <span class="muted small">· 11 steps</span></li><li>Similarity and attention <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: routing support tickets <span class="muted small">· 12 steps</span></li><li>Interview drill: NLP and language models <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How would you fine-tune a language model for summarisation with limited compute? <span class="lv lv-hard">Hard</span></li><li>How have text representations evolved from bag-of-words to today? <span class="lv lv-medium">Medium</span></li><li>How would you build a text classifier with very little labelled data? <span class="lv lv-medium">Medium</span></li><li>What is TF-IDF and what is it used for? <span class="lv lv-easy">Easy</span></li><li>What is subword tokenisation such as byte pair encoding, and why is it used? <span class="lv lv-easy">Easy</span></li><li>How do precision, recall and F1 apply to text classification or named entity recognition? <span class="lv lv-easy">Easy</span></li><li>Explain word embeddings such as word2vec: how are they trained and what do they capture? <span class="lv lv-medium">Medium</span></li><li>How do encoder models like BERT differ from decoder models like GPT, and when would you use each? <span class="lv lv-medium">Medium</span></li><li>How would you evaluate a text summarisation or generation system, and what are the limits of automatic metrics? <span class="lv lv-hard">Hard</span></li><li>A text classifier that worked well on one domain performs badly on a new domain or language. How do you handle it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=nlp">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/lora-summariser">Fine-tune a summariser with LoRA</a></li><li><a href="../../#/project/text-classifier">Text classification: baseline to transformer</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Even with large language models everywhere, interviewers expect the classic toolbox: how text becomes numbers, why TF-IDF plus logistic regression is still a strong baseline, how embeddings and attention work, how generated text is scored, and how to fine-tune cheaply. The follow-up is nearly always &quot;how would you know it works?&quot;, so connect every method to a metric and a baseline.</p>
+<h2>Text to numbers</h2>
+<p>A model needs numbers, so text is first <strong>tokenised</strong> into words or sub-words and mapped to indices in a <strong>vocabulary</strong>. The oldest representation is <strong>bag of words</strong>: count how often each vocabulary word appears in a document. It is fast and transparent but ignores order, so &quot;dog bites man&quot; and &quot;man bites dog&quot; look identical.</p>
+<p><strong>TF-IDF</strong> reweights the counts. Term frequency says how often a word appears in this document; inverse document frequency, <code>ln(N / df)</code>, says how rare it is across the collection. A word in every document gets IDF 0. Sub-word tokenisers such as BPE build their vocabulary by repeatedly merging the most frequent adjacent pair, so rare and unseen words are assembled from known pieces; English averages about 1.3 tokens per word, and less-covered languages use more.</p>
+<h3>Worked example: TF-IDF</h3>
+<p>Three documents: d1 &quot;radar measures speed radar&quot;, d2 &quot;camera measures colour&quot;, d3 &quot;radar and camera&quot;. In d1, &quot;radar&quot; has TF 2/4 and appears in 2 documents, so TF-IDF = 0.5 × ln 1.5 ≈ <strong>0.20</strong>. &quot;speed&quot; has TF 1/4 but appears only in d1, so 0.25 × ln 3 ≈ <strong>0.27</strong>. The word that appears once but nowhere else describes d1 best.</p>
+<h2>Meaning and context</h2>
+<p>Count vectors treat &quot;good&quot; and &quot;great&quot; as unrelated. <strong>Word embeddings</strong> (word2vec, GloVe) learn one dense vector per word from the contexts it appears in, so similar words are close. Closeness is measured with <strong>cosine similarity</strong>, <code>a·b / (|a| |b|)</code>, which ignores length: for car = [2, 1, 0] and vehicle = [2, 1, 1] it is 5 / (√5 √6) ≈ 0.91, against 0.14 for car and banana = [0, 1, 3]. Classic embeddings give &quot;bank&quot; one vector in every sentence; <strong>contextual</strong> models such as BERT produce a vector per token in its sentence. <strong>Sentence embeddings</strong> give one vector per passage for search, clustering and retrieval.</p>
+<h2>Attention</h2>
+<p>In a transformer each token builds a weighted average of all tokens’ values, with weights <code>softmax(q·k / √d)</code>. The division by √d stops large dot products saturating the softmax. For q = [1, 0] and keys [1, 0], [0, 1], [1, 1] with d = 2, the scores 0.707, 0 and 0.707 give weights 0.40, 0.20 and 0.40. A <strong>causal mask</strong> hides later tokens so a decoder can generate left to right; padding is hidden with an attention mask. The score matrix grows with the square of the sequence length, so 4 times longer input means 16 times more scores. <strong>Encoders</strong> (BERT-style) suit classification and tagging; <strong>decoders</strong> suit generation.</p>
+<h2>Tasks and baselines</h2>
+<table><tr><th>Task</th><th>Strong simple baseline</th><th>Modern approach</th></tr><tr><td>Classification</td><td>TF-IDF + logistic regression</td><td>Fine-tuned encoder or LLM prompt</td></tr><tr><td>Named entities</td><td>CRF</td><td>Fine-tuned encoder</td></tr><tr><td>Summarisation</td><td>Extractive (TextRank)</td><td>Seq2seq or LLM</td></tr><tr><td>Translation</td><td></td><td>Seq2seq transformer or LLM</td></tr></table>
+<p>For classification and tagging, report precision, recall and F1 per class; accuracy hides a rare class. With 1% spam, always answering &quot;not spam&quot; scores 99% accuracy and 0% spam recall.</p>
+<h2>Metrics for generated text</h2>
+<p><strong>BLEU</strong> measures n-gram precision against references and comes from translation. <strong>ROUGE-1</strong> and <strong>ROUGE-2</strong> measure word and bigram recall, and <strong>ROUGE-L</strong> uses the longest common subsequence; they are standard for summarisation.</p>
+<h3>Worked example: ROUGE</h3>
+<p>Reference &quot;the cat sat on the mat&quot;, candidate &quot;the cat lay on the mat&quot;. Five of the six reference words are matched (counting &quot;the&quot; twice), so ROUGE-1 recall is 0.83. Three of the five reference bigrams are matched (&quot;the cat&quot;, &quot;on the&quot;, &quot;the mat&quot;), so ROUGE-2 recall is 0.60. The longest common subsequence has 5 words, so ROUGE-L recall is 0.83. A correct paraphrase with different words scores far lower, and a fluent summary with an invented price can score high, so add a faithfulness check by people or a judge model.</p>
+<h2>Fine-tuning with limited compute</h2>
+<p>Start from a pre-trained model, format data with one consistent prompt template, and use <strong>LoRA</strong>: freeze the base and train two small matrices per adapted weight. Rank 8 on a 1,024 × 1,024 matrix adds 16,384 parameters; on the query and value projections of 24 layers that is 786,432, about 0.2% of a 350-million-parameter model, instead of gigabytes of optimiser state for full fine-tuning. Use a low learning rate and early stopping, and always compare with the untuned base model on held-out data. For facts that change weekly, retrieval is usually better than fine-tuning; fine-tuning suits style and format.</p>
+<h2>In production</h2>
+<p>Start with the cheapest sensible baseline, then escalate. For a ticket router, route only confident predictions automatically and choose the threshold from the cost of manual routing against the cost of a mistake; agent corrections become free training labels. For long documents, chunk with overlap and combine chunk scores, rather than truncating by accident. Monitor drift as vocabulary changes. Languages such as Arabic add rich morphology, optional diacritics, dialects and mixed scripts, so check tokeniser coverage and evaluate per dialect.</p>
+<h2>Common mistakes</h2>
+<ul><li>Fitting the vectoriser or IDF on all data before splitting.</li><li>Near-duplicate texts in training and test: 95% overall can be 92.9% on the clean part.</li><li>Truncating away the part of the text that carries the label.</li><li>A different tokeniser or prompt template at inference than in training.</li><li>Trusting ROUGE or accuracy alone.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Cosine similarity of [3, 4] and [4, 3]? <em>24 / 25 = 0.96.</em></li><li>Why divide attention scores by √d? <em>To stop the softmax saturating, which would give tiny gradients.</em></li><li>How many parameters does LoRA rank 4 add to a 1,000 × 1,000 matrix? <em>2 × 1,000 × 4 = 8,000.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/nlp">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

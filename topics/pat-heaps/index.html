@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: heaps and top-k: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="A heap (priority queue) keeps the smallest item, or the largest, at the top. Reading the top is O(1); pushing a new item or popping the top is O(log n). It…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-heaps/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: heaps and top-k">
+<meta property="og:description" content="A heap (priority queue) keeps the smallest item, or the largest, at the top. Reading the top is O(1); pushing a new item or popping the top is O(log n). It…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-heaps/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-heaps.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: heaps and top-k: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-heaps";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: heaps and top-k","description":"A heap (priority queue) keeps the smallest item, or the largest, at the top. Reading the top is O(1); pushing a new item or popping the top is O(log n). It…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-heaps/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: heaps and top-k</h1>
+<p class="lead">A heap (priority queue) keeps the smallest item, or the largest, at the top. Reading the top is O(1); pushing a new item or popping the top is O(log n). It does not keep everything sorted, and that is exactly why it is cheap: it only promises that every parent is no bigger than its children.</p>
+<p><a class="btn primary big" href="../../#/topic/pat-heaps">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognising a heap problem <span class="muted small">· 10 steps</span></li><li>The heap template, step by step <span class="muted small">· 10 steps</span></li><li>A worked problem traced by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Merging k sorted lists <span class="muted small">· 7 steps</span></li><li>Scheduling with a heap <span class="muted small">· 7 steps</span></li><li>The k closest points <span class="muted small">· 7 steps</span></li><li>Mock interview: rearrange so no neighbours match <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is a heap and what operations is it good at? <span class="lv lv-easy">Easy</span></li><li>How would you find the k most frequent items in a very large stream, and what is the complexity? <span class="lv lv-medium">Medium</span></li><li>Explain how to keep the median of a stream up to date. <span class="lv lv-hard">Hard</span></li><li>When would you use Dijkstra with a heap, and what are its limits? <span class="lv lv-hard">Hard</span></li><li>Compare a heap with a sorted list for keeping track of the smallest item while items keep arriving. <span class="lv lv-easy">Easy</span></li><li>How do you use Python’s heapq as a max-heap, and how do you handle ties between items? <span class="lv lv-easy">Easy</span></li><li>Walk me through merging k sorted lists into one sorted list. <span class="lv lv-medium">Medium</span></li><li>Find the k points closest to the origin from a large list of points. <span class="lv lv-medium">Medium</span></li><li>Design a task scheduler that always runs the highest-priority task and lets callers change a task’s priority or cancel it. <span class="lv lv-hard">Hard</span></li><li>Why does building a heap with heapify take linear time, while pushing n items one by one takes n log n? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-heaps">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Operating-system and job schedulers keep tasks in a priority queue, so the most urgent task is always the next one popped in O(log n)</li><li>Search and recommendation systems keep only the k best candidates in a small heap while scanning millions of scored items, instead of sorting all of them</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>A <strong>heap</strong> (priority queue) keeps the smallest item, or the largest, at the top. Reading the top is O(1); pushing a new item or popping the top is O(log n). It does not keep everything sorted, and that is exactly why it is cheap: it only promises that every parent is no bigger than its children.</p>
+<p>Reach for a heap whenever you repeatedly need <strong>&quot;the best remaining item&quot;</strong> while items arrive or leave:</p>
+<ul><li>the <strong>k largest or smallest</strong> values, or the k most frequent or closest items;</li><li><strong>merging</strong> k sorted lists or streams;</li><li><strong>scheduling</strong>: the meeting that ends first, the task with the highest priority, the next event in time;</li><li><strong>shortest paths</strong> with weights (Dijkstra);</li><li>the <strong>running median</strong> with two heaps.</li></ul>
+<p>Python’s <code>heapq</code> works on a plain list and is a <strong>min-heap</strong>. For a max-heap push negated keys. Push tuples <code>(priority, counter, item)</code> so ties never compare the items.</p>
+<h2>How the list stores the tree</h2>
+<p>The heap is a complete binary tree stored level by level: the children of index i are at 2i + 1 and 2i + 2, its parent at (i − 1) // 2. A push appends and <strong>sifts up</strong>; a pop moves the last item to the root and <strong>sifts down</strong>. Both travel at most the height, log₂ n.</p>
+<h2>Template: k largest with a size-k min-heap</h2>
+<pre><code>import heapq
+heap = []
+for x in stream:
+    if len(heap) &lt; k:
+        heapq.heappush(heap, x)
+    elif x &gt; heap[0]:
+        heapq.heapreplace(heap, x)   # pop the weakest, push x
+# heap[0] is the k-th largest</code></pre>
+<p>The root is the weakest of the kept values, so a new value matters only if it beats it. Cost O(n log k) and O(k) memory, against O(n log n) and O(n) for sorting.</p>
+<h2>Template: two heaps for a median</h2>
+<pre><code>lower, upper = [], []          # lower is a max-heap (negated)
+def add(x):
+    if not lower or x &lt;= -lower[0]:
+        heapq.heappush(lower, -x)
+    else:
+        heapq.heappush(upper, x)
+    if len(lower) &gt; len(upper) + 1:
+        heapq.heappush(upper, -heapq.heappop(lower))
+    elif len(upper) &gt; len(lower):
+        heapq.heappush(lower, -heapq.heappop(upper))</code></pre>
+<p>The median is the root of <code>lower</code> when it is bigger, otherwise the average of both roots.</p>
+<h2>Worked example 1: the list after each push</h2>
+<table><tr><th>Push</th><th>Swaps</th><th>List</th></tr><tr><td>5</td><td>none</td><td>[5]</td></tr><tr><td>3</td><td>with 5</td><td>[3, 5]</td></tr><tr><td>8</td><td>none</td><td>[3, 5, 8]</td></tr><tr><td>1</td><td>with 5, then with 3</td><td>[1, 3, 8, 5]</td></tr></table>
+<p>The list is not sorted, but heap[0] is the minimum. Popping returns 1: the last item 5 moves to the root and sinks below 3, leaving [3, 5, 8].</p>
+<h2>Worked example 2: third largest of [5, 1, 8, 3, 9, 2]</h2>
+<table><tr><th>Read</th><th>Action</th><th>Heap (size 3)</th></tr><tr><td>5, 1, 8</td><td>push</td><td>[1, 5, 8]</td></tr><tr><td>3</td><td>3 &gt; 1: replace root</td><td>[3, 5, 8]</td></tr><tr><td>9</td><td>9 &gt; 3: replace root</td><td>[5, 9, 8]</td></tr><tr><td>2</td><td>2 &lt; 5: ignore</td><td>[5, 9, 8]</td></tr></table>
+<p>Answer: the root, <strong>5</strong>.</p>
+<h2>Worked example 3: running median</h2>
+<p>Stream 5, 15, 1, 3: medians <strong>5, 10, 5, 4</strong>. After 3 arrives the lower half holds [1, 3, 5], two more than the upper half [15], so 5 moves up; the median is (3 + 5) / 2 = 4.</p>
+<h2>Complexity</h2>
+<table><tr><th>Operation or task</th><th>Cost</th></tr><tr><td>Peek</td><td>O(1)</td></tr><tr><td>Push, pop, heapreplace</td><td>O(log n)</td></tr><tr><td>heapify of n items</td><td>O(n)</td></tr><tr><td>k largest of n</td><td>O(n log k) time, O(k) space</td></tr><tr><td>Merge k lists, N items</td><td>O(N log k)</td></tr><tr><td>Running median</td><td>O(log n) per item, O(1) to read</td></tr><tr><td>Dijkstra</td><td>O((V + E) log V)</td></tr></table>
+<h2>Classic problem types</h2>
+<ul><li>Kth largest element, kth largest in a stream, top k frequent, k closest points.</li><li>Merge k sorted lists, smallest range covering k lists.</li><li>Meeting rooms (heap of end times), task scheduler, reorganise a string.</li><li>Last stone weight, running median, network delay (Dijkstra).</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>Wrong heap type for top k:</strong> the k largest need a min-heap of size k, not a max-heap of everything.</li><li><strong>Forgetting to negate back</strong> after using negated keys.</li><li><strong>Ties that compare items:</strong> add a counter.</li><li><strong>Treating the heap list as sorted:</strong> only heap[0] is guaranteed.</li><li><strong>Removing from the middle:</strong> heapq cannot; use lazy deletion.</li><li><strong>Stale Dijkstra entries</strong> processed again instead of skipped.</li></ul>
+<h2>How to talk about it</h2>
+<p>Say what the heap holds and what its top means (&quot;a min-heap of the k best so far, so the top is the weakest kept&quot;), give the push and pop rule, then the cost in terms of the heap’s size (log k, not log n), and compare with sorting.</p>
+<h2>Check yourself</h2>
+<ul><li>Why use a min-heap to keep the k largest values? <em>Its root is the weakest kept value, the one to replace.</em></li><li>What does heapify cost? <em>O(n).</em></li><li>What does a max-heap of [10, 4, 4] leave after smashing stones? <em>2.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-heaps">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

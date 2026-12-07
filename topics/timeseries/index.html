@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time series fundamentals: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="A time series is a list of measurements in time order: daily sales, hourly electricity demand, a vibration sensor sampled a thousand times a second. Two…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/timeseries/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Time series fundamentals">
+<meta property="og:description" content="A time series is a list of measurements in time order: daily sales, hourly electricity demand, a vibration sensor sampled a thousand times a second. Two…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/timeseries/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-timeseries.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Time series fundamentals: Topic · Time series and sequence models">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/timeseries";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Time series fundamentals","description":"A time series is a list of measurements in time order: daily sales, hourly electricity demand, a vibration sensor sampled a thousand times a second. Two…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/timeseries/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Time series and sequence models</p>
+<h1>Time series fundamentals</h1>
+<p class="lead">A time series is a list of measurements in time order: daily sales, hourly electricity demand, a vibration sensor sampled a thousand times a second. Two properties set it apart from ordinary tabular data. Order matters, so shuffling destroys information. Neighbours are related, so today looks like yesterday and a reading looks like the one a millisecond earlier. That gives one golden rule: to predict a moment you may only use information available before it. Almost every serious mistake in forecasting breaks this rule, and almost every such mistake makes the backtest look better than reality.</p>
+<p><a class="btn primary big" href="../../#/topic/timeseries">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>9</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>5</b><span class="muted small">coding tasks</span></div><div class="stat"><b>12</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Data with a clock <span class="muted small">· 10 steps</span></li><li>Baselines and smoothing <span class="muted small">· 10 steps</span></li><li>Features, windows and honest validation <span class="muted small">· 11 steps</span></li><li>Models and interview level <span class="muted small">· 11 steps</span></li><li>Autocorrelation, differencing and uncertainty <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: daily stock for a grocery chain <span class="muted small">· 11 steps</span></li><li>Interview drill: forecasting judgement <span class="muted small">· 10 steps</span></li><li>Temporal convolutional networks <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you validate a forecasting model? <span class="lv lv-hard">Hard</span></li><li>Explain trend, seasonality and stationarity, and why they matter. <span class="lv lv-medium">Medium</span></li><li>When would you choose ARIMA, gradient-boosted trees, or a neural network for forecasting? <span class="lv lv-medium">Medium</span></li><li>Why should you start with a naive or seasonal-naive baseline when forecasting? <span class="lv lv-easy">Easy</span></li><li>What are lag features and rolling statistics, and how do you build them safely? <span class="lv lv-easy">Easy</span></li><li>Which error metrics do you use for forecasts, and what is wrong with MAPE? <span class="lv lv-easy">Easy</span></li><li>What is autocorrelation, and how do the ACF and PACF plots help you choose a model? <span class="lv lv-medium">Medium</span></li><li>How do you deal with missing timestamps, irregular sampling and gaps in a time series? <span class="lv lv-medium">Medium</span></li><li>You need to forecast demand for thousands of products, many with short histories. How do you approach it? <span class="lv lv-hard">Hard</span></li><li>Forecast accuracy drops sharply after a holiday period or a business change. What could be happening and what do you do? <span class="lv lv-hard">Hard</span></li><li>What is a temporal convolutional network, and how do you reason about its receptive field? <span class="lv lv-medium">Medium</span></li><li>You have vibration recordings from 40 machines and must build a fault classifier for machines you have not seen. How do you set up the data and evaluation? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=timeseries">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/demand-forecast">Retail demand forecasting</a></li><li><a href="../../#/project/predictive-maintenance">Predictive maintenance from sensor data</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What makes time series different</h2>
+<p>A time series is a list of measurements in time order: daily sales, hourly electricity demand, a vibration sensor sampled a thousand times a second. Two properties set it apart from ordinary tabular data. <strong>Order matters</strong>, so shuffling destroys information. <strong>Neighbours are related</strong>, so today looks like yesterday and a reading looks like the one a millisecond earlier. That gives one golden rule: to predict a moment you may only use information available before it. Almost every serious mistake in forecasting breaks this rule, and almost every such mistake makes the backtest look better than reality.</p>
+<h2>Components</h2>
+<ul><li><strong>Trend:</strong> the long-term direction.</li><li><strong>Seasonality:</strong> a pattern with a fixed period (daily, weekly, yearly).</li><li><strong>Noise:</strong> what is left.</li><li><strong>Stationary</strong> series have a constant mean, variance and autocorrelation. Differencing removes a trend, and a log transform tames variance that grows with the level.</li></ul>
+<p>Worked example: weekday visitors are 100 and weekend visitors 150 in week 1, and every value is 10 higher in week 2. The weekly season is +50 at weekends and the trend is +10 per week, so the forecast for Saturday of week 3 is 160 + 10 = <strong>170</strong>.</p>
+<p><strong>Autocorrelation</strong> is the correlation of a series with itself k steps back. Peaks in the ACF at lags 24, 48 and 72 in hourly data reveal a daily pattern.</p>
+<h2>Baselines you must beat</h2>
+<table><tr><th>Baseline</th><th>Forecast</th></tr><tr><td>Naive</td><td>The last observed value</td></tr><tr><td>Seasonal naive</td><td>The value one season ago</td></tr><tr><td>Moving average</td><td>Mean of the last k values</td></tr><tr><td>Exponential smoothing</td><td><code>s[t] = alpha * x[t] + (1 - alpha) * s[t-1]</code></td></tr></table>
+<p>Smoothing 10, 14, 12 with alpha = 0.5 gives 10, 12, 12; with alpha = 0.2 it gives 10, 10.8, 11.04. A higher alpha reacts faster but is noisier. A model that cannot beat seasonal naive is not ready.</p>
+<h2>Turning a series into a supervised problem</h2>
+<p>Slide a window: the last <code>lookback</code> values are the features and the value <code>horizon</code> steps ahead is the target. Add lags (1, 7 and 365 for daily data), rolling means and standard deviations <strong>shifted</strong> so they exclude the target, calendar features, holidays and known future inputs such as planned prices. A series of 100 points with lookback 10 and horizon 1 gives 90 training rows.</p>
+<h2>Validation and leakage</h2>
+<p>Split <strong>by time</strong>, never at random. <strong>Walk-forward</strong> (rolling-origin) validation trains up to a cut-off, forecasts the horizon, moves the cut-off forward and repeats. Fit scalers and encoders on training data only, and fill gaps forwards, never backwards.</p>
+<p>Worked example of a flattering backtest: a model scores MASE 0.45 in the backtest and 1.05 live. The scaler was fitted on the whole series, a seven-day rolling mean included the target day, and gaps were back-filled. After fixing all three, the backtest gives 0.98, close to the live figure. That is the honest result.</p>
+<h2>Splitting by sensor or device</h2>
+<p>Sensor data usually come from many devices: pumps, motors, vehicles. Windows from one device share its signature (mounting, wear, noise), and overlapping windows are near-copies of each other: with a lookback of 100 and a stride of 10, neighbours share 90% of their readings. A random split therefore lets the model recognise devices instead of learning the pattern.</p>
+<p>Worked example: a pump-fault classifier scores 96% with a random split of windows but 81% when two of ten pumps are held out entirely. Only the second number describes a new pump. So:</p>
+<ul><li>Build windows <strong>inside</strong> each device’s series; a window must never run from one device into the next.</li><li>Split <strong>by device</strong>, and add a <strong>time</strong> split if the model will also face future data.</li><li>Fit normalisation on training devices only.</li><li>With few devices, use leave-one-device-out cross-validation and report the spread.</li><li>If the model will go to new sites, hold out whole sites.</li></ul>
+<h2>Temporal convolutional networks</h2>
+<p>A <strong>TCN</strong> stacks causal 1D convolutions: the output at time t sees only inputs up to t, which you get with left padding of (k − 1) × d steps. <strong>Dilations</strong> d space the filter taps apart and usually double at each level, so the <strong>receptive field</strong> grows exponentially:</p>
+<pre><code>receptive field = 1 + c × (k − 1) × sum(dilations)</code></pre>
+<p>Here k is the kernel size and c the number of convolutions per dilation (often 2 in residual blocks). With k = 3 and dilations 1, 2, 4 and 8, a plain stack sees 31 steps and a residual stack with two convolutions per block sees 61. To cover a week of hourly data (168 steps) with k = 2, the receptive field is 2ⁿ, so 8 levels (256) are needed. Nothing outside the receptive field can influence the output. Compared with RNNs, TCNs train in parallel across time and have stable gradients, which makes them a common choice for high-frequency sensor data.</p>
+<h2>Metrics and uncertainty</h2>
+<ul><li><strong>MAE</strong> and <strong>RMSE</strong> are in the data’s units; RMSE punishes large misses.</li><li><strong>MAPE</strong> breaks near zero. <strong>WAPE</strong> and <strong>sMAPE</strong> are alternatives.</li><li><strong>MASE</strong> is the MAE divided by the naive forecast’s MAE on the training data. It is scale-free, and below 1 means you beat naive.</li></ul>
+<p>Across series, raw MAE is dominated by the large ones. A model with MASE 0.5 on a big product and 1.5 on a small one has a mean MASE of 1.0, while the mean raw MAE hides the small series entirely. For decisions with asymmetric costs, forecast a quantile with <strong>pinball loss</strong>. If a shortage costs 3 and a surplus 1, order the 3 / (3 + 1) = 0.75 quantile. Check interval <strong>coverage</strong> in backtests.</p>
+<h2>Model families</h2>
+<ul><li><strong>Classical:</strong> ETS, ARIMA, SARIMA. Strong with few series and little data.</li><li><strong>Gradient-boosted trees</strong> on lag and calendar features: often the best choice for many series with extra inputs.</li><li><strong>Deep learning:</strong> LSTM, TCN, N-BEATS, transformers. These pay off with large data, many related series or high-frequency signals.</li></ul>
+<p>Monitor live error against the backtest and alert on sustained rises, because the world drifts.</p>
+<h2>Common mistakes</h2>
+<ul><li>Random splits, or windows that cross devices.</li><li>Rolling features that include the target; scalers fitted on all data; backward filling.</li><li>The same device in training and test when the model will meet new devices.</li><li>A TCN receptive field shorter than the pattern it must learn.</li><li>Averaging raw errors across series of different scales.</li><li>Comparing models on different test windows, or scoring in log space.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why split sensor data by device? <em>Windows from one device are correlated, so a random split rewards recognising the device and overstates accuracy on new devices.</em></li><li>k = 3, one convolution per level, dilations 1, 2 and 4: what is the receptive field? <em>1 + 2 × 7 = 15 steps.</em></li><li>MASE is 1.2. What does that mean? <em>The model’s error is 20% larger than the naive forecast’s, so it loses to naive.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/timeseries">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

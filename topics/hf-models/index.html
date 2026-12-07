@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hugging Face models, pipelines and embeddings: lessons and interview questions | AI…</title>
+<meta name="description" content="Not every problem needs a large generative model behind an API. Many everyday tasks, such as tagging reviews, routing tickets, finding similar items or…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/hf-models/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Hugging Face models, pipelines and embeddings">
+<meta property="og:description" content="Not every problem needs a large generative model behind an API. Many everyday tasks, such as tagging reviews, routing tickets, finding similar items or…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/hf-models/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-hf-models.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hugging Face models, pipelines and embeddings: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/hf-models";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Hugging Face models, pipelines and embeddings","description":"Not every problem needs a large generative model behind an API. Many everyday tasks, such as tagging reviews, routing tickets, finding similar items or…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/hf-models/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>Hugging Face models, pipelines and embeddings</h1>
+<p class="lead">Not every problem needs a large generative model behind an API. Many everyday tasks, such as tagging reviews, routing tickets, finding similar items or searching a catalogue by meaning, are done faster, cheaper and more privately with small open models from the Hugging Face Hub running on your own hardware. Interviewers want to know that you can pick a sensible model, use it correctly (tokeniser, batching, pooling) and get it into a workflow that is reproducible and safe.</p>
+<p><a class="btn primary big" href="../../#/topic/hf-models">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>The Hub and model cards <span class="muted small">· 8 steps</span></li><li>Pipelines <span class="muted small">· 8 steps</span></li><li>Tokenisers and batches <span class="muted small">· 8 steps</span></li><li>Under the pipeline <span class="muted small">· 8 steps</span></li><li>Embeddings <span class="muted small">· 8 steps</span></li><li>Embeddings in workflows <span class="muted small">· 8 steps</span></li><li>Running models efficiently and safely <span class="muted small">· 8 steps</span></li><li>Case study: tagging store reviews and tickets <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is the Hugging Face Hub, and what do you check before using a model from it? <span class="lv lv-easy">Easy</span></li><li>What does a Hugging Face pipeline do? <span class="lv lv-easy">Easy</span></li><li>What are embeddings, and what can you do with them? <span class="lv lv-easy">Easy</span></li><li>How do you turn a transformer’s token outputs into one sentence embedding? <span class="lv lv-medium">Medium</span></li><li>How would you build semantic search over a catalogue with Hugging Face models? <span class="lv lv-medium">Medium</span></li><li>When would you use a zero-shot classifier and when would you fine-tune one? <span class="lv lv-medium">Medium</span></li><li>How do you run a Hugging Face model efficiently over a million texts? <span class="lv lv-medium">Medium</span></li><li>Design a ticket-triage system for an online music store using Hugging Face models. <span class="lv lv-hard">Hard</span></li><li>Your embedding search gives poor results for domain terms such as product codes and genre slang. How do you debug and fix it? <span class="lv lv-hard">Hard</span></li><li>What do you need to think about when taking a Hugging Face model into production? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=hf-models">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Sentiment and topic tagging of customer reviews with ready-made models</li><li>Semantic search over product catalogues with sentence embeddings</li><li>Near-duplicate detection of support tickets</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Why it matters</h2>
+<p>Not every problem needs a large generative model behind an API. Many everyday tasks, such as tagging reviews, routing tickets, finding similar items or searching a catalogue by meaning, are done faster, cheaper and more privately with small open models from the Hugging Face Hub running on your own hardware. Interviewers want to know that you can pick a sensible model, use it correctly (tokeniser, batching, pooling) and get it into a workflow that is reproducible and safe.</p>
+<h2>The Hub</h2>
+<p>The Hub hosts models, datasets and Spaces (demo apps), each in a git-based repository with a history. Choosing a model is a small engineering decision:</p>
+<ul><li><strong>Model card</strong>: task, training data and languages, evaluation, limitations and biases.</li><li><strong>Licence</strong>: some open weights forbid commercial use.</li><li><strong>Size</strong>: parameters × bytes per value. A 110 M model takes 440 MB in float32 and 220 MB in float16.</li><li><strong>Your data</strong>: test on a labelled sample of your own; popularity is not evidence.</li></ul>
+<p>Pin the <strong>revision</strong> of both model and tokeniser, so the files cannot change under you.</p>
+<h2>Pipelines</h2>
+<p><code>pipeline(task, model=...)</code> performs three steps: tokenise, run the model, post-process. For a classifier the model returns <strong>logits</strong>, and post-processing applies softmax and the <code>id2label</code> mapping.</p>
+<p>Worked example: logits [2.0, 0.0] for [POSITIVE, NEGATIVE]. e² ≈ 7.389, so P(POSITIVE) = 7.389 / 8.389 ≈ <strong>0.881</strong>. Only differences between logits matter: [5.0, 3.0] gives the same result.</p>
+<p>The <strong>zero-shot</strong> pipeline takes label names at run time. A common implementation checks, for each label, whether the text entails &quot;This text is about &lt;label&gt;&quot;, so it needs one model pass per label: great for prototypes, slow and less accurate at scale.</p>
+<p>For control over batching and devices, load <code>AutoTokenizer</code> and an <code>AutoModelFor...</code> class yourself, call <code>model.eval()</code> and run under <code>torch.no_grad()</code>. A task head that was not in the checkpoint starts with random weights and must be trained.</p>
+<h2>Tokenisers and batches</h2>
+<p>A tokeniser maps text to subword <strong>input ids</strong>, adds special tokens and returns an <strong>attention mask</strong>. It must come from the same checkpoint as the model; a different mapping garbles inputs silently. Batches must be rectangular: short sequences are <strong>padded</strong> (mask 0) and long ones <strong>truncated</strong>, often at 512 tokens, which silently drops the rest of a long document, so chunk long texts. Sequences of 3, 5 and 2 tokens padded to 5 waste 5 of 15 positions; sorting texts by length before batching cuts that waste.</p>
+<h2>Embeddings</h2>
+<p>An embedding model maps a text to a fixed-length vector such that similar meanings point in similar directions. The encoder outputs one vector per token, so you <strong>pool</strong>: usually a mean over real tokens using the mask, then normalise to length 1 so that a dot product is the cosine similarity. Use a model trained for sentence similarity.</p>
+<p>Worked example: token vectors [1, 2] and [3, 4] plus a padding vector [9, 9]. The masked mean is [2, 3]; its length is √13 ≈ 3.606, so the embedding is about <strong>[0.555, 0.832]</strong>. Without the mask the mean would be [4.33, 5.0], and the same sentence would embed differently depending on its batch.</p>
+<h2>Embeddings in workflows</h2>
+<p>Embed documents once, offline; at query time embed only the query and rank by cosine similarity.</p>
+<p>Worked example: query [0.6, 0.8] against &quot;Quiet Keys for Sleep&quot; [0.8, 0.6], &quot;Thrash Metal Live&quot; [1, 0] and &quot;Soft Jazz Evenings&quot; [0, 1] gives scores 0.96, 0.60 and 0.80, so the ranking is Quiet Keys, Soft Jazz, Thrash Metal, although &quot;calm piano music&quot; shares no word with the winner.</p>
+<table><tr><th>Use</th><th>How</th></tr><tr><td>Semantic search</td><td>Nearest documents to the query vector</td></tr><tr><td>Classification</td><td>Logistic regression on embeddings, a few hundred labels</td></tr><tr><td>Deduplication</td><td>Pairs above a threshold tuned on labelled pairs</td></tr><tr><td>Themes</td><td>Cluster a week of tickets</td></tr></table>
+<p>Embeddings blur exact identifiers such as catalogue numbers, so combine them with keyword search. Vectors from different models live in different spaces and cannot be compared. Storage adds up: 1,000,000 vectors of 768 float32 values take about 3.1 GB.</p>
+<h2>Running models in production</h2>
+<p>Batch, sort by length, use a GPU and half precision, and pick the smallest model that meets the bar. In one sizing example, sorting by length took a nightly run over 1,000,000 reviews from 42 to 17 minutes, and half precision to about 10, with the same model. Bake pinned weights into the container image and load them offline; prefer safetensors over pickle files, which can execute code when loaded; never enable remote code for unreviewed repositories; monitor accuracy and the label mix for drift.</p>
+<h2>Common mistakes</h2>
+<ul><li>Choosing by download count instead of testing on your own data and checking the licence.</li><li>Loading the tokeniser from a different checkpoint than the model.</li><li>Mean pooling without the attention mask; forgetting to normalise.</li><li>Comparing embeddings from two different models.</li><li>Truncating long documents without noticing.</li><li>Calling a pipeline one text at a time on large jobs.</li><li>Downloading models at start-up in production; unpinned revisions.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why does a zero-shot classifier get slower as you add labels? <em>It runs one entailment pass per candidate label.</em></li><li>What happens if you mean-pool without the mask? <em>Padding is averaged in, so embeddings depend on the batch.</em></li><li>How much memory do 335 M parameters take in float16? <em>About 670 MB.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/hf-models">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

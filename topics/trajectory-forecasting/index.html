@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trajectory forecasting and its metrics: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="Forecasting questions test whether you can define the task precisely, choose honest metrics, build leak-free data, respect strong simple baselines and…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/trajectory-forecasting/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Trajectory forecasting and its metrics">
+<meta property="og:description" content="Forecasting questions test whether you can define the task precisely, choose honest metrics, build leak-free data, respect strong simple baselines and…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/trajectory-forecasting/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-trajectory-forecasting.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trajectory forecasting and its metrics: Topic · Research track: event vision, forecasting and uncertainty">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/trajectory-forecasting";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Trajectory forecasting and its metrics","description":"Forecasting questions test whether you can define the task precisely, choose honest metrics, build leak-free data, respect strong simple baselines and…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/trajectory-forecasting/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Research track: event vision, forecasting and uncertainty</p>
+<h1>Trajectory forecasting and its metrics</h1>
+<p class="lead">Forecasting questions test whether you can define the task precisely, choose honest metrics, build leak-free data, respect strong simple baselines and recognise when a gain is real. Expect to compute ADE and FDE by hand, explain why constant velocity is hard to beat, and describe how you would evaluate manoeuvres and multiple futures.</p>
+<p><a class="btn primary big" href="../../#/topic/trajectory-forecasting">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>What forecasting is <span class="muted small">· 8 steps</span></li><li>ADE, FDE and mIoU <span class="muted small">· 8 steps</span></li><li>Constant velocity and Kalman baselines <span class="muted small">· 8 steps</span></li><li>LSTM and Transformer forecasters <span class="muted small">· 8 steps</span></li><li>Splits and leakage <span class="muted small">· 8 steps</span></li><li>Manoeuvres and harder subsets <span class="muted small">· 8 steps</span></li><li>Multiple futures <span class="muted small">· 8 steps</span></li><li>Common mistakes and interview drill <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Define ADE and FDE and explain why papers report both. <span class="lv lv-easy">Easy</span></li><li>Why is the constant-velocity model such an important baseline? <span class="lv lv-easy">Easy</span></li><li>What are the observation and prediction horizons, and how would you choose them? <span class="lv lv-easy">Easy</span></li><li>Walk me through building a forecasting dataset from tracked sequences. <span class="lv lv-medium">Medium</span></li><li>Compare LSTM and Transformer trajectory forecasters. <span class="lv lv-medium">Medium</span></li><li>How would you use a Kalman filter to forecast a trajectory, and what are its limits? <span class="lv lv-medium">Medium</span></li><li>Explain multi-future prediction and the minADE and minFDE metrics. <span class="lv lv-medium">Medium</span></li><li>Your learned forecaster beats constant velocity overall but not on manoeuvre segments. What do you do next? <span class="lv lv-hard">Hard</span></li><li>You get a surprisingly large improvement over published results. How do you check it is real? <span class="lv lv-hard">Hard</span></li><li>Design the forecasting component of a drone collision-avoidance system. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=trajectory-forecasting">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Predicting where pedestrians, cars and cyclists will be for driver assistance and planning</li><li>Anticipating drone and aircraft motion for collision avoidance</li><li>Sports analytics and robot navigation in crowds</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Forecasting questions test whether you can define the task precisely, choose honest metrics, build leak-free data, respect strong simple baselines and recognise when a gain is real. Expect to compute ADE and FDE by hand, explain why constant velocity is hard to beat, and describe how you would evaluate manoeuvres and multiple futures.</p>
+<h2>The task</h2>
+<p>A tracker estimates where an object is now; a forecaster predicts where it will be. The input is the recent track over the <strong>observation horizon</strong>, and the output is a sequence of future positions over the <strong>prediction horizon</strong>. Horizons are given in seconds and converted with the frame rate. At 30 fps, observing 0.4 s is 12 steps, and predicting 0.4 s and 0.8 s is 12 and 24 steps, so each sample needs 36 consecutive tracked positions. Results are reported per horizon because errors grow quickly with time.</p>
+<h2>Metrics</h2>
+<p>At each step the <strong>displacement error</strong> is the Euclidean distance between predicted and true positions.</p>
+<ul><li><strong>ADE</strong>: the mean error over all forecast steps (and samples).</li><li><strong>FDE</strong>: the error at the last step, averaged over samples.</li><li><strong>mIoU</strong>: when forecasting boxes, the mean intersection over union over the horizon, which also checks size.</li></ul>
+<p>Worked example: true future (10, 0), (20, 0), (30, 0); predicted (10, 0), (20, 3), (34, 3). Errors are 0, 3 and √(4² + 3²) = 5, so <strong>ADE = 2.67</strong> and <strong>FDE = 5</strong>.</p>
+<p>Units and definitions matter. A pixel error at 640 × 360 is twice as large, relative to the scene, as the same pixel error at 1280 × 720. An ADE on box corners is not an ADE on centres. If a table shows FDE smaller than ADE while errors should grow along the path, suspect swapped columns or a different metric.</p>
+<h2>Baselines</h2>
+<p><strong>Constant position</strong> keeps the object still; <strong>constant velocity</strong> (CV) extends the latest velocity. Over short horizons objects have inertia, so CV is surprisingly strong, and a learned model is interesting only by how much it beats it. A <strong>CV Kalman filter</strong> gives a better velocity than two raw points: filter the observed track, then run only predict steps over the horizon. The mean follows a straight line and the covariance grows each step. Tune its noise settings on validation forecast error.</p>
+<p>Worked example: observed (0, 0), (2, 1), (4, 1), (7, 2). Using the last step, v = (3, 1) and the forecast two steps ahead is (13, 4). Averaging over three steps, v = (7, 2) / 3 and the forecast is about (11.67, 3.33). Short windows react faster; longer ones resist noise.</p>
+<p>CV fails on manoeuvres. Under an ignored constant acceleration a, its error after time t is ½at². With a = 2 m/s², that is 0.16 m at 0.4 s and 0.64 m at 0.8 s: doubling the horizon quadruples the error.</p>
+<h2>Learned forecasters</h2>
+<p>An <strong>LSTM encoder–decoder</strong> reads the history into a hidden state and rolls out the future, often feeding back its own predictions. A <strong>Transformer</strong> embeds each step with a positional encoding, attends over all of them, and can output all future steps at once, which avoids compounding errors. Useful habits for both:</p>
+<ul><li>predict <strong>offsets</strong> from the last observed position;</li><li>give <strong>velocities</strong> as inputs;</li><li>predict a <strong>residual</strong> on top of a CV or Kalman forecast, so the network learns only what physics misses;</li><li>fit normalisation on training data only.</li></ul>
+<p>An autoregressive decoder trained only on ground-truth previous steps meets its own errors for the first time at test: this exposure bias can make errors snowball.</p>
+<h2>Data and leakage</h2>
+<p>Samples are windows cut from long sequences with a small stride. With 36-step windows and stride 3, neighbouring windows share 33 positions. A random window split puts near-copies of training samples in the test set, so the model looks far better than it will be on new recordings. <strong>Split by sequence</strong>, keep validation sequences for tuning and checkpoint selection, and touch the test set once.</p>
+<h2>Evaluate where it matters</h2>
+<p>Overall averages are dominated by easy, smooth motion. Report <strong>manoeuvre segments</strong> separately, for example windows where the true future deviates from the CV forecast by more than a threshold.</p>
+<table><tr><th>Model</th><th>Straight (900)</th><th>Manoeuvre (100)</th><th>Overall</th></tr><tr><td>CV</td><td>10</td><td>60</td><td>15.0</td></tr><tr><td>A</td><td>9</td><td>66</td><td>14.7</td></tr><tr><td>B</td><td>11</td><td>45</td><td>14.4</td></tr></table>
+<p>Both models beat CV overall, but only B helps on manoeuvres, which is what a collision-avoidance planner needs.</p>
+<h2>Multiple futures</h2>
+<p>From the same history an object might turn left, turn right or continue. A single forecast trained with squared error predicts the average, which can match none of them. Multi-future models output K hypotheses. <strong>minADE_K</strong> and <strong>minFDE_K</strong> score the closest one. They fall as K grows, even with random extra guesses, so compare at the same K and state the convention: some benchmarks take each minimum independently, others report the ADE of the hypothesis with the best FDE. Add probability-aware measures, such as likelihood or the coverage of calibrated regions.</p>
+<h2>Common mistakes</h2>
+<ul><li>Random window splits instead of sequence splits.</li><li>Mixing metrics, resolutions or sample sets in one column.</li><li>Missing or untuned constant-velocity and Kalman baselines.</li><li>Only overall numbers; nothing on manoeuvres.</li><li>One seed, and gains smaller than the run-to-run spread.</li><li>minADE at large K compared with single-output models.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Errors grow linearly from 1 px to 12 px over 12 steps. ADE and FDE? <em>6.5 and 12.</em></li><li>Why does a random window split flatter results? <em>Overlapping windows put near-copies of training samples into the test set.</em></li><li>Hypothesis A has ADE 4, FDE 9; B has ADE 5, FDE 6. Independent minimums? <em>minADE 4 and minFDE 6, from different hypotheses.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/trajectory-forecasting">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

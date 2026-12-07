@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: backtracking: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Backtracking builds a solution one choice at a time. After each choice it explores everything that can follow, then undoes the choice and tries the next…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-backtracking/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: backtracking">
+<meta property="og:description" content="Backtracking builds a solution one choice at a time. After each choice it explores everything that can follow, then undoes the choice and tries the next…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-backtracking/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-backtracking.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: backtracking: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-backtracking";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: backtracking","description":"Backtracking builds a solution one choice at a time. After each choice it explores everything that can follow, then undoes the choice and tries the next…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-backtracking/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: backtracking</h1>
+<p class="lead">Backtracking builds a solution one choice at a time. After each choice it explores everything that can follow, then undoes the choice and tries the next option. It is a depth-first walk over a tree of partial solutions: the root is the empty solution, each edge is a choice, and each leaf is a complete candidate.</p>
+<p><a class="btn primary big" href="../../#/topic/pat-backtracking">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognising a backtracking problem <span class="muted small">· 10 steps</span></li><li>The template, step by step <span class="muted small">· 10 steps</span></li><li>A worked problem traced by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Permutations <span class="muted small">· 7 steps</span></li><li>Grid search: finding a word <span class="muted small">· 7 steps</span></li><li>Generating only valid results <span class="muted small">· 7 steps</span></li><li>Mock interview: letters from phone digits <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is backtracking and how is it different from brute force? <span class="lv lv-easy">Easy</span></li><li>Write down the template of a backtracking function and explain where bugs usually appear. <span class="lv lv-medium">Medium</span></li><li>How would you count the ways to place n queens on an n by n board, and how do you make it fast? <span class="lv lv-hard">Hard</span></li><li>A backtracking solution is too slow. What do you look at first? <span class="lv lv-hard">Hard</span></li><li>How do you generate all subsets of a list of distinct numbers, and how many are there? <span class="lv lv-easy">Easy</span></li><li>Why must you append a copy of the working list when recording a result? <span class="lv lv-easy">Easy</span></li><li>Generate all valid strings of n pairs of parentheses. <span class="lv lv-medium">Medium</span></li><li>Find all combinations of candidates that sum to a target when each candidate may be reused. <span class="lv lv-medium">Medium</span></li><li>Does a word exist in a grid of letters, moving between adjacent cells without reusing a cell? Explain your search and pruning. <span class="lv lv-hard">Hard</span></li><li>How would you write a sudoku solver, and how do you keep it fast? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-backtracking">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Constraint solvers for timetables, sudoku-style puzzles and configuration problems try a choice, check the rules, and undo it when a rule breaks</li><li>Regular-expression engines and parsers try one alternative at a time and step back to the last choice when a match fails</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p><strong>Backtracking</strong> builds a solution one choice at a time. After each choice it explores everything that can follow, then <strong>undoes</strong> the choice and tries the next option. It is a depth-first walk over a tree of partial solutions: the root is the empty solution, each edge is a choice, and each leaf is a complete candidate.</p>
+<p>Use it when you must <strong>list</strong> or <strong>search</strong> all arrangements: subsets, permutations, combinations, placements (n-queens, sudoku), paths in a grid (word search), or strings that follow rules (valid parentheses). The search space is usually exponential, 2ⁿ subsets or n! permutations, so the craft is in <strong>pruning</strong>: abandoning a partial solution as soon as it cannot lead to a valid answer. Pruning does not change the worst case, but it often removes most of the tree.</p>
+<p>Backtracking differs from brute force in that it checks rules <strong>while building</strong>, not after. Generating all 8 binary strings of length 3 and then filtering is brute force; refusing to place a 1 after a 1 is backtracking.</p>
+<h2>Template: choose, explore, un-choose</h2>
+<pre><code>def go(state):
+    if complete(state):
+        result.append(state.path[:])     # a copy
+        return
+    for choice in options(state):
+        if not valid(choice, state):
+            continue                     # prune
+        apply(choice, state)             # choose
+        go(state)                        # explore
+        undo(choice, state)              # un-choose</code></pre>
+<p>Whatever <code>apply</code> changes, <code>undo</code> must restore, in reverse order.</p>
+<h2>Variants</h2>
+<ul><li><strong>Subsets:</strong> at index i, skip or take <code>nums[i]</code>; record at the end. 2ⁿ results.</li><li><strong>Combinations:</strong> loop from a <code>start</code> index so you never go back to earlier items; pass <code>i + 1</code> for &quot;each item once&quot;, <code>i</code> for &quot;reuse allowed&quot;.</li><li><strong>Permutations:</strong> a <code>used</code> array, or swapping in place. n! results.</li><li><strong>Duplicates in the input:</strong> sort and skip a value equal to the previous one at the same level, or pick by value from a Counter.</li></ul>
+<h2>Worked example 1: subsets of [1, 2]</h2>
+<p><code>go(i)</code>: skip first, then take.</p>
+<table><tr><th>Path of decisions</th><th>current at record</th></tr><tr><td>skip 1, skip 2</td><td>[]</td></tr><tr><td>skip 1, take 2</td><td>[2]</td></tr><tr><td>take 1, skip 2</td><td>[1]</td></tr><tr><td>take 1, take 2</td><td>[1, 2]</td></tr></table>
+<p>Four subsets, 2². If you append <code>current</code> instead of a copy, all four entries become the same list and end as [[], [], [], []].</p>
+<h2>Worked example 2: combination sum</h2>
+<p>Candidates [2, 3, 5] (sorted), target 8, reuse allowed.</p>
+<table><tr><th>Path</th><th>Remainder</th><th>Result</th></tr><tr><td>[2, 2, 2, 2]</td><td>0</td><td>record</td></tr><tr><td>[2, 2, 3]</td><td>1</td><td>break: 3 &gt; 1</td></tr><tr><td>[2, 3, 3]</td><td>0</td><td>record</td></tr><tr><td>[2, 5]</td><td>1</td><td>break</td></tr><tr><td>[3, 5]</td><td>0</td><td>record</td></tr><tr><td>[5]</td><td>3</td><td>break: 5 &gt; 3</td></tr></table>
+<p>Answer [[2, 2, 2, 2], [2, 3, 3], [3, 5]]. The start index stops [3, 2, 3] from appearing as a second copy of [2, 3, 3]; sorting lets one failed candidate end the whole loop.</p>
+<h2>Worked example 3: no &quot;11&quot; in a binary string</h2>
+<p>Length 3: from &quot;1&quot; the branch &quot;11&quot; is cut at once, which also removes &quot;110&quot; and &quot;111&quot;; from &quot;01&quot; the branch &quot;011&quot; is cut. Results 000, 001, 010, 100, 101: 5 of 8, and the counts for lengths 1, 2, 3, 4 are 2, 3, 5, 8.</p>
+<h2>Complexity</h2>
+<table><tr><th>Problem</th><th>Results</th><th>Typical cost</th></tr><tr><td>Subsets</td><td>2ⁿ</td><td>O(n · 2ⁿ) with copies</td></tr><tr><td>Permutations</td><td>n!</td><td>O(n · n!)</td></tr><tr><td>Combinations of k from n</td><td>C(n, k)</td><td>O(k · C(n, k))</td></tr><tr><td>Valid parentheses, n pairs</td><td>Catalan number</td><td>about 4ⁿ / n^1.5</td></tr><tr><td>Word search, length L</td><td>yes or no</td><td>O(m · n · 3^L)</td></tr><tr><td>N-queens</td><td>2 for n = 4, 92 for n = 8</td><td>far below n^n with column and diagonal sets</td></tr></table>
+<h2>Common mistakes</h2>
+<ul><li><strong>Appending the working list</strong> instead of a copy.</li><li><strong>Forgetting to undo</strong> a change (a visited mark, a count, a used flag), which poisons every later branch.</li><li><strong>Duplicate results</strong> from not using a start index, or not skipping repeated values after sorting.</li><li><strong>Pruning too late:</strong> checking the rule only at the leaves.</li><li><strong>Exploring visited cells</strong> in grid searches; mark on entry, restore on exit.</li><li><strong>Recomputing the same state</strong> many times: if states repeat, add memoisation (and the problem may really be DP).</li></ul>
+<h2>How to talk about it</h2>
+<p>Describe the decision tree (&quot;at each level I choose the next digit&quot;), say what is recorded and when, name the pruning rule, and give the size of the search space. Mention how you avoid duplicates and that you copy the path when recording.</p>
+<h2>Check yourself</h2>
+<ul><li>Why pass <code>i</code> rather than <code>i + 1</code> in combination sum? <em>It lets the same candidate be used again without going back to earlier ones.</em></li><li>How many distinct permutations does [1, 1, 2] have? <em>3.</em></li><li>What does pruning change: the worst case or the typical case? <em>Usually only the typical case; the worst case stays exponential.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-backtracking">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

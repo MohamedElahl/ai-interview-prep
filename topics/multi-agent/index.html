@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-agent systems: communication, coordination and orchestration: lessons and interview…</title>
+<meta name="description" content="A single agent with a long history and many tools eventually gets confused: its context fills up, tool choice degrades and nobody checks its work. Splitting…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/multi-agent/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Multi-agent systems: communication, coordination and orchestration">
+<meta property="og:description" content="A single agent with a long history and many tools eventually gets confused: its context fills up, tool choice degrades and nobody checks its work. Splitting…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/multi-agent/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-multi-agent.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Multi-agent systems: communication, coordination and orchestration: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/multi-agent";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Multi-agent systems: communication, coordination and orchestration","description":"A single agent with a long history and many tools eventually gets confused: its context fills up, tool choice degrades and nobody checks its work. Splitting…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/multi-agent/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>Multi-agent systems: communication, coordination and orchestration</h1>
+<p class="lead">A single agent with a long history and many tools eventually gets confused: its context fills up, tool choice degrades and nobody checks its work. Splitting work across agents with clear roles, their own tools and clean contexts can fix that, but it also multiplies tokens, latency, hand-offs and places to fail. Interviewers want to hear when a team of agents is worth it, how agents talk to each other, how they are coordinated and paused for people, how you test them before users arrive, and how you run many of them under a provider’s rate limit.</p>
+<p><a class="btn primary big" href="../../#/topic/multi-agent">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>From one agent to a team <span class="muted small">· 8 steps</span></li><li>Messages and communication patterns <span class="muted small">· 8 steps</span></li><li>Timeouts, failures and concurrency <span class="muted small">· 8 steps</span></li><li>MCP and agent-to-agent protocols <span class="muted small">· 8 steps</span></li><li>Coordination: routing, shared state and human approval <span class="muted small">· 8 steps</span></li><li>Testing with simulations <span class="muted small">· 8 steps</span></li><li>Orchestration under rate limits <span class="muted small">· 8 steps</span></li><li>Case study: a monthly business review <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>When would you use several agents instead of one? <span class="lv lv-easy">Easy</span></li><li>Compare publish/subscribe, request–reply and a shared blackboard for agent communication. <span class="lv lv-easy">Easy</span></li><li>What is the Model Context Protocol, and why does it matter? <span class="lv lv-easy">Easy</span></li><li>How would you design the supervisor pattern for a support desk? <span class="lv lv-medium">Medium</span></li><li>How do you add human approval to a multi-agent workflow? <span class="lv lv-medium">Medium</span></li><li>How would you test a multi-agent assistant before real users see it? <span class="lv lv-medium">Medium</span></li><li>In a planner, executor and critic loop, how do you make sure it ends and that the result is right? <span class="lv lv-medium">Medium</span></li><li>You need 20 analyst agents to answer questions in parallel under a provider rate limit. How do you orchestrate them? <span class="lv lv-hard">Hard</span></li><li>A multi-agent monthly report contains wrong numbers. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>Design a multi-agent support desk for an online music store. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=multi-agent">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Support desks where a supervisor routes tickets to billing, catalogue and refund specialists</li><li>Report pipelines with planner, analyst, critic and writer agents</li><li>Event-driven back offices where agents react to orders and refunds</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Why it matters</h2>
+<p>A single agent with a long history and many tools eventually gets confused: its context fills up, tool choice degrades and nobody checks its work. Splitting work across agents with clear roles, their own tools and clean contexts can fix that, but it also multiplies tokens, latency, hand-offs and places to fail. Interviewers want to hear when a team of agents is worth it, how agents talk to each other, how they are coordinated and paused for people, how you test them before users arrive, and how you run many of them under a provider’s rate limit.</p>
+<h2>When to use several agents</h2>
+<p>Split when sub-tasks need different tools or expertise, when independent parts can run in parallel, or when separate checking adds real value. Otherwise start with one agent.</p>
+<p>Common shapes: a <strong>supervisor</strong> that routes work to specialists; a <strong>pipeline</strong> of fixed roles such as planner → executor → critic → writer; <strong>peer-to-peer</strong> hand-offs; and <strong>swarms</strong> of simple agents. Business systems mostly use supervisors and pipelines because the order of steps is traceable.</p>
+<p>Worked example: a monthly sales brief written by one agent used 18,000 tokens and got 2 of 12 figures wrong. A planner, executor, critic and writer team used 41,000 tokens, about 2.3 times as many, and got none wrong, because the critic re-ran the SQL behind each figure. Whether 2.3 times the tokens is worth it depends on who reads the brief.</p>
+<h2>Communication</h2>
+<p>Every message type should have a schema (sender, type, id, timestamp, typed payload), validated on arrival. Three patterns:</p>
+<table><tr><th>Pattern</th><th>How it works</th><th>Good for</th></tr><tr><td>Request–reply</td><td>Ask one agent, wait with a timeout</td><td>Simple calls, clear ownership</td></tr><tr><td>Publish/subscribe</td><td>Publish on a topic; all subscribers react</td><td>Fan-out, adding consumers later</td></tr><tr><td>Blackboard</td><td>Shared state that all read and write</td><td>Graph frameworks, collaboration</td></tr></table>
+<p>A store event bus might send <code>invoice.created</code> to fraud checks, a notifier, analytics and an audit logger subscribed to <code>invoice.*</code>. A crashing subscriber must not stop the others: catch the error, record a <strong>dead letter</strong> and carry on. Queues often deliver <strong>at least once</strong>, so handlers de-duplicate by message id.</p>
+<p>Every call between agents needs a timeout. Independent calls can run concurrently with <code>asyncio.gather</code>: agents taking 4, 3 and 5 seconds finish in 5 seconds instead of 12. Concurrency does not raise the rate limit.</p>
+<h2>MCP and agent-to-agent protocols</h2>
+<p>The <strong>Model Context Protocol</strong> standardises how a client connects to servers that offer tools, resources and prompts, locally over standard input and output or remotely over HTTP. Four agents needing five tools need 20 point-to-point integrations, or 5 servers’ worth of tools plus 4 clients, 9 pieces, with MCP. <strong>Agent-to-agent</strong> protocols let agents from different teams discover each other and delegate tasks. Both widen the attack surface: a third-party server’s tool descriptions and results can carry injected instructions, so review, pin and restrict servers.</p>
+<h2>Coordination</h2>
+<p>A supervisor’s routing is a classification problem: distinct specialist descriptions, a structured decision, and a labelled test set. In graph frameworks such as LangGraph, routing is a <strong>conditional edge</strong> over shared state, and concurrent writes to that state need a merge rule, such as appending to a list.</p>
+<p>For risky actions, the rule belongs in code. The graph <strong>interrupts</strong> before the action, a <strong>checkpointer</strong> saves the state, a person approves, edits or rejects, and the run <strong>resumes</strong>, even days later. Worked example: refunds up to 20 are automatic; a request for 45.00 pauses, the manager approves next morning, the graph resumes and publishes <code>refund.approved</code>. Tests assert both that the run paused and that the refund exists after approval.</p>
+<h2>Testing with simulations</h2>
+<p><strong>Simulated users</strong> are model-driven personas with goals and temperaments: angry, confused, rambling or rule-breaking. Each conversation ends with a check of the outcome, and runs are repeated because results vary; 24 passes out of 3 personas × 10 conversations is 80%. Simulations only test the population they contain, so seed personas from real transcripts. Agent-based games make the same point: in ten rounds of a pricing game (payoffs 5, 3, 1, 0), tit-for-tat scores 9 against always-undercut, which scores 14, yet two tit-for-tat players earn 30 each.</p>
+<h2>Orchestration under rate limits</h2>
+<p>Assign work by round-robin, least-busy or a pull-based queue; the last two cope better with uneven jobs. The provider’s limit sets a floor: N calls at L per minute take at least N / L minutes. Twelve 20-second jobs on 4 workers with at most 6 starts per minute finish at 100 s instead of 60 s; more workers would not help, a higher limit would. Use a queue and a concurrency cap (back-pressure), back-off with jitter for the 429s that remain, and watch p95 latency and queue time. Fan-outs need partial results: 20 analysts that each fail 5% of the time all succeed only about 36% of the time.</p>
+<h2>Common mistakes</h2>
+<ul><li>Building a team of agents before a single agent has been measured.</li><li>Hand-offs in prose instead of structured data, so figures get lost or altered.</li><li>Letting models do arithmetic instead of tools; a critic that only gives opinions.</li><li>No timeouts, no failure isolation, no de-duplication.</li><li>Approval rules written only in prompts.</li><li>Planner–critic loops without a revision cap.</li><li>More concurrent workers than the rate limit allows.</li><li>Simulations with only polite personas.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Three independent agents take 4, 3 and 5 s. How long concurrently? <em>5 s.</em></li><li>What must handlers do under at-least-once delivery? <em>De-duplicate by message id.</em></li><li>120 calls at 30 per minute: what is the minimum time? <em>4 minutes.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/multi-agent">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

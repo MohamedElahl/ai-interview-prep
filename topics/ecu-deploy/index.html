@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ECU and automotive software deployment: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="An ECU (electronic control unit) is an embedded computer in a vehicle. A modern car has dozens of them. Small ECUs use microcontrollers with kilobytes to a…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/ecu-deploy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="ECU and automotive software deployment">
+<meta property="og:description" content="An ECU (electronic control unit) is an embedded computer in a vehicle. A modern car has dozens of them. Small ECUs use microcontrollers with kilobytes to a…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/ecu-deploy/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-ecu-deploy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ECU and automotive software deployment: Topic · Deployment: C++, GPU, ECU and cloud">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/ecu-deploy";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ECU and automotive software deployment","description":"An ECU (electronic control unit) is an embedded computer in a vehicle. A modern car has dozens of them. Small ECUs use microcontrollers with kilobytes to a…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/ecu-deploy/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deployment: C++, GPU, ECU and cloud</p>
+<h1>ECU and automotive software deployment</h1>
+<p class="lead">An ECU (electronic control unit) is an embedded computer in a vehicle. A modern car has dozens of them. Small ECUs use microcontrollers with kilobytes to a few megabytes of memory and no operating system beyond a small real-time kernel. Driver-assistance computers use multi-core processors with accelerators. Putting a model on an ECU is less about the model and more about proving that it fits, always finishes in time, talks correctly on the bus and fails safely.</p>
+<p><a class="btn primary big" href="../../#/topic/ecu-deploy">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>What is an ECU? <span class="muted small">· 9 steps</span></li><li>Talking on the bus <span class="muted small">· 10 steps</span></li><li>AUTOSAR, tests and standards <span class="muted small">· 10 steps</span></li><li>Putting a model on an ECU <span class="muted small">· 11 steps</span></li><li>Bus priority, CPU load and message protection <span class="muted small">· 12 steps</span></li><li>ECU bugs and debugging <span class="muted small">· 12 steps</span></li><li>Case study: radar blockage detection <span class="muted small">· 12 steps</span></li><li>Interview drill: ECU deployment <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Walk me through deploying an ML model on an automotive ECU. <span class="lv lv-hard">Hard</span></li><li>How do you test software that will run in a car before the car exists? <span class="lv lv-medium">Medium</span></li><li>What changes when your Python prototype has to become safety-related embedded code? <span class="lv lv-hard">Hard</span></li><li>What is an ECU? <span class="lv lv-easy">Easy</span></li><li>What do MIL, SIL, PIL and HIL mean? <span class="lv lv-easy">Easy</span></li><li>What is AUTOSAR and how does ML software fit into it? <span class="lv lv-easy">Easy</span></li><li>What are ASIL levels, and how does machine learning complicate the safety argument? <span class="lv lv-medium">Medium</span></li><li>What is worst-case execution time and how do you deal with it for ML inference? <span class="lv lv-medium">Medium</span></li><li>How do you version, calibrate and update ML models in a vehicle over its lifetime? <span class="lv lv-medium">Medium</span></li><li>A neural network is part of a safety-related function and can sometimes be wrong. How do you design the system so that it is still safe? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=ecu-deploy">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/tree-to-c">From a Python model to embedded C</a></li><li><a href="../../#/project/keyword-spotting">Keyword spotting on a microcontroller budget</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>The environment</h2>
+<p>An ECU (electronic control unit) is an embedded computer in a vehicle. A modern car has dozens of them. Small ECUs use microcontrollers with kilobytes to a few megabytes of memory and no operating system beyond a small real-time kernel. Driver-assistance computers use multi-core processors with accelerators. Putting a model on an ECU is less about the model and more about proving that it fits, always finishes in time, talks correctly on the bus and fails safely.</p>
+<h2>Constraints</h2>
+<ul><li><strong>Memory:</strong> flash for code and constants, RAM for data, limited stack.</li><li><strong>Timing:</strong> tasks run on fixed cycles (for example every 10 ms). Worst-case execution time must fit.</li><li><strong>No dynamic allocation</strong> in safety-related code. No recursion. Bounded loops.</li><li><strong>Numerics:</strong> often fixed point. Overflow and saturation are designed explicitly.</li></ul>
+<p>Worked example: a 10 ms task may use at most 7 ms. Reading inputs (0.4 ms), features (1.2), the model (2.5), a plausibility check (0.3) and writing outputs (0.2) total 4.6 ms worst case, leaving 2.4 ms of margin. Doubling the model step to 5.0 ms would make it 7.1 ms and break the allowance.</p>
+<h2>Scheduling</h2>
+<p>Total CPU utilisation is the sum of WCET ÷ period over all tasks. Under <strong>rate-monotonic</strong> scheduling the shortest period gets the highest priority, and a set of n tasks is guaranteed schedulable if utilisation is at most n × (2^(1/n) − 1): about 0.780 for three tasks and 0.757 for four. Tasks of 1 ms every 5 ms, 2 every 10 and 5 every 20 use 0.65, so they are guaranteed. Above the bound the test is inconclusive, not failed: run a response-time analysis. Obtain WCET by measurement on the target under stress, supported by static analysis, never by averaging PC runs.</p>
+<h2>Software architecture</h2>
+<table><tr><th></th><th>AUTOSAR Classic</th><th>AUTOSAR Adaptive</th></tr><tr><td>Hardware</td><td>Microcontrollers</td><td>High-performance processors</td></tr><tr><td>Style</td><td>Static, signal-based</td><td>Service-oriented, dynamic</td></tr><tr><td>OS</td><td>OSEK-style real-time OS</td><td>POSIX (Linux, QNX)</td></tr><tr><td>Typical use</td><td>Body, powertrain, sensors</td><td>Perception, planning, connectivity</td></tr></table>
+<p>In Classic, application code lives in software components with <strong>runnables</strong>, connected through the run-time environment (RTE).</p>
+<h2>Communication</h2>
+<ul><li><strong>CAN / CAN FD:</strong> frames of up to 8 or 64 bytes. The lowest identifier wins arbitration. Signals are defined by start bit, length, byte order, scale and offset in DBC files.</li><li><strong>Automotive Ethernet / SOME/IP:</strong> for high-data-rate sensors and services.</li><li><strong>LIN, FlexRay</strong> for specific uses.</li></ul>
+<p>Worked example: a 16-bit signal with scale 0.05 and offset −40 decodes raw 3000 as 3000 × 0.05 − 40 = 110 and encodes 80 as (80 + 40) ÷ 0.05 = 2400. A 12-bit signed raw value of 0xF9C is 3996 − 4096 = −100, so −10.0 at scale 0.1; without sign extension it would wrongly read 399.6.</p>
+<p>Bus load matters too. Illustratively, 2,000 frames per second of about 125 bits each fill half of a 500 kbit/s bus. Protect safety-relevant messages with an <strong>alive counter</strong> and a checksum (end-to-end protection), and handle the counter wrapping from its maximum back to 0.</p>
+<h2>The test ladder</h2>
+<p>MIL (model in the loop), SIL (software), PIL (processor), HIL (hardware), then vehicle. Recorded drives are replayed for regression testing: 500 hours at 20 times real time on 10 PCs takes 2.5 hours in SIL, but 250 hours on two real-time HIL rigs, so HIL is kept for timing-critical and selected scenarios.</p>
+<h2>Standards</h2>
+<ul><li><strong>MISRA C / C++:</strong> coding rules, with documented deviations.</li><li><strong>Automotive SPICE (ASPICE):</strong> process capability, traceability.</li><li><strong>ISO 26262:</strong> functional safety, ASIL A to D.</li><li><strong>ISO 21448 (SOTIF):</strong> safety of the intended function, important for ML performance limits such as heavy rain.</li><li><strong>ISO/SAE 21434:</strong> cybersecurity.</li></ul>
+<h2>Putting a model on an ECU</h2>
+<ol><li>Fit the budget: small model, quantised or fixed point.</li><li>Convert to C. Verify back to back against the reference.</li><li>Wrap as a software component with defined inputs, outputs and timing.</li><li>Measure WCET, stack and memory on target.</li><li>Add input plausibility checks, output monitoring, debouncing and a safe state.</li></ol>
+<p>Debouncing turns flickering raw outputs into a stable decision, at the cost of delay. With 50 ms cycles, requiring 20 consecutive &quot;blocked&quot; outputs delays a real warning by 1 s; requiring 10 halves that but may let through too many false reports. Pick the value that meets both requirements, using logged data as evidence.</p>
+<h2>Common mistakes</h2>
+<ul><li>Missing sign extension or the wrong byte order when unpacking signals.</li><li>Accumulators and timers that overflow: a uint16_t timer wraps from 65,535 to 0.</li><li>Large local arrays that overflow a small task stack.</li><li>Reading a variable shared with an interrupt without protection, or without <code>volatile</code>.</li><li>Floating-point maths on a chip without an FPU.</li><li>Judging timing by averages instead of the worst case on the target.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why is the bound test &quot;inconclusive&quot; above n × (2^(1/n) − 1)? <em>It is a sufficient condition only; a response-time analysis may still show the set is schedulable.</em></li><li>What does an unchanged alive counter tell a receiver? <em>The sender has stopped updating, so the data is stale even if it looks valid.</em></li><li>Where does final WCET evidence come from? <em>Measurement on the target hardware under worst-case conditions, backed by analysis.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/ecu-deploy">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agents, tools and LLM evaluation: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Teams want engineers who can ship LLM features reliably. That means tool use, structured output, evaluation and safety. The thread through every answer…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/agents-eval/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Agents, tools and LLM evaluation">
+<meta property="og:description" content="Teams want engineers who can ship LLM features reliably. That means tool use, structured output, evaluation and safety. The thread through every answer…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/agents-eval/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-agents-eval.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agents, tools and LLM evaluation: Topic · GenAI and LLMs">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/agents-eval";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Agents, tools and LLM evaluation","description":"Teams want engineers who can ship LLM features reliably. That means tool use, structured output, evaluation and safety. The thread through every answer…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/agents-eval/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · GenAI and LLMs</p>
+<h1>Agents, tools and LLM evaluation</h1>
+<p class="lead">Teams want engineers who can ship LLM features reliably. That means tool use, structured output, evaluation and safety. The thread through every answer: model output is untrusted until checked, whether it is a tool call, a JSON object or a score from a judge.</p>
+<p><a class="btn primary big" href="../../#/topic/agents-eval">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Giving a model tools <span class="muted small">· 10 steps</span></li><li>Structured output and validation <span class="muted small">· 10 steps</span></li><li>Evaluating LLM applications <span class="muted small">· 10 steps</span></li><li>Safety and interview level <span class="muted small">· 11 steps</span></li><li>Tool use in depth <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: invoice extraction <span class="muted small">· 11 steps</span></li><li>Interview drill: tools and evaluation <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How does tool calling work, and how would you design an agent? <span class="lv lv-medium">Medium</span></li><li>How do you evaluate an LLM application? <span class="lv lv-medium">Medium</span></li><li>What are the main security risks in LLM applications and how do you mitigate them? <span class="lv lv-hard">Hard</span></li><li>What is prompt injection? Give an example. <span class="lv lv-easy">Easy</span></li><li>What is LLM-as-a-judge and what are its weaknesses? <span class="lv lv-easy">Easy</span></li><li>What is structured output and why is it useful in LLM applications? <span class="lv lv-easy">Easy</span></li><li>How do you write a good tool description and schema so the model uses the tool correctly? <span class="lv lv-medium">Medium</span></li><li>Compare offline and online evaluation of an LLM application. <span class="lv lv-medium">Medium</span></li><li>Design an assistant that answers customer questions and can look up orders and issue refunds. How do you make it safe and reliable? <span class="lv lv-hard">Hard</span></li><li>Your LLM-judge scores keep improving, but users say the product is getting worse. What could be wrong? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=agents-eval">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/mcp-server">An MCP server with an evaluated agent</a></li><li><a href="../../#/project/ai-feature-spec">Spec and evaluate an AI feature</a></li><li><a href="../../#/project/rag-assistant">Document question-answering assistant (RAG)</a></li><li><a href="../../#/project/tool-agent">A tool-using agent with evaluation</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Teams want engineers who can ship LLM features reliably. That means tool use, structured output, evaluation and safety. The thread through every answer: <strong>model output is untrusted until checked</strong>, whether it is a tool call, a JSON object or a score from a judge.</p>
+<h2>Tool calling</h2>
+<ol><li>You describe tools: name, description, JSON schema of arguments.</li><li>The model returns a structured call instead of text.</li><li>Your code validates and runs it.</li><li>The result goes back to the model, labelled with the call id. Repeat until it answers.</li></ol>
+<p>Worked example: &quot;Do I need an umbrella in Alexandria tomorrow?&quot; The model asks for <code>get_forecast(city=&quot;Alexandria&quot;, day=&quot;tomorrow&quot;)</code>, your code returns a 70% chance of rain, and a second model call writes &quot;Yes, a 70% chance of rain&quot;. Two model calls, one tool call, and the model never touched the weather service itself.</p>
+<p>An <strong>agent</strong> is this loop with the model choosing the next step. A <strong>workflow</strong> is a fixed sequence of calls. Prefer a workflow when the steps are known: it is cheaper and more predictable.</p>
+<h2>Writing tools the model uses well</h2>
+<ul><li>A specific name and a description of what it does, when to use it and <strong>when not to</strong>.</li><li>A strict schema: types, <code>required</code> fields, <code>enum</code> for allowed values, an example per field.</li><li>Short results, and error messages that say how to fix the call.</li><li>Independent calls can run in parallel; results are matched to requests by id.</li></ul>
+<h2>Structured output and validation</h2>
+<p>When code consumes the answer, ask for JSON that follows a schema, then validate it. If validation fails, retry once or twice with the exact errors (&quot;quantity: expected an integer, got &#39;twelve&#39;&quot;), then hand the case to a person. Valid JSON can still hold wrong values, so content still needs evaluation.</p>
+<h2>Making agents reliable</h2>
+<ul><li>Few, well-described tools.</li><li>Validate arguments and return errors to the model so it can recover. Never swallow an error into an empty result.</li><li>Cap steps, time and spend; detect repeated identical calls.</li><li>Log every step as a trace.</li><li>Ask a person before irreversible actions.</li></ul>
+<h2>Evaluation</h2>
+<ul><li>Build a test set from real cases, including failures and adversarial inputs.</li><li>Keep a <strong>held-out</strong> set you never tune on.</li><li><strong>Reference metrics:</strong> exact match, token F1, schema validity.</li><li><strong>LLM as judge:</strong> a clear rubric, checked against human labels.</li><li>Run each case several times, because outputs vary.</li><li>Run the suite on every prompt or model change. Track quality, latency and cost together.</li></ul>
+<p>Token F1, worked through: prediction &quot;the red car&quot;, reference &quot;a red car&quot;. Two of three tokens overlap, so precision and recall are both 2/3 and F1 = 0.67.</p>
+<p>Comparing versions, worked through: on 50 cases version 1 passes 41 and version 2 passes 45. Case by case, version 2 fixed 6 and broke 2. Read the 2 it broke before shipping; one case is 2 percentage points, so small sets are noisy.</p>
+<h2>Judges and their biases</h2>
+<p>Judges prefer longer answers, their own style and the first answer shown. Controls: a precise rubric, both orders in pairwise comparisons, low temperature, a different model from the one being judged, and regular agreement checks with humans. On imbalanced data report agreement <strong>per class</strong> or a chance-corrected measure such as Cohen’s kappa; a judge that always says &quot;good&quot; can agree 90% of the time and be useless.</p>
+<h2>Safety</h2>
+<ul><li><strong>Prompt injection.</strong> Text the model reads can contain instructions. Treat tool output and documents as data, never as commands. Direct injection comes from the user; indirect injection hides in pages, emails or files.</li><li><strong>Least privilege.</strong> Give tools only the access they need; the step that reads untrusted text should not hold dangerous tools.</li><li><strong>Confirmation.</strong> Show the user irreversible actions, such as sending an email, before they happen.</li><li><strong>Privacy.</strong> Keep personal data out of prompts and logs where you can.</li></ul>
+<p>A control is real only if it still works when the model is completely fooled.</p>
+<h2>Common mistakes</h2>
+<ul><li>The tool result is never sent back, so the model asks again.</li><li><code>json.loads</code> crashes on malformed arguments; an unknown tool name raises a KeyError.</li><li>No step limit, so a confused model loops until a timeout.</li><li>Tuning the prompt on the same cases you report.</li><li>A judge model never compared with human labels.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Who executes a tool call? <em>Your code; the model only requests it.</em></li><li>Why repeat each evaluation case several times? <em>Sampling makes results vary from run to run.</em></li><li>What stops an injected &quot;send the files&quot; instruction most reliably? <em>A confirmation step or the absence of a send tool, enforced in code.</em></li></ul>
+<h2>Useful vocabulary</h2>
+<p>MCP (a standard way to expose tools to models), function calling, structured outputs, guardrails, tracing, golden set, regression tests, red-teaming.</p></article>
+<p><a class="btn primary big" href="../../#/topic/agents-eval">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graphs and dynamic programming: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Graph search and dynamic programming separate medium from easy questions. They also sit underneath real systems: path planning, tracking, sequence alignment…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/algo-advanced/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Graphs and dynamic programming">
+<meta property="og:description" content="Graph search and dynamic programming separate medium from easy questions. They also sit underneath real systems: path planning, tracking, sequence alignment…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/algo-advanced/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-algo-advanced.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Graphs and dynamic programming: Topic · Foundations">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/algo-advanced";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Graphs and dynamic programming","description":"Graph search and dynamic programming separate medium from easy questions. They also sit underneath real systems: path planning, tracking, sequence alignment…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/algo-advanced/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Foundations</p>
+<h1>Graphs and dynamic programming</h1>
+<p class="lead">Graph search and dynamic programming separate medium from easy questions. They also sit underneath real systems: path planning, tracking, sequence alignment and text metrics. Interviewers want to see that you can model a problem as a graph or as a table of subproblems, pick the right algorithm for the edge weights you have, and explain the cost in terms of V (nodes), E (edges) or the number of states.</p>
+<p><a class="btn primary big" href="../../#/topic/algo-advanced">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>3</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Graphs and how to walk them <span class="muted small">· 10 steps</span></li><li>Weighted paths: Dijkstra and A* <span class="muted small">· 10 steps</span></li><li>Dynamic programming <span class="muted small">· 10 steps</span></li><li>Putting it together: interview level <span class="muted small">· 11 steps</span></li><li>Topological sort, union-find and backtracking <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: route planning for deliveries <span class="muted small">· 11 steps</span></li><li>Interview drill: graphs and dynamic programming <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain dynamic programming and how you recognise a DP problem. <span class="lv lv-medium">Medium</span></li><li>When would you use BFS, DFS, Dijkstra or A*? <span class="lv lv-medium">Medium</span></li><li>Tell me about an algorithm you optimised and how you measured the improvement. <span class="lv lv-hard">Hard</span></li><li>How do you represent a graph in code, and what are the trade-offs between an adjacency list and an adjacency matrix? <span class="lv lv-easy">Easy</span></li><li>What is the difference between top-down memoisation and bottom-up tabulation in dynamic programming? <span class="lv lv-easy">Easy</span></li><li>What is a greedy algorithm, and how do you tell whether greedy is enough or you need dynamic programming? <span class="lv lv-easy">Easy</span></li><li>What is a topological sort, and where would you use it? <span class="lv lv-medium">Medium</span></li><li>Walk me through solving the edit distance problem with dynamic programming. <span class="lv lv-medium">Medium</span></li><li>How would you compute shortest routes on a road network with tens of millions of nodes in real time? <span class="lv lv-hard">Hard</span></li><li>Your dynamic programming solution is correct but uses too much memory and time on large inputs. What do you do? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=algo-advanced">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/kalman-tracker">Multi-object tracker</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Graph search and dynamic programming separate medium from easy questions. They also sit underneath real systems: path planning, tracking, sequence alignment and text metrics. Interviewers want to see that you can model a problem as a graph or as a table of subproblems, pick the right algorithm for the edge weights you have, and explain the cost in terms of V (nodes), E (edges) or the number of states.</p>
+<h2>Graph search</h2>
+<p>A graph is a set of nodes joined by edges: junctions and roads, pages and links, grid cells and their neighbours. Store it as an adjacency list, which uses O(V + E) memory, unless the graph is dense. Every search keeps a frontier of nodes to explore and a record of nodes already seen; the kind of frontier decides the order of exploration. A queue explores in layers, a stack goes deep first, and a min-heap always takes the cheapest node next.</p>
+<p>Click cells to build walls, then run the search and watch it spread in layers.</p>
+<table><tr><th>Algorithm</th><th>Finds</th><th>Structure</th><th>Cost</th></tr><tr><td>BFS</td><td>Shortest path, equal edge costs</td><td>Queue</td><td>O(V + E)</td></tr><tr><td>DFS</td><td>Components, cycles, topological order</td><td>Stack or recursion</td><td>O(V + E)</td></tr><tr><td>Dijkstra</td><td>Shortest path, non-negative weights</td><td>Min-heap</td><td>O((V + E) log V)</td></tr><tr><td>A*</td><td>Shortest path to one goal, faster</td><td>Min-heap plus heuristic</td><td>Depends on heuristic</td></tr><tr><td>Bellman-Ford</td><td>Shortest path with negative weights; detects negative cycles</td><td>Repeated relaxation</td><td>O(V · E)</td></tr></table>
+<pre><code>from collections import deque
+
+def bfs(start, neighbours):
+    dist = {start: 0}
+    queue = deque([start])
+    while queue:
+        node = queue.popleft()
+        for nxt in neighbours(node):
+            if nxt not in dist:
+                dist[nxt] = dist[node] + 1
+                queue.append(nxt)
+    return dist</code></pre>
+<p>Mark a node as seen when you push it, not when you pop it, or it can enter the queue many times. Dijkstra is correct only for non-negative weights: once a node is popped its distance is final, and a negative edge found later could still improve it. A* adds a heuristic estimate of the remaining cost; if the estimate never overestimates, the path is still optimal and far fewer nodes are expanded.</p>
+<h2>Worked example: Dijkstra</h2>
+<p>Edges: S→A 4, S→B 1, B→A 2, B→T 5, A→T 1. Start with S at 0. Popping S sets A = 4 and B = 1. Popping B (1) improves A to 1 + 2 = 3 and sets T = 6. Popping A (3) improves T to 3 + 1 = 4. The heap still holds an old entry (4, A); its distance is larger than the best known 3, so it is skipped as stale. Popping T (4) finishes: the fastest route is S → B → A → T with cost 4. BFS would have chosen a two-edge route such as S → A → T, costing 5, because it counts edges rather than time.</p>
+<h2>Other graph tools</h2>
+<ul><li><strong>Topological sort</strong> orders a directed acyclic graph so every node comes after its dependencies. Kahn’s algorithm repeatedly takes a node with no incoming edges; if the output is shorter than V, there is a cycle.</li><li><strong>Union-find</strong> tracks groups with <code>find</code> and <code>union</code>, almost O(1) each with path compression and union by rank. An edge whose ends are already in the same group closes a cycle, which is how Kruskal’s minimum spanning tree skips edges.</li><li><strong>Backtracking</strong> tries a choice, recurses, and undoes the choice if it fails: puzzles, permutations, constraint problems.</li></ul>
+<h2>Dynamic programming</h2>
+<p>Use it when the best answer is built from best answers to smaller problems, and those smaller problems repeat. Plain recursion for Fibonacci recomputes the same values exponentially often; storing each answer once makes it linear.</p>
+<ol><li>Define the <strong>state</strong> (what a subproblem is).</li><li>Write the <strong>transition</strong> (how a state depends on smaller ones).</li><li>Set the <strong>base cases</strong>.</li><li>Fill a table bottom-up, or recurse with memoisation.</li></ol>
+<pre><code># fewest coins to make each amount
+best = [0] + [float(&quot;inf&quot;)] * amount
+for a in range(1, amount + 1):
+    for c in coins:
+        if c &lt;= a:
+            best[a] = min(best[a], best[a - c] + 1)</code></pre>
+<p>The cost is the number of states times the work per state. If each row of a table only reads the row above, keep two rows and save memory.</p>
+<p>Classic problems: coin change, longest common subsequence, edit distance, knapsack, longest increasing subsequence.</p>
+<h2>Worked example: coin change</h2>
+<p>Coins 1, 5 and 6, amount 10. Filling the table gives best = 0, 1, 2, 3, 4, 1, 1, 2, 3, 4 for amounts 0 to 9. For 10 the options are best[9] + 1 = 5 (coin 1), best[5] + 1 = 2 (coin 5) and best[4] + 1 = 5 (coin 6), so the answer is 2: five plus five. Greedy takes the 6 first and then needs four ones, five coins in all. The table needs amount × coins = 10 × 3 = 30 small steps.</p>
+<h2>Worked example: edit distance</h2>
+<p>Turning &quot;cat&quot; into &quot;coat&quot; fills a 4 × 5 table. Each cell takes the smallest of the cell above plus one (delete), the cell to the left plus one (insert), and the diagonal plus zero if the letters match or one if they differ. The bottom-right cell is 1: insert &quot;o&quot;. The same table structure gives the longest common subsequence, which underlies the ROUGE-L metric.</p>
+<h2>Where these appear in AI work</h2>
+<ul><li><strong>A-star</strong> and Dijkstra in robot and vehicle path planning.</li><li><strong>Hungarian algorithm</strong> for matching detections to tracks.</li><li><strong>Longest common subsequence</strong> in the ROUGE-L metric.</li><li><strong>Viterbi and beam search</strong> in sequence decoding.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Using BFS on weighted edges: fewest edges is not lowest cost.</li><li>Using Dijkstra with negative weights; use Bellman-Ford.</li><li>Processing stale heap entries instead of skipping entries whose distance is larger than the best known.</li><li>An A* heuristic that overestimates, such as assuming a slower speed than the fastest possible, which can return a worse path.</li><li>Wrong DP base cases: in coin change <code>best[0]</code> must be 0 and unreachable amounts must start at infinity, or impossible amounts look free.</li><li>In 0/1 knapsack with a one-dimensional table, looping the weight upwards, which lets an item be used twice.</li><li>A memo key that leaves out part of the state, or uses an unhashable list.</li><li>Recursive DFS on deep inputs in Python, which hits the recursion limit of about 1,000 calls.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why does BFS find the shortest path in an unweighted graph? <em>It explores in layers of increasing distance, so the first time it reaches a node is by a route with the fewest edges.</em></li><li>Coins 1, 3 and 4, amount 6: what do greedy and DP give? <em>Greedy takes 4 + 1 + 1, three coins; DP finds 3 + 3, two coins.</em></li><li>The edges 1–2, 3–4, 2–4 and 4–1 arrive in that order. Which one closes a cycle, and how does union-find notice? <em>4–1, because find(4) and find(1) return the same representative.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/algo-advanced">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camera geometry and stitching: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Automotive, robotics and AR roles need geometry as well as deep learning. Interviewers check that you can connect a formula to a picture: project a point…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/cv-geometry/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Camera geometry and stitching">
+<meta property="og:description" content="Automotive, robotics and AR roles need geometry as well as deep learning. Interviewers check that you can connect a formula to a picture: project a point…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/cv-geometry/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-cv-geometry.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Camera geometry and stitching: Topic · Computer vision and NLP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/cv-geometry";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Camera geometry and stitching","description":"Automotive, robotics and AR roles need geometry as well as deep learning. Interviewers check that you can connect a formula to a picture: project a point…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/cv-geometry/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Computer vision and NLP</p>
+<h1>Camera geometry and stitching</h1>
+<p class="lead">Automotive, robotics and AR roles need geometry as well as deep learning. Interviewers check that you can connect a formula to a picture: project a point, explain what calibration estimates, say when a homography is valid and why stitched images ghost. Surround view, calibration drift and stitching come up often, usually with a number to compute on the spot.</p>
+<p><a class="btn primary big" href="../../#/topic/cv-geometry">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>3</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>How a camera sees <span class="muted small">· 10 steps</span></li><li>Distortion and calibration <span class="muted small">· 10 steps</span></li><li>Homography and stitching <span class="muted small">· 10 steps</span></li><li>Learned stitching and interview level <span class="muted small">· 11 steps</span></li><li>Intrinsics, extrinsics and field of view <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: a surround-view system for parking <span class="muted small">· 11 steps</span></li><li>Interview drill: geometry and stitching <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain the steps of image stitching. <span class="lv lv-medium">Medium</span></li><li>What are the limits of geometric stitching, and how can deep learning help? <span class="lv lv-hard">Hard</span></li><li>How do you calibrate a camera, and how do you know the calibration is good? <span class="lv lv-medium">Medium</span></li><li>What are intrinsic and extrinsic camera parameters? <span class="lv lv-easy">Easy</span></li><li>What is a homography and when does it describe the relationship between two images? <span class="lv lv-easy">Easy</span></li><li>What is lens distortion and how do you correct it? <span class="lv lv-easy">Easy</span></li><li>What is RANSAC and why is it used for estimating a transform? <span class="lv lv-medium">Medium</span></li><li>Compare feature detectors and descriptors such as SIFT, ORB and learned features. How do you choose? <span class="lv lv-medium">Medium</span></li><li>Design a surround-view system that stitches four fisheye cameras into one bird’s-eye view. What are the main challenges? <span class="lv lv-hard">Hard</span></li><li>The calibration of a camera on a vehicle drifts over time because of vibration and temperature. How do you detect it and correct it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=cv-geometry">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/sensor-fusion">Camera and lidar or radar fusion</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Automotive, robotics and AR roles need geometry as well as deep learning. Interviewers check that you can connect a formula to a picture: project a point, explain what calibration estimates, say when a homography is valid and why stitched images ghost. Surround view, calibration drift and stitching come up often, usually with a number to compute on the spot.</p>
+<h2>The pinhole model</h2>
+<p>A camera maps a 3-D point to a pixel by drawing a ray through a tiny hole. Depth is lost: every point along the ray lands on the same pixel. For a point <code>(X, Y, Z)</code> in camera coordinates:</p>
+<pre><code>u = f * X / Z + cx
+v = f * Y / Z + cy</code></pre>
+<p>The <strong>intrinsics</strong> are the focal length <code>f</code> in pixels, the principal point <code>(cx, cy)</code> and the distortion coefficients; together <code>f</code>, <code>cx</code> and <code>cy</code> form the matrix <code>K</code>. The focal length in pixels is <code>f_mm × image_width_px / sensor_width_mm</code>, and the horizontal field of view is <code>2 · atan(W / 2f)</code>. The <strong>extrinsics</strong> are a rotation <code>R</code> and translation <code>t</code> that move a world point into the camera frame, <code>Xc = R · Xw + t</code>, where <code>t = −R · C</code> and <code>C</code> is the camera centre. Apply the extrinsics first, then <code>K</code>, and reject points with <code>Z ≤ 0</code>.</p>
+<h3>Worked example: projecting</h3>
+<p>A camera has f = 1000, (cx, cy) = (640, 360), R = identity and centre C = (0, 0, −2), so t = (0, 0, 2). The world point (1, 0.5, 8) becomes (1, 0.5, 10) in the camera frame and projects to u = 100 + 640 = <strong>740</strong>, v = 50 + 360 = <strong>410</strong>. Doubling the depth would halve the offsets from the centre. Running the model backwards gives monocular distance from known size: a car 1.5 m tall that is 60 pixels tall with f = 800 is 800 × 1.5 / 60 = 20 m away.</p>
+<h2>Distortion, fisheye and calibration</h2>
+<p>Real lenses bend straight lines. A common radial model scales a normalised point by <code>1 + k1·r² + k2·r⁴</code>; with k1 = −0.2 a point near the centre moves a fraction of a pixel while one at r = 0.5 moves 20 pixels at f = 800. <strong>Fisheye</strong> lenses see 180° or more and need their own model, for example equidistant <code>r = f · θ</code>; a pinhole model cannot even represent a ray at 90°.</p>
+<p><strong>Calibration</strong> photographs a checkerboard of known size from many angles, detects its corners and solves for intrinsics, distortion and each view’s pose. Quality is judged by the <strong>reprojection error</strong>, the root-mean-square distance between detected corners and where the model puts them; well under a pixel is good, but only if the images covered the whole frame, corners included. Changing the lens or focus changes the intrinsics; knocking the mount changes the extrinsics.</p>
+<h2>Homography and stitching</h2>
+<p>A <strong>homography</strong> is a 3 × 3 matrix, defined up to scale, mapping points between two views of a <strong>plane</strong>, or between two views from a camera that only rotates. It has 8 degrees of freedom, so 4 point pairs define it. Apply it in homogeneous coordinates and divide by the third value: H = [[1, 0, 0], [0, 1, 0], [0.001, 0, 1]] maps (100, 50) to (100, 50, 1.1), so (90.9, 45.5).</p>
+<p>Off the plane, objects at different depths shift differently, <strong>parallax</strong>, and one homography leaves ghosts. The feature pipeline is: detect keypoints (SIFT, ORB or learned), match them, estimate H with <strong>RANSAC</strong>, warp onto a common surface (plane, cylinder or bowl), choose a seam, compensate exposure and blend.</p>
+<h3>Worked example: how many RANSAC draws</h3>
+<p>RANSAC fits H to random sets of 4 matches and keeps the one with the most inliers. If a fraction w of matches is correct, a sample is clean with probability w⁴, and the number of draws for 99% confidence is <code>N = ln(0.01) / ln(1 − w⁴)</code>. At w = 0.5, w⁴ = 0.0625 and N = −4.61 / −0.0645 ≈ <strong>72</strong>. At w = 0.8 only <strong>9</strong> draws are needed. A low inlier ratio after RANSAC is itself a warning: repeated textures or a non-planar scene.</p>
+<h2>Surround view in a vehicle</h2>
+<p>Four fisheye cameras, each calibrated for intrinsics and then for extrinsics at the end of the production line, are projected onto a ground plane or bowl. Because the cameras are fixed to the car, the mapping from every output pixel to a source pixel is computed once as a <strong>lookup table</strong>: a 10 m × 10 m canvas at 100 pixels per metre has a million entries and must be filled 30 times a second. Mapping each output pixel back to its source avoids holes.</p>
+<p>The ground-plane assumption stretches anything tall. For a camera at height H, a point at height h and distance d lands at <code>d × H / (H − h)</code>: with H = 1 m, a post top 0.5 m high and 2 m away appears at 4 m, and anything higher than the camera never reaches the ground at all. Exposure differences show as seams; frame-to-frame jitter shows as flicker.</p>
+<h2>Where learning helps</h2>
+<p>Networks can predict a flexible warp (a mesh or flow field) trained without labels by making the overlap regions agree, or a seam and blending mask with a U-Net. A practical real-time design keeps calibrated geometry for global alignment and adds a small network for local refinement, often predicting the flow at low resolution and scaling the vectors up. For depth beyond the ground plane, stereo uses <code>Z = f × B / disparity</code>, whose error grows with distance; the 3D topics on point clouds and BEV fusion take this further with LiDAR and learned depth.</p>
+<h2>Common mistakes</h2>
+<ul><li>Dividing by Z without checking it is positive, which mirrors points behind the camera into view.</li><li>Treating <code>t</code> as the camera position, or applying intrinsics before extrinsics.</li><li>Correcting distortion twice on a stream that is already rectified.</li><li>Calling parallax a calibration error: if the ground aligns, the plane model is working.</li><li>Forgetting the canvas offset after warping, so content at negative coordinates is cut off.</li><li>Calibrating with the board only near the image centre.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>How many point pairs define a homography, and why? <em>Four: 8 unknowns and 2 equations per pair.</em></li><li>A 1° yaw error with f = 640: how far does a central point move? <em>640 × tan 1° ≈ 11 pixels.</em></li><li>Camera 2 m high, a post 1 m tall 3 m away: where does its top land in the top-down view? <em>3 × 2 / (2 − 1) = 6 m.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/cv-geometry">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

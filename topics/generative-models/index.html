@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generative models: VAEs, GANs, diffusion, multimodal: lessons and interview questions |…</title>
+<meta name="description" content="A discriminative model learns a decision: given an image, is it a cat? A generative model learns what the data itself looks like, its distribution, so it can…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/generative-models/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Generative models: VAEs, GANs, diffusion, multimodal">
+<meta property="og:description" content="A discriminative model learns a decision: given an image, is it a cat? A generative model learns what the data itself looks like, its distribution, so it can…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/generative-models/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-generative-models.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Generative models: VAEs, GANs, diffusion, multimodal: Topic · GenAI and LLMs">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/generative-models";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Generative models: VAEs, GANs, diffusion, multimodal","description":"A discriminative model learns a decision: given an image, is it a cat? A generative model learns what the data itself looks like, its distribution, so it can…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/generative-models/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · GenAI and LLMs</p>
+<h1>Generative models: VAEs, GANs, diffusion, multimodal</h1>
+<p class="lead">A discriminative model learns a decision: given an image, is it a cat? A generative model learns what the data itself looks like, its distribution, so it can produce new examples that resemble the training data without copying it. The idea is easy to see in a tiny case: if a town had 6 sunny, 3 rainy and 1 snowy day out of 10, a model with probabilities 0.6, 0.3 and 0.1 can generate new weather and score how likely a sequence is (sunny, sunny, rain: 0.108). Image, audio and text generators do the same job for distributions with millions of dimensions, starting from random noise so that each sample is different. The engineering questions are how to make samples realistic, varied, controllable and fast.</p>
+<p><a class="btn primary big" href="../../#/topic/generative-models">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>What a generative model is <span class="muted small">· 10 steps</span></li><li>Three families: VAE, GAN and diffusion <span class="muted small">· 10 steps</span></li><li>VAEs: latent space and the KL term <span class="muted small">· 11 steps</span></li><li>GANs: a forger and a detective <span class="muted small">· 11 steps</span></li><li>Diffusion models in depth <span class="muted small">· 11 steps</span></li><li>Debugging generative models <span class="muted small">· 11 steps</span></li><li>Case study: product photos for an online shop <span class="muted small">· 11 steps</span></li><li>Interview drill: generative models <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Compare VAEs, GANs and diffusion models. <span class="lv lv-medium">Medium</span></li><li>How does a text-to-image diffusion model generate an image? <span class="lv lv-medium">Medium</span></li><li>How do vision-language models work? <span class="lv lv-hard">Hard</span></li><li>What is the difference between generative and discriminative models? <span class="lv lv-easy">Easy</span></li><li>What is a latent space and why is it useful? <span class="lv lv-easy">Easy</span></li><li>Explain the idea behind a GAN. <span class="lv lv-easy">Easy</span></li><li>What is mode collapse in a GAN and how can you reduce it? <span class="lv lv-medium">Medium</span></li><li>How do you evaluate a generative model? <span class="lv lv-medium">Medium</span></li><li>Why is diffusion sampling slow, and how can you speed it up? <span class="lv lv-hard">Hard</span></li><li>Your VAE produces blurry images and seems to ignore its latent code. How do you diagnose and fix it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=generative-models">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Text-to-image tools used for design, advertising and concept art</li><li>Vision-language assistants that read documents, charts and photos</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What a generative model is</h2>
+<p>A <strong>discriminative</strong> model learns a decision: given an image, is it a cat? A <strong>generative</strong> model learns what the data itself looks like, its distribution, so it can produce new examples that resemble the training data without copying it. The idea is easy to see in a tiny case: if a town had 6 sunny, 3 rainy and 1 snowy day out of 10, a model with probabilities 0.6, 0.3 and 0.1 can generate new weather and score how likely a sequence is (sunny, sunny, rain: 0.108). Image, audio and text generators do the same job for distributions with millions of dimensions, starting from random noise so that each sample is different. The engineering questions are how to make samples realistic, varied, controllable and fast.</p>
+<h2>The three families</h2>
+<table><tr><th>Family</th><th>Idea</th><th>Strength</th><th>Weakness</th></tr><tr><td>VAE</td><td>Encoder to a small latent code, decoder back</td><td>Stable, fast, smooth latent space</td><td>Blurry samples</td></tr><tr><td>GAN</td><td>Generator against a discriminator</td><td>Sharp, fast sampling</td><td>Unstable training, mode collapse</td></tr><tr><td>Diffusion</td><td>Learn to remove noise step by step</td><td>Best quality and diversity, easy to condition</td><td>Slow sampling</td></tr></table>
+<p>Sampling cost differs by orders of magnitude: a VAE decoder or GAN generator is one network pass (milliseconds), while diffusion needs tens of passes per image. At 50 steps of 40 ms, 1,000 images take about 33 minutes.</p>
+<h2>Variational autoencoders</h2>
+<p>The encoder outputs a mean mu and a standard deviation sigma for each latent dimension. The <strong>reparameterisation trick</strong> samples z = mu + sigma × eps with eps from N(0, 1), which keeps the sampling step differentiable. The loss has two parts: a <strong>reconstruction</strong> term, and a <strong>KL term</strong> 0.5 × (mu² + sigma² − 1 − ln sigma²) per dimension that pulls each code towards N(0, 1). The KL term is what makes generation possible later: draw z from N(0, 1) and decode it.</p>
+<h3>Worked example: a VAE loss</h3>
+<p>mu = (0.5, −1), sigma = (1, 0.5). With eps = (1, −2), z = (1.5, −2). The KL is 0.125 for the first dimension and 0.5 × (1 + 0.25 − 1 + 1.386) ≈ 0.818 for the second. A reconstruction of (0.8, 0.1, 0.7) for x = (1, 0, 1) has squared error 0.14, so the loss is about 1.08. Weighting the KL by β = 0.5 gives 0.61. Too heavy a KL weight makes every code look alike (<strong>posterior collapse</strong>); too light, and random codes decode to nonsense.</p>
+<h2>GANs</h2>
+<p>The <strong>generator</strong> turns noise into a sample; the <strong>discriminator</strong> scores samples from 0 (fake) to 1 (real). They are trained in turns: D to separate real from fake, G to fool D. The discriminator loss is −ln D(real) − ln(1 − D(fake)); the generator usually minimises −ln D(fake), which gives strong gradients early on. With D(real) = 0.9 and D(fake) = 0.2 the losses are 0.33 and 1.61; at the ideal end D outputs 0.5 everywhere, giving 1.39 and 0.69. Because it is a game, losses oscillate and a falling generator loss does not prove better images. Typical failures are <strong>mode collapse</strong> (little variety) and a discriminator so strong that the generator learns nothing; remedies include lower discriminator learning rates, label smoothing, spectral normalisation and checking input scaling.</p>
+<h2>Diffusion models</h2>
+<p>The forward process adds Gaussian noise; a closed form jumps straight to step t:</p>
+<p>x_t = sqrt(a_bar) × x0 + sqrt(1 − a_bar) × eps</p>
+<p>where a_bar falls from near 1 (clean) to near 0 (pure noise). The network is trained to predict eps from x_t and t. Generation starts from noise and removes the predicted noise over many steps.</p>
+<h3>Worked example: noising and guidance</h3>
+<p>With a_bar = 0.64, x0 = 1 and eps = 0.5: x_t = 0.8 × 1 + 0.6 × 0.5 = 1.1. With a_bar = 0.36 and eps = 1 the signal shrinks: 0.6 + 0.8 = 1.4, mostly noise.</p>
+<p><strong>Classifier-free guidance</strong> mixes a conditional and an unconditional prediction: uncond + s × (cond − uncond). With uncond = 0.2, cond = 0.5 and s = 7 the guided value is 2.3. A higher scale follows the prompt more closely but loses variety and can oversaturate, and each step needs two passes: 50 steps at 0.1 s per pass take 10 s.</p>
+<p><strong>Latent diffusion</strong> runs the process in an autoencoder&#39;s latent space: a 512 × 512 × 3 image (786,432 values) becomes a 64 × 64 × 4 grid (16,384 values), 48 times fewer per step. Faster samplers cut the number of steps.</p>
+<h2>Multimodal models</h2>
+<p>Contrastive image-text training pulls matching image and caption embeddings together and pushes mismatches apart, using a softmax over each row of the similarity matrix. The shared space supports zero-shot classification and conditions text-to-image models. Vision-language models turn an image into embeddings that a language model reads alongside the text.</p>
+<h2>Evaluation and risk</h2>
+<p>FID compares feature distributions of real and generated images (lower is better) but says nothing about memorisation, bias or fitness for a product. Combine it with human review of sample grids, nearest-neighbour searches against the training set, and task-specific checks. Label generated media honestly.</p>
+<h2>Common mistakes</h2>
+<ul><li>Judging a GAN by its loss curve instead of its samples.</li><li>Mismatched scaling: real images in [0, 1] against a tanh generator in [−1, 1].</li><li>Different noise schedules in training and sampling, giving grey fog.</li><li>Too much KL weight in a VAE, so every sample looks the same.</li><li>Trusting a low FID as proof that a model is safe to ship.</li></ul>
+<h2>Check yourself</h2>
+<ol><li>What is the KL term for mu = 2 and sigma = 1? <em>0.5 × (4 + 1 − 1 − 0) = 2.</em></li><li>Why is diffusion sampling slow? <em>Each image needs many denoising passes through the network, twice per step with guidance.</em></li><li>What does a discriminator output at the ideal end of GAN training? <em>About 0.5 for every sample: it cannot tell real from fake.</em></li></ol></article>
+<p><a class="btn primary big" href="../../#/topic/generative-models">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calling LLM APIs: requests, JSON, streaming and retries: lessons and interview questions…</title>
+<meta name="description" content="Most GenAI products are ordinary software that makes HTTP calls to a model. The model is the interesting part, but the code around the call decides whether…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/llm-apis/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Calling LLM APIs: requests, JSON, streaming and retries">
+<meta property="og:description" content="Most GenAI products are ordinary software that makes HTTP calls to a model. The model is the interesting part, but the code around the call decides whether…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/llm-apis/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-llm-apis.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calling LLM APIs: requests, JSON, streaming and retries: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/llm-apis";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Calling LLM APIs: requests, JSON, streaming and retries","description":"Most GenAI products are ordinary software that makes HTTP calls to a model. The model is the interesting part, but the code around the call decides whether…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/llm-apis/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>Calling LLM APIs: requests, JSON, streaming and retries</h1>
+<p class="lead">Most GenAI products are ordinary software that makes HTTP calls to a model. The model is the interesting part, but the code around the call decides whether the product is reliable, affordable and safe: how the request is built, how the reply is parsed and checked, what happens on a rate limit or a timeout, how keys are kept secret and how cost is tracked. Interviewers probe this because it separates people who have shipped an integration from people who have only used a chat window.</p>
+<p><a class="btn primary big" href="../../#/topic/llm-apis">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>A request and a response <span class="muted small">· 8 steps</span></li><li>Tokens, limits and cost <span class="muted small">· 8 steps</span></li><li>Parsing JSON outputs <span class="muted small">· 8 steps</span></li><li>Errors and retries <span class="muted small">· 8 steps</span></li><li>Streaming <span class="muted small">· 8 steps</span></li><li>Tool calls through the API <span class="muted small">· 8 steps</span></li><li>Keys, configuration and a clean client <span class="muted small">· 8 steps</span></li><li>Case study: an invoice question service <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Walk me through what happens when your code calls an LLM API. <span class="lv lv-easy">Easy</span></li><li>What are tokens, and why do they matter when you use an LLM API? <span class="lv lv-easy">Easy</span></li><li>How do you keep API keys safe in an LLM project? <span class="lv lv-easy">Easy</span></li><li>How do you handle errors and retries when calling an LLM API? <span class="lv lv-medium">Medium</span></li><li>How do you parse and validate JSON returned by a model? <span class="lv lv-medium">Medium</span></li><li>When would you use streaming, and what changes in your code? <span class="lv lv-medium">Medium</span></li><li>How do you test code that calls an LLM API? <span class="lv lv-medium">Medium</span></li><li>Design an LLM client wrapper that a whole team will share. <span class="lv lv-hard">Hard</span></li><li>Your monthly LLM bill doubled. How do you investigate and reduce it? <span class="lv lv-hard">Hard</span></li><li>You hit rate limits at peak traffic. How do you design for throughput? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=llm-apis">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Back-end services that call a hosted model for summaries or classification</li><li>Batch jobs that label thousands of records through an API</li><li>Chat front ends that stream answers token by token</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a></p>
+
+<h2>Calculators</h2><p><a href="../../tools/cost/">LLM cost and throughput</a></p>
+<h2>Summary</h2><article class="lesson"><h2>Why this matters</h2>
+<p>Most GenAI products are ordinary software that makes HTTP calls to a model. The model is the interesting part, but the code around the call decides whether the product is reliable, affordable and safe: how the request is built, how the reply is parsed and checked, what happens on a rate limit or a timeout, how keys are kept secret and how cost is tracked. Interviewers probe this because it separates people who have shipped an integration from people who have only used a chat window.</p>
+<h2>Request and response</h2>
+<p>A call is an HTTPS <strong>POST</strong> with a JSON body: an explicit <strong>model</strong> version, the <strong>messages</strong> with their roles, and settings such as <strong>temperature</strong> and <strong>max_tokens</strong>. The API key goes in a header. The response holds the generated message (text or tool calls), a <strong>finish reason</strong> and <strong>usage</strong>: input and output token counts.</p>
+<p>Handle a response in a fixed order: check the HTTP status, check the finish reason (<code>length</code> means the output was cut off), read the content, parse and validate it, record the tokens.</p>
+<h2>Tokens, limits and cost</h2>
+<p>A token is about three-quarters of an English word. Input and output share the <strong>context window</strong>: with 8,192 tokens and a 7,500-token prompt, only 692 remain for the reply. Providers price input and output separately, and output usually costs several times more. Accounts have <strong>rate limits</strong> on requests per minute and tokens per minute; the stricter one is the real ceiling. With 90,000 tokens per minute and 2,000 tokens per request, you can send 45 requests a minute even if the request limit is 60.</p>
+<p>Worked example: 20,000 requests a day, each with 1,500 input and 300 output tokens, at 0.50 dollars per million input tokens and 1.50 per million output tokens.</p>
+<table><tr><th></th><th>Tokens per day</th><th>Dollars per day</th></tr><tr><td>Input</td><td>30,000,000</td><td>15.00</td></tr><tr><td>Output</td><td>6,000,000</td><td>9.00</td></tr><tr><td>Total</td><td></td><td>24.00</td></tr></table>
+<p>That is <strong>720 dollars</strong> over 30 days. If 1,000 of the 1,500 input tokens are a fixed system prompt, trimming it to 400 saves 12 million tokens a day: 6 dollars a day, <strong>180 a month</strong>.</p>
+<h2>Parsing JSON outputs</h2>
+<p>Models wrap JSON in prose or code fences, and long replies get truncated. Robust code checks the finish reason, <strong>extracts</strong> the first object that parses (try each <code>{</code>; Python’s <code>json.JSONDecoder().raw_decode</code> parses from a position and ignores the rest), then <strong>validates</strong> it with a schema such as a Pydantic model, and finally checks values against the source data. If the model says an invoice has 7 tracks and the database says 6, the database wins.</p>
+<h2>Errors and retries</h2>
+<table><tr><th>Status</th><th>Meaning</th><th>Action</th></tr><tr><td>400, 422</td><td>Bad request</td><td>Fix it; never retry blindly</td></tr><tr><td>401, 403</td><td>Key or permission</td><td>Fix the key</td></tr><tr><td>429</td><td>Rate limit</td><td>Wait (honour Retry-After), retry</td></tr><tr><td>500 to 504, timeouts</td><td>Server trouble</td><td>Retry a few times</td></tr></table>
+<p>Use <strong>exponential back-off</strong>: wait base × 2^k before retry k, up to a cap, plus random <strong>jitter</strong> so many clients do not retry in lockstep. With base 1 s and cap 8 s, the waits are 1, 2, 4 and 8 seconds, 15 s in the worst case over five attempts, which is too long for some interactive paths. Every call gets a <strong>timeout</strong> and a maximum number of attempts. If each attempt fails independently with probability 0.1, three attempts all fail with probability 0.001. Calls with side effects, such as creating an order, are retried only with an <strong>idempotency key</strong>.</p>
+<h2>Streaming</h2>
+<p>With streaming, the server sends small <strong>deltas</strong> as server-sent events and the client appends them. Total time barely changes, but the first words arrive early. Worked example: 0.4 s to the first token, then 50 tokens per second, for a 300-token answer. Without streaming the user sees nothing for 0.4 + 300 / 50 = <strong>6.4 s</strong>; with streaming, text appears at 0.4 s. Streaming adds work: errors mid-stream, cancellation, and JSON that can only be validated once complete. Background jobs gain nothing from it.</p>
+<h2>Tool calls</h2>
+<p>You declare tools with names, descriptions and argument schemas. The model may answer with a tool call whose arguments arrive as a <strong>JSON string</strong>. Your code parses and validates them, runs the function and returns the result in a tool message, and the model continues. Each round trip resends the whole conversation, so keep tool results short and return clear errors the model can act on.</p>
+<h2>Keys and a clean client</h2>
+<p>Keys live in environment variables or a secret manager, never in code, notebooks, prompts or front-end JavaScript; <code>.env</code> files stay out of version control; loggers drop headers. Put every call behind one thin client that sets timeouts, retries, logging and cost tracking, pins model versions and offers structured-output helpers. Pass it into the code that uses it, so tests can use a <strong>fake</strong> that returns fixed replies, errors and truncations, with a fake <code>sleep</code> so back-off tests run instantly.</p>
+<h2>Common mistakes</h2>
+<ul><li>Calling <code>json.loads</code> on the raw reply without checking truncation or extracting the object.</li><li>Retrying 400s and 401s, or retrying 429s with no wait.</li><li>No timeouts, so one stuck call holds a worker forever.</li><li>Retrying a non-idempotent call and creating duplicates.</li><li>Using a generic model alias, so a provider update silently changes behaviour.</li><li>Keys in notebooks or front-end code; full prompts with personal data in logs.</li><li>Tests that call the real API: slow, costly and flaky.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>A 429 says Retry-After 30 but your schedule says 2 s. What do you do? <em>Wait at least 30 s.</em></li><li>Why can output be only 692 tokens with an 8,192-token window and a 7,500-token prompt? <em>Input and output share the window.</em></li><li>When is it safe to retry a call that creates an order? <em>When it carries an idempotency key.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/llm-apis">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

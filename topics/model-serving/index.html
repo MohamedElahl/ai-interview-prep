@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From notebook to a model service: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Data scientists and ML engineers are asked how a notebook model reaches production: refactoring, saving the pipeline, building an API or batch job, testing…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/model-serving/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="From notebook to a model service">
+<meta property="og:description" content="Data scientists and ML engineers are asked how a notebook model reaches production: refactoring, saving the pipeline, building an API or batch job, testing…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/model-serving/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-model-serving.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="From notebook to a model service: Topic · Data science with Python">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/model-serving";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"From notebook to a model service","description":"Data scientists and ML engineers are asked how a notebook model reaches production: refactoring, saving the pipeline, building an API or batch job, testing…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/model-serving/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Data science with Python</p>
+<h1>From notebook to a model service</h1>
+<p class="lead">Data scientists and ML engineers are asked how a notebook model reaches production: refactoring, saving the pipeline, building an API or batch job, testing, packaging, releasing and monitoring. Start every answer with how the predictions will be used.</p>
+<p><a class="btn primary big" href="../../#/topic/model-serving">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why notebooks are not production <span class="muted small">· 7 steps</span></li><li>Saving the model and its pipeline <span class="muted small">· 7 steps</span></li><li>Building the API <span class="muted small">· 7 steps</span></li><li>Testing the service <span class="muted small">· 7 steps</span></li><li>Packaging and running it <span class="muted small">· 7 steps</span></li><li>Releasing and monitoring <span class="muted small">· 7 steps</span></li><li>Case study: deploying a churn model <span class="muted small">· 7 steps</span></li><li>Interview drill: model serving <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you turn a notebook into production code? <span class="lv lv-easy">Easy</span></li><li>What does a minimal model-serving API look like? <span class="lv lv-easy">Easy</span></li><li>Flask or FastAPI for a model service? <span class="lv lv-easy">Easy</span></li><li>What is training-serving skew and how do you prevent it? <span class="lv lv-medium">Medium</span></li><li>How do you version and release a new model safely? <span class="lv lv-medium">Medium</span></li><li>How do you test a model service? <span class="lv lv-medium">Medium</span></li><li>When would you use batch prediction instead of a real-time API? <span class="lv lv-medium">Medium</span></li><li>Your prediction API is too slow under load. How do you fix it? <span class="lv lv-hard">Hard</span></li><li>What should you monitor once a model service is live? <span class="lv lv-hard">Hard</span></li><li>Walk me through deploying a churn model that a data scientist built in a notebook. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=model-serving">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Putting a trained model behind an API for other systems</li><li>Turning analysis notebooks into maintainable, tested code</li><li>Small internal ML services and demos</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Data scientists and ML engineers are asked how a notebook model reaches production: refactoring, saving the pipeline, building an API or batch job, testing, packaging, releasing and monitoring. Start every answer with how the predictions will be used.</p>
+<h2>From notebook to code</h2>
+<p>Notebooks hide state (cells run out of order), copy code between cells and have no tests. &quot;Restart and run all&quot; is the first check. Then four steps: refactor into functions and modules with tests; version control and review; prepare to deploy (pin dependencies, move paths and settings to configuration); deploy as a service or a scheduled job.</p>
+<p>Use the <strong>same</strong> feature function in training and serving. Worked example: <code>prepare_features</code> drops rows with age ≤ 0 and turns income 52,000 into 52.0; a unit test checks exactly that.</p>
+<h2>Save the whole pipeline</h2>
+<p>Save preprocessing and model together, with version, training data, metrics and library versions. Re-implementing preprocessing causes training-serving skew: training scaled income with mean 50,000 and standard deviation 20,000, so 60,000 should become 0.5; a service using the day’s statistics (70,000 and 10,000) produced −1.0, silently. Pin library versions, and never unpickle files from untrusted sources.</p>
+<h2>The API</h2>
+<p>Load the pipeline once at start-up. <code>POST /predict</code> accepts JSON, validates it (FastAPI does this from type hints with Pydantic and generates documentation; Flask is minimal and widely known) and returns the prediction with the model version. <code>GET /health</code> reports readiness. Status codes: 200 success, 400 invalid JSON, 422 valid JSON with invalid fields, 500 internal failure with a generic message and details only in server logs.</p>
+<h2>Testing</h2>
+<p>Unit tests for features and validation; contract tests for status codes and response shape; golden examples whose predictions must not change unexpectedly (an integer-division bug moved one from 0.242 to 0.247 and the build failed); an integration test of the running container; a load test at expected traffic.</p>
+<h2>Packaging and capacity</h2>
+<p>A container image holds code, pinned dependencies, the model (or how to fetch it) and the start command; configuration comes from environment variables and secrets from a store. One worker handles about 1 / latency requests per second: at 50 ms that is 20. For a peak of 240 requests per second at 70% target utilisation you need about 18 workers.</p>
+<h2>Batch or real-time</h2>
+<p>If predictions are not needed instantly, a scheduled batch job is simpler, cheaper and easier to monitor: score all customers weekly and write a list. Real-time APIs are for decisions at request time, such as payment fraud checks. Hybrids precompute what they can.</p>
+<h2>Releasing and monitoring</h2>
+<p>Validate offline against the current model, then shadow mode, then a canary on a small share of traffic, then full rollout, with the previous version ready for rollback. Monitor the service (traffic, latency, errors), the data (validation failures, drift from training) and the model (prediction distribution, quality when labels arrive, business impact), each with an alert and an owner.</p>
+<h2>Common mistakes</h2>
+<ul><li>Loading the model per request.</li><li>Duplicated feature code between training and serving.</li><li>Returning exception text in 500 responses.</li><li>Capacity planned for average instead of peak traffic.</li><li>Building an API when a weekly batch would do.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Which status for <code>{&quot;age&quot;: &quot;forty&quot;}</code>? <em>422.</em></li><li>What does a golden example protect against? <em>Unexpected changes in predictions between builds.</em></li><li>What does shadow mode do? <em>Scores live traffic without using the results, for comparison.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/model-serving">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

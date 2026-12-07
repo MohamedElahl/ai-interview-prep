@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI and C++ for mechatronics: timers, interrupts, overflow and safe reviews: lessons and…</title>
+<meta name="description" content="Mechatronics code runs on small chips that drive motors, read sensors and must react on time. AI assistants are good at drafting drivers, explaining errors…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/ai-cpp-mechatronics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="AI and C++ for mechatronics: timers, interrupts, overflow and safe reviews">
+<meta property="og:description" content="Mechatronics code runs on small chips that drive motors, read sensors and must react on time. AI assistants are good at drafting drivers, explaining errors…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/ai-cpp-mechatronics/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-ai-cpp-mechatronics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI and C++ for mechatronics: timers, interrupts, overflow and safe reviews: Topic · AI tools at work: skills, connectors, plugins and MCP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/ai-cpp-mechatronics";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"AI and C++ for mechatronics: timers, interrupts, overflow and safe reviews","description":"Mechatronics code runs on small chips that drive motors, read sensors and must react on time. AI assistants are good at drafting drivers, explaining errors…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/ai-cpp-mechatronics/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · AI tools at work: skills, connectors, plugins and MCP</p>
+<h1>AI and C++ for mechatronics: timers, interrupts, overflow and safe reviews</h1>
+<p class="lead">Mechatronics code runs on small chips that drive motors, read sensors and must react on time. AI assistants are good at drafting drivers, explaining errors and writing tests. They are weak at the facts that live in one chip’s reference manual, and at timing they cannot measure. The working rule: the assistant drafts, the datasheet decides, and the bench proves it.</p>
+<p><a class="btn primary big" href="../../#/topic/ai-cpp-mechatronics">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>AI tools for embedded C++ today <span class="muted small">· 8 steps</span></li><li>Prompting for embedded code <span class="muted small">· 8 steps</span></li><li>Timers and PWM <span class="muted small">· 8 steps</span></li><li>Integer types and overflow <span class="muted small">· 8 steps</span></li><li>Interrupts, volatile and shared data <span class="muted small">· 8 steps</span></li><li>Sensors: ADC, encoders and buttons <span class="muted small">· 8 steps</span></li><li>Control loops and testing <span class="muted small">· 8 steps</span></li><li>Safety, standards and interview practice <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you use AI coding assistants for embedded C++ today? <span class="lv lv-easy">Easy</span></li><li>What does `volatile` do, and what does it not do? <span class="lv lv-easy">Easy</span></li><li>What makes a good interrupt service routine? <span class="lv lv-easy">Easy</span></li><li>How would you check an AI-suggested timer configuration for a motor PWM? <span class="lv lv-medium">Medium</span></li><li>How do you write time-outs that survive the millisecond counter wrapping? <span class="lv lv-medium">Medium</span></li><li>Integer overflow bugs in embedded code: where do they come from and how do you prevent them? <span class="lv lv-medium">Medium</span></li><li>How would you make an assistant-written driver testable without hardware? <span class="lv lv-medium">Medium</span></li><li>A PID loop works in simulation but oscillates on the real motor. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>How would you introduce AI tools to a mechatronics team safely? <span class="lv lv-hard">Hard</span></li><li>An assistant claims a register bit enables a feature on your chip. The code compiles but nothing happens. Walk me through it. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=ai-cpp-mechatronics">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Board-aware code suggestions from the Arduino AI Assistant in the Arduino Cloud Editor, reviewed before upload</li><li>STM32CubeMX start-up code plus assistant-drafted drivers checked against the reference manual</li><li>Timer and PWM settings for motors and servos worked out by hand before trusting generated values</li><li>Host-side unit tests and timing measurements on the target that catch overflow, race and timing bugs</li></ul>
+
+
+
+<h2>Summary</h2><article class="lesson"><p><em>As of December 2026. Tool names come from the vendors’ own pages; features change often and depend on your plan and version, so check the release notes before teaching a feature.</em></p>
+<p>Mechatronics code runs on small chips that drive motors, read sensors and must react on time. AI assistants are good at drafting drivers, explaining errors and writing tests. They are weak at the facts that live in one chip’s reference manual, and at timing they cannot measure. The working rule: the assistant drafts, the datasheet decides, and the bench proves it.</p>
+<h2>AI tools for embedded C++ today</h2>
+<table><tr><th>Tool</th><th>What it does</th></tr><tr><td>Arduino AI Assistant</td><td>Experimental assistant in the browser-based Arduino Cloud Editor; it knows the selected board and suggests sketch code. Not in the desktop IDE.</td></tr><tr><td>STM32CubeMX</td><td>Generates pin, clock and peripheral start-up code for STM32 chips from a graphical set-up. Not AI: it is deterministic and the safest source of start-up code.</td></tr><tr><td>STM32 Sidekick</td><td>ST’s assistant, announced in 2026, for documentation questions and debugging help, with links to its sources.</td></tr><tr><td>STM32Cube AI Studio and ST Edge AI Core</td><td>Convert, check and deploy trained models to run on STM32 chips.</td></tr><tr><td>Editor coding assistants</td><td>Inline suggestions and chat in editors such as VS Code, with PlatformIO or vendor extensions.</td></tr></table>
+<p>Give every request the <strong>chip part number, clock speed, framework</strong> (Arduino, HAL or bare registers) and <strong>limits</strong>: no heap after start-up, no exceptions, fixed-width types, a timing budget. Common AI mistakes are register bits from the wrong chip family, functions that do not exist, missing <code>volatile</code>, blocking calls inside interrupts and off-by-one timer values. Keep confidential firmware in approved tools only.</p>
+<h2>Timers and PWM</h2>
+<p>A timer counts clock ticks from 0 up to a reload value, then starts again. On an STM32-style timer:</p>
+<ul><li>f = f_clk / ((PSC + 1) × (ARR + 1))</li><li>Duty cycle = CCR / (ARR + 1)</li></ul>
+<p>Both registers hold the value <strong>minus one</strong>. Check which clock feeds the timer in the reference manual, because it can differ from the main clock.</p>
+<p><strong>Worked example 1: a servo signal.</strong> A servo needs 50 Hz with a 1 to 2 ms pulse. With a 72 MHz timer clock, one period is 72,000,000 / 50 = 1,440,000 ticks, more than a 16-bit counter’s 65,536. Divide by 72 (PSC = 71), leaving 20,000 ticks (ARR = 19,999), so each tick is 1 µs. A 1.5 ms centre pulse needs CCR = 1,500. An assistant that writes PSC = 72 and ARR = 20,000 gives 72,000,000 / (73 × 20,001) ≈ 49.3 Hz.</p>
+<h2>Integer types, overflow and wrap-around</h2>
+<ul><li><code>int</code> is <strong>16 bits</strong> on 8-bit AVR boards: <code>300 * 200</code> overflows. Use <code>int32_t</code> and widen before multiplying.</li><li>Signed overflow is undefined behaviour; unsigned values wrap (a <code>uint8_t</code> goes from 255 to 0).</li><li>The 32-bit millisecond counter wraps after about <strong>49.7 days</strong>. Write time-outs as <code>now - start &gt;= timeout</code> with unsigned values; never <code>now &gt;= start + timeout</code>.</li><li>Chips without a floating-point unit run <code>float</code> maths slowly; fixed-point integers are common in fast loops.</li></ul>
+<h2>Interrupts and shared data</h2>
+<p>Keep an interrupt service routine (ISR) short: read the hardware, store a value or set a flag, return. No <code>delay()</code>, serial printing or heap allocation. Mark shared variables <code>volatile</code> so the compiler re-reads them. <code>volatile</code> does not make access atomic: an 8-bit chip reads a 32-bit value one byte at a time, so copy it with interrupts briefly disabled.</p>
+<h2>Sensors: ADC, encoders and buttons</h2>
+<ul><li>ADC voltage ≈ counts × V_ref / 2ⁿ. A 12-bit ADC at 3.3 V has 4,096 steps of about 0.8 mV.</li><li>A quadrature encoder decoded on all edges gives 4 counts per line: a 500-line encoder gives 2,000 counts per revolution.</li><li>Push buttons bounce for a few milliseconds; debounce before counting presses.</li></ul>
+<p><strong>Worked example 2: encoder speed.</strong> 1,500 counts in 10 ms from a 2,000-count encoder: 150,000 counts/s ÷ 2,000 = 75 rev/s = <strong>4,500 rpm</strong>.</p>
+<h2>Control loops</h2>
+<p>A PID loop runs at a fixed rate. The integral adds error × dt, and the derivative divides by dt, so the wrong dt scales both. Clamp the integral while the output is saturated (anti-windup), limit the output, and log setpoint, measurement and output to tune it.</p>
+<h2>Testing and safety</h2>
+<ol><li>Compile with warnings as errors and run static analysis; MISRA C++:2023 is the usual rule set for safety work.</li><li>Keep hardware calls behind a small interface and unit-test the logic on the PC with fakes.</li><li>Check every register and timer value against the reference manual and errata.</li><li>Measure timing on the target with a scope or logic analyser.</li><li>Run first on hardware with a current-limited supply, the load uncoupled and an emergency stop.</li></ol>
+<h2>Common mistakes</h2>
+<ul><li>Trusting a register name because the code compiles.</li><li>Forgetting the minus one in PSC and ARR.</li><li>Using <code>int</code> for values above 32,767 on AVR, or a <code>uint8_t</code> loop counter for more than 255 steps.</li><li>Comparing <code>now &gt;= start + timeout</code>.</li><li>Slow work inside an ISR, or a shared flag without <code>volatile</code>.</li><li>Passing a 7-bit I²C address to the STM32 HAL without shifting it left.</li><li>Running new motor code at full power first.</li></ul>
+<h2>Check yourself</h2>
+<ol><li>72 MHz, PSC = 71, ARR = 999. What is the PWM frequency?</li></ol>
+<p>   <em>72,000,000 / (72 × 1,000) = 1 kHz.</em></p>
+<ol><li>Why does <code>millis() - start &gt;= timeout</code> survive the counter wrap?</li></ol>
+<p>   <em>Unsigned subtraction wraps the same way the counter does, so the difference is still the real elapsed time.</em></p>
+<ol><li>Does <code>volatile</code> stop a torn read of a 32-bit variable on an 8-bit chip?</li></ol>
+<p>   <em>No. It forces fresh reads, but you still need a short critical section.</em></p></article>
+<p><a class="btn primary big" href="../../#/topic/ai-cpp-mechatronics">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

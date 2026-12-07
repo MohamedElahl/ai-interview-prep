@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL practice: filtering, grouping and joins: lessons and interview questions | AI…</title>
+<meta name="description" content="Every SQL question has a grain: what one output row stands for. One row per customer, one row per customer and month, one row per order. Decide the grain…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/sql-core/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="SQL practice: filtering, grouping and joins">
+<meta property="og:description" content="Every SQL question has a grain: what one output row stands for. One row per customer, one row per customer and month, one row per order. Decide the grain…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/sql-core/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-sql-core.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SQL practice: filtering, grouping and joins: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/sql-core";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"SQL practice: filtering, grouping and joins","description":"Every SQL question has a grain: what one output row stands for. One row per customer, one row per customer and month, one row per order. Decide the grain…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/sql-core/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>SQL practice: filtering, grouping and joins</h1>
+<p class="lead">Every SQL question has a grain: what one output row stands for. One row per customer, one row per customer and month, one row per order. Decide the grain before you write a single clause, because it tells you which table to start from, what to put in GROUP BY, and which joins are dangerous. A join to a table that has several rows per key repeats your rows; if the amount you want to add up lives at a coarser grain than the joined rows, it gets counted several times.</p>
+<p><a class="btn primary big" href="../../#/topic/sql-core">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>19</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Read the question, choose the grain <span class="muted small">· 10 steps</span></li><li>Core patterns <span class="muted small">· 11 steps</span></li><li>A worked problem, traced <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 11 steps</span></li><li>Joins and row counts <span class="muted small">· 7 steps</span></li><li>CASE and conditional aggregation <span class="muted small">· 7 steps</span></li><li>Subqueries and CTEs <span class="muted small">· 7 steps</span></li><li>Mock interview: dates in SQLite <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is the difference between WHERE and HAVING? <span class="lv lv-easy">Easy</span></li><li>How do you find customers who have never placed an order, and what can go wrong? <span class="lv lv-medium">Medium</span></li><li>A table has duplicate rows for the same email. How do you keep exactly one per email, and how do you choose the winner? <span class="lv lv-medium">Medium</span></li><li>A revenue report doubled after a colleague added a join to bring in a product category. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>In what order does SQL logically process the clauses of a query, and why does it matter? <span class="lv lv-easy">Easy</span></li><li>What is the difference between an INNER JOIN and a LEFT JOIN? Give an example. <span class="lv lv-easy">Easy</span></li><li>How do NULLs behave in comparisons, aggregates and COUNT, and what bugs do they cause? <span class="lv lv-medium">Medium</span></li><li>When would you use a subquery, a CTE or a temporary table? <span class="lv lv-medium">Medium</span></li><li>A query that used to take two seconds now takes two minutes. How do you investigate? <span class="lv lv-hard">Hard</span></li><li>Design the tables for an online shop’s orders so that reporting is accurate. What do you watch for? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=sql-core">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Finance and operations teams build monthly revenue and refund reports from payment tables, where one wrong join or NULL turns a total into a misleading number</li><li>Growth and support analysts find customers who never ordered, who returned too much, or who signed up twice, then hand those lists to marketing and customer care</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Think before you type</h2>
+<p>Every SQL question has a <strong>grain</strong>: what one output row stands for. One row per customer, one row per customer and month, one row per order. Decide the grain before you write a single clause, because it tells you which table to start from, what to put in <code>GROUP BY</code>, and which joins are dangerous. A join to a table that has several rows per key repeats your rows; if the amount you want to add up lives at a coarser grain than the joined rows, it gets counted several times.</p>
+<p>The second habit is to name the edge cases out loud. Can the column be <strong>NULL</strong>? Can two rows <strong>tie</strong>? Can a group be <strong>empty</strong>, such as a customer with no orders or a league with no played matches? Interviewers and automated checkers both test these, and most wrong answers fail on one of them, not on syntax.</p>
+<p>SQL runs the clauses in a fixed logical order, which explains many surprises:</p>
+<ol><li><code>FROM</code> and the joins build the rows.</li><li><code>WHERE</code> removes rows.</li><li><code>GROUP BY</code> forms groups.</li><li><code>HAVING</code> removes groups.</li><li><code>SELECT</code> computes the output columns.</li><li><code>ORDER BY</code> sorts, and <code>LIMIT</code> cuts.</li></ol>
+<p>So <code>WHERE</code> cannot use an aggregate, and a column alias from <code>SELECT</code> is not yet known in <code>WHERE</code>.</p>
+<h2>Cheat sheet</h2>
+<table><tr><th>Pattern</th><th>Shape</th><th>Mistake it avoids</th></tr><tr><td>Missing values</td><td><code>COALESCE(discount, 0)</code>, <code>IS NULL</code></td><td><code>amount - NULL</code> is NULL; <code>= NULL</code> is never true</td></tr><tr><td>Banding</td><td><code>CASE WHEN ... THEN ... ELSE ... END</code></td><td>Forgetting NULL and boundary values; the first true <code>WHEN</code> wins</td></tr><tr><td>Filter rows, then groups</td><td><code>WHERE</code> before <code>GROUP BY</code>, <code>HAVING</code> after</td><td>Using <code>COUNT(*)</code> on rows you meant to exclude</td></tr><tr><td>Keep every left row</td><td><code>LEFT JOIN</code> with the condition in <code>ON</code>, <code>COUNT(o.id)</code></td><td>Inner join drops empty groups; <code>COUNT(*)</code> gives 1</td></tr><tr><td>Anti-join</td><td><code>NOT EXISTS (...)</code> or <code>LEFT JOIN ... WHERE r.id IS NULL</code></td><td><code>NOT IN</code> returns nothing if the list holds a NULL</td></tr><tr><td>Self join</td><td><code>employees e JOIN employees m ON m.id = e.manager_id</code></td><td>Top-level people with a NULL manager</td></tr><tr><td>Two roles, one lookup</td><td>join <code>teams</code> twice as <code>h</code> and <code>a</code></td><td>Showing only the home team’s name</td></tr><tr><td>Deduplicate</td><td><code>ROW_NUMBER() OVER (PARTITION BY key ORDER BY rule, id)</code> then <code>rn = 1</code></td><td>Joining back on <code>MIN(date)</code> returns both rows on a tie</td></tr><tr><td>Per-group average</td><td>correlated subquery or join</td><td>Comparing with the overall average</td></tr><tr><td>Months</td><td><code>strftime(&#39;%Y-%m&#39;, d)</code></td><td><code>%m</code> alone merges years</td></tr><tr><td>Days between</td><td><code>julianday(a) - julianday(b)</code></td><td>Comparing dates as strings</td></tr><tr><td>Conditional totals</td><td><code>SUM(CASE WHEN cond THEN x ELSE 0 END)</code></td><td>Several joins just to split by year</td></tr><tr><td>Rates</td><td><code>1.0 * a / b</code></td><td>Integer division gives 0</td></tr><tr><td>Fan-out</td><td>aggregate before joining a many-side table</td><td>Totals multiplied by the number of matching rows</td></tr></table>
+<h2>NULL in three sentences</h2>
+<p>NULL means &quot;unknown&quot;, so any comparison with it is unknown, and <code>WHERE</code> keeps only rows where the condition is true. Aggregates skip NULLs: <code>COUNT(col)</code>, <code>SUM</code>, <code>AVG</code>, <code>MIN</code> and <code>MAX</code> ignore them, while <code>COUNT(*)</code> counts rows. That makes <code>COUNT(*) - COUNT(col)</code> a quick count of missing values.</p>
+<h2>Worked example: a football league table</h2>
+<p>Tables <code>teams(id, name)</code> and <code>matches(season, home_team_id, away_team_id, home_goals, away_goals)</code>. Three played matches: Rovers 2–0 United, United 1–1 Athletic, Athletic 0–1 Rovers, plus one unplayed match with NULL goals.</p>
+<p>The grain is <strong>one row per team</strong>, but each match row describes <strong>two</strong> teams. So first reshape: one row per team per match, using <code>UNION ALL</code> of the home view and the away view.</p>
+<pre><code>WITH played AS (
+  SELECT home_team_id AS team_id, home_goals AS gf, away_goals AS ga
+  FROM matches WHERE home_goals IS NOT NULL
+  UNION ALL
+  SELECT away_team_id, away_goals, home_goals
+  FROM matches WHERE home_goals IS NOT NULL
+)
+SELECT t.name, COUNT(*) AS played,
+       SUM(CASE WHEN gf &gt; ga THEN 3 WHEN gf = ga THEN 1 ELSE 0 END) AS points,
+       SUM(gf - ga) AS goal_diff
+FROM played p JOIN teams t ON t.id = p.team_id
+GROUP BY t.id, t.name
+ORDER BY points DESC, goal_diff DESC, t.name;</code></pre>
+<p>Trace it: Rovers won twice, 6 points, goal difference +3. Athletic drew and lost 0–1: 1 point, −1. United lost 0–2 and drew: 1 point, −2. Athletic is above United on goal difference. The unplayed match never enters <code>played</code>. Without that filter it would add a game to <code>played</code> for both teams, scored as a loss, because <code>NULL = NULL</code> is not true.</p>
+<h2>Worked example: averages from a fitness tracker</h2>
+<p>Table <code>daily_activity(user_id, day, steps)</code>. Steps are NULL on days the tracker was not worn, and a sync bug stored one day twice.</p>
+<table><tr><th>user</th><th>rows</th></tr><tr><td>1</td><td>9000, 7000, NULL</td></tr><tr><td>3</td><td>20000, 1000, 3000, 3000 (the last is a duplicate)</td></tr></table>
+<ul><li><code>AVG(steps)</code> for user 1 is (9,000 + 7,000) / 2 = <strong>8,000</strong>, because the NULL is skipped. Replacing it with 0 would give 5,333 and wrongly treat a missing day as a lazy one.</li><li>For user 3, the duplicate drags the average to 27,000 / 4 = 6,750. Removing exact copies first with <code>SELECT DISTINCT user_id, day, steps</code> gives 24,000 / 3 = <strong>8,000</strong>.</li></ul>
+<p>The same numbers, three different answers: the business rule decides which one is right, and you should say which rule you used.</p>
+<h2>Common mistakes</h2>
+<ul><li>Writing <code>WHERE x = NULL</code>, which returns nothing; use <code>IS NULL</code>.</li><li>Putting a condition on the right-hand table in <code>WHERE</code> after a <code>LEFT JOIN</code>, which silently turns it into an inner join.</li><li><code>NOT IN</code> against a subquery that can return NULL.</li><li><code>COUNT(*)</code> after a <code>LEFT JOIN</code>, which counts the empty match as 1.</li><li>Integer division: <code>SUM(wins) / COUNT(*)</code> is 0 for most groups in SQLite; multiply by <code>1.0</code> first.</li><li>Summing an order-level amount after joining to an item-level table.</li><li>Mixing <code>AND</code> and <code>OR</code> without brackets: <code>AND</code> binds first.</li><li>Grouping by a name that is not unique, such as two leagues called &quot;Premiership&quot; in different countries; group by the id.</li></ul>
+<h2>Habits that save interviews</h2>
+<ul><li>Say the grain out loud and check the primary key of each table.</li><li>Test with one customer who has no rows, one NULL and one tie.</li><li>Compare row counts before and after each join.</li><li>Build in steps with CTEs, then read the result back: does it make business sense?</li></ul>
+<h2>Check yourself</h2>
+<ul><li>A column holds 10, NULL, 20. What do <code>COUNT(*)</code>, <code>COUNT(col)</code> and <code>AVG(col)</code> return? <em>3, 2 and 15.</em></li><li>Users A (two orders) and B (none) are left joined to orders and grouped. What does <code>COUNT(*)</code> give for B, and what should you write instead? <em>1; use <code>COUNT(o.id)</code>, which gives 0.</em></li><li>Why does <code>WHERE id NOT IN (1, NULL)</code> return no rows? <em>Every comparison with NULL is unknown, so the condition is never true; use <code>NOT EXISTS</code>.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/sql-core">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

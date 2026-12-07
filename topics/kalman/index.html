@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalman filters and tracking: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="The Kalman filter is the standard tool for tracking, fusion and short-term forecasting. You should be able to explain it without equations, compute one cycle…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/kalman/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Kalman filters and tracking">
+<meta property="og:description" content="The Kalman filter is the standard tool for tracking, fusion and short-term forecasting. You should be able to explain it without equations, compute one cycle…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/kalman/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-kalman.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kalman filters and tracking: Topic · Sensor fusion and perception">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/kalman";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Kalman filters and tracking","description":"The Kalman filter is the standard tool for tracking, fusion and short-term forecasting. You should be able to explain it without equations, compute one cycle…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/kalman/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Sensor fusion and perception</p>
+<h1>Kalman filters and tracking</h1>
+<p class="lead">The Kalman filter is the standard tool for tracking, fusion and short-term forecasting. You should be able to explain it without equations, compute one cycle at the whiteboard, write the matrix form, and discuss what goes wrong when the noise settings are off. Forecasting roles also ask how to tune, adapt and extend it.</p>
+<p><a class="btn primary big" href="../../#/topic/kalman">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>11</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>3</b><span class="muted small">coding tasks</span></div><div class="stat"><b>12</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Estimating what you cannot see exactly <span class="muted small">· 10 steps</span></li><li>Predict and update <span class="muted small">· 10 steps</span></li><li>Tracking a moving object <span class="muted small">· 10 steps</span></li><li>Non-linear filters and interview level <span class="muted small">· 11 steps</span></li><li>Covariance and one full cycle with numbers <span class="muted small">· 12 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: a cruise-control radar track <span class="muted small">· 12 steps</span></li><li>Interview drill: Kalman filters <span class="muted small">· 12 steps</span></li><li>Tuning the process noise <span class="muted small">· 8 steps</span></li><li>Adaptive and sensor-modulated process noise <span class="muted small">· 8 steps</span></li><li>Learning a residual on a Kalman prior <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain the Kalman filter in simple terms. <span class="lv lv-easy">Easy</span></li><li>How do you tune Q and R, and what happens if they are wrong? <span class="lv lv-medium">Medium</span></li><li>When would you use an EKF or UKF instead of a linear Kalman filter? <span class="lv lv-medium">Medium</span></li><li>What are the state vector and the covariance matrix in a Kalman filter? <span class="lv lv-easy">Easy</span></li><li>Why does a tracker usually keep velocity in its state even when the sensor only measures position? <span class="lv lv-easy">Easy</span></li><li>Walk me through one predict and update cycle of a Kalman filter. <span class="lv lv-medium">Medium</span></li><li>What is the innovation, and how is it used for gating and for checking the filter? <span class="lv lv-medium">Medium</span></li><li>Your tracker lags behind a car that brakes hard, and the estimated speed overshoots. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>Measurements arrive late or out of order, for example a camera frame with a long processing delay. How does the filter cope? <span class="lv lv-hard">Hard</span></li><li>A vehicle sometimes drives straight and sometimes turns. How do you track both with a Kalman-style filter? <span class="lv lv-hard">Hard</span></li><li>How would you use an external cue, such as a steering angle or rotor speed, to adapt a Kalman filter’s process noise? <span class="lv lv-hard">Hard</span></li><li>How would you combine a Kalman filter with a neural network for trajectory forecasting? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=kalman">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/kalman-tracker">Multi-object tracker</a></li><li><a href="../../#/project/sensor-fusion">Camera and lidar or radar fusion</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/sensors/">Sensor range and stopping distance</a></p>
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>The Kalman filter is the standard tool for tracking, fusion and short-term forecasting. You should be able to explain it without equations, compute one cycle at the whiteboard, write the matrix form, and discuss what goes wrong when the noise settings are off. Forecasting roles also ask how to tune, adapt and extend it.</p>
+<h2>The idea</h2>
+<p>A sensor never tells you the exact state of the world. The filter keeps two things: an <strong>estimate</strong> of the state, such as position and velocity, and its <strong>uncertainty</strong>, a covariance matrix P. It repeats two steps:</p>
+<ol><li><strong>Predict.</strong> Move the state forward with a motion model. Uncertainty grows, because the model is imperfect.</li><li><strong>Update.</strong> Compare the predicted measurement with the real one and correct the state. Uncertainty shrinks.</li></ol>
+<p>The <strong>Kalman gain</strong> decides how far to move towards the measurement. In one dimension it is K = P / (P + R): close to 1 when the prediction is uncertain, close to 0 when the sensor is noisy.</p>
+<p>Worked example: P = 4, R = 1, estimate 10, measurement 12. K = 4 / 5 = 0.8, so the new estimate is 10 + 0.8 × 2 = <strong>11.6</strong> and the new variance is (1 − 0.8) × 4 = <strong>0.8</strong>. If the next prediction adds Q = 0.2, P becomes 1.0 and the next gain is 0.5.</p>
+<h2>Try it</h2>
+<p>Change the radar and camera noise and watch the fused estimate.</p>
+<h2>The equations</h2>
+<pre><code># predict
+x = F @ x
+P = F @ P @ F.T + Q
+# update
+y = z - H @ x                  # innovation
+S = H @ P @ H.T + R            # its predicted covariance
+K = P @ H.T @ np.linalg.inv(S)
+x = x + K @ y
+P = (I - K @ H) @ P</code></pre>
+<ul><li><code>F</code> motion model, <code>H</code> measurement model.</li><li><code>Q</code> process noise: how wrong the model can be. <code>R</code> measurement noise: how noisy the sensor is.</li></ul>
+<p>For a constant-velocity state [position, velocity], F = [[1, dt], [0, 1]]. Predicting from P = identity with dt = 0.5 gives P = [[1.25, 0.5], [0.5, 1]]: position uncertainty grows, and position and velocity errors become <strong>correlated</strong>. That correlation is why a position-only sensor still corrects the velocity.</p>
+<h2>Fusing sensors</h2>
+<p>Run one update per measurement, in time order, each with its own H and R. Two independent measurements combine by inverse-variance weighting: a radar at 50.0 m (variance 0.25) and a camera at 51.0 m (variance 1.0) fuse to 50.2 m with variance 0.2, more certain than either.</p>
+<h2>Non-linear cases</h2>
+<ul><li><strong>EKF:</strong> linearise with Jacobians each cycle. For radar range r = √(x² + y²) at (3, 4), r = 5 and H = [0.6, 0.8].</li><li><strong>UKF:</strong> propagate sigma points; better for strong non-linearity.</li><li><strong>Particle filter:</strong> for multi-modal problems.</li></ul>
+<h2>Gating and consistency</h2>
+<p>The innovation y and its covariance S tell you whether a measurement fits. The squared Mahalanobis distance yᵀ S⁻¹ y is compared with a chi-square threshold (3.84 for one dimension, 5.99 for two, at 95%) to <strong>gate</strong> detections before association. Averaged over time, this normalised innovation squared (NIS) should be close to the measurement dimension. Much larger means the filter is overconfident; innovations that are consistently one sign mean a bias, which more Q will hide but not fix.</p>
+<h2>Tuning the process noise</h2>
+<p>Start R from data: measure sensor errors against a reference. Q is harder, because it describes what the model ignores. For a constant-velocity model with white acceleration of variance σa² held over each step,</p>
+<p>Q = σa² × [[dt⁴/4, dt³/2], [dt³/2, dt²]].</p>
+<p>Worked example: dt = 0.1 s and σa = 2 m/s² give Q = [[0.0001, 0.002], [0.002, 0.04]]. A common starting value for σa is between half and the full maximum acceleration you expect. Then tune with data: check NIS consistency, or, for forecasting, grid-search σa and R on <strong>validation</strong> sequences and keep the setting with the lowest ADE or FDE.</p>
+<p>Too small a Q makes the filter smooth but late: it lags a braking car and its covariance shrinks until it ignores measurements. Too large a Q makes it follow the sensor noise.</p>
+<h2>Adaptive and sensor-modulated noise</h2>
+<p>A fixed Q is a compromise between steady motion and manoeuvres. Adaptive schemes change it online:</p>
+<ul><li><strong>Innovation-based:</strong> raise Q when recent NIS is too high. Gate first, or clutter will inflate Q.</li><li><strong>Interacting multiple models:</strong> run, for example, a constant-velocity and a turning model in parallel and weight them by how well each explains the measurements.</li><li><strong>Sensor-modulated:</strong> scale Q with an external cue that predicts manoeuvres, such as a steering angle, brake signal, IMU reading or rotor-speed change: Qₜ = Q₀ × (1 + β uₜ), with uₜ normalised to [0, 1].</li></ul>
+<p>Worked example: P = 1, R = 1, Q₀ = 0.5 and β = 4. With no cue the predicted P is 1.5 and K = 0.60; with a full cue Q = 2.5, P = 3.5 and K ≈ 0.78, so the filter follows the target faster exactly when a manoeuvre is likely. Before building this, check that the cue correlates with the target’s acceleration, ideally ahead of it. A cue with no correlation only adds noise, whatever β is.</p>
+<h2>A learned residual on a Kalman prior</h2>
+<p>A tuned Kalman forecast is a strong baseline but misses manoeuvres; a network can learn them but wastes data relearning inertia. <strong>Residual learning</strong> uses the Kalman forecast as a prior and trains the network to predict only a correction, as per-step offsets or an integrated acceleration. With the output layer initialised to zero, the untrained model equals the Kalman forecast.</p>
+<p>Worked example: the prior forecasts 105, 110, 115, 120 for an accelerating target whose truth is 106, 114, 125, 137 (ADE 8, FDE 17). A predicted acceleration of 2 px per step², added as ½ak², corrects this to 106, 114, 124, 136, with ADE 0.5 and FDE 1. To claim a gain, compare the Kalman filter alone, the same network without the prior, and the combination, on the same sequence split and seeds, overall and on manoeuvres.</p>
+<h2>Common mistakes</h2>
+<ul><li>Forgetting Q in the predict step, so the filter becomes overconfident and stops listening.</li><li>Timestamps in milliseconds used as seconds: a 20 m/s car jumps 1,000 m in one prediction.</li><li>The innovation computed as prediction minus measurement, so the estimate runs away.</li><li>Angles not wrapped: 179° against −179° is a 2° innovation, not 358°.</li><li>Tuning Q by how smooth the plot looks, or on the test set.</li><li>Claiming a learned residual helps without the network-alone ablation.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>P = 3 and R = 1. What is K, and where does an estimate of 10 move after a measurement of 14? <em>K = 0.75, so to 13.</em></li><li>What should the average NIS be for a consistent filter with a 2D measurement? <em>About 2.</em></li><li>What is the velocity entry of Q for σa = 2 m/s² and dt = 0.2 s? <em>4 × 0.04 = 0.16.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/kalman">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

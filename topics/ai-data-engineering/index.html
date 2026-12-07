@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI tools for data engineering: SQL review, incremental loads, tests and safe access…</title>
+<meta name="description" content="Data engineers use AI tools to draft SQL, models, tests and documentation, and to explain errors and query plans. The output often runs without errors but…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/ai-data-engineering/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="AI tools for data engineering: SQL review, incremental loads, tests and safe access">
+<meta property="og:description" content="Data engineers use AI tools to draft SQL, models, tests and documentation, and to explain errors and query plans. The output often runs without errors but…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/ai-data-engineering/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-ai-data-engineering.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI tools for data engineering: SQL review, incremental loads, tests and safe access: Topic · AI tools at work: skills, connectors, plugins and MCP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/ai-data-engineering";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"AI tools for data engineering: SQL review, incremental loads, tests and safe access","description":"Data engineers use AI tools to draft SQL, models, tests and documentation, and to explain errors and query plans. The output often runs without errors but…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/ai-data-engineering/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · AI tools at work: skills, connectors, plugins and MCP</p>
+<h1>AI tools for data engineering: SQL review, incremental loads, tests and safe access</h1>
+<p class="lead">Data engineers use AI tools to draft SQL, models, tests and documentation, and to explain errors and query plans. The output often runs without errors but answers a different question: a join that duplicates rows, a filter that drops NULLs, a date in the wrong time zone. The working rule: give the assistant the schema, review for grain and keys, and prove the result with tests and reconciliation.</p>
+<p><a class="btn primary big" href="../../#/topic/ai-data-engineering">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>AI tools in the data stack <span class="muted small">· 8 steps</span></li><li>Prompting for SQL and reviewing it <span class="muted small">· 8 steps</span></li><li>Grain, joins and fan-out <span class="muted small">· 8 steps</span></li><li>NULLs, types and time zones <span class="muted small">· 8 steps</span></li><li>Incremental loads and late data <span class="muted small">· 8 steps</span></li><li>Tests and reconciliation <span class="muted small">· 8 steps</span></li><li>Safe access for assistants and agents <span class="muted small">· 8 steps</span></li><li>Natural-language analytics and interview practice <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you use AI assistants in data engineering work? <span class="lv lv-easy">Easy</span></li><li>What is join fan-out and how do you catch it? <span class="lv lv-easy">Easy</span></li><li>How do NULLs cause bugs in SQL? <span class="lv lv-easy">Easy</span></li><li>How would you design an incremental load? <span class="lv lv-medium">Medium</span></li><li>How do you give an AI assistant safe access to the warehouse? <span class="lv lv-medium">Medium</span></li><li>Which tests do you add to a dbt model, and why? <span class="lv lv-medium">Medium</span></li><li>An assistant proposes a destructive SQL statement. How do you handle it? <span class="lv lv-medium">Medium</span></li><li>Revenue in a dashboard doubled after an AI-assisted change. Walk me through the investigation. <span class="lv lv-hard">Hard</span></li><li>How would you let business users ask questions of the warehouse in natural language? <span class="lv lv-hard">Hard</span></li><li>How do you measure whether AI tools help your data team? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=ai-data-engineering">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Warehouse assistants that draft SQL and pipeline code from a described schema, reviewed for grain and join keys</li><li>dbt tests and row-count checks that catch duplicated or missing rows after an AI-written change</li><li>Incremental loads with a watermark and look-back window instead of costly full refreshes</li><li>Assistants connected to data through read-only, scoped roles and MCP servers</li></ul>
+
+
+
+<h2>Summary</h2><article class="lesson"><p><em>As of December 2026. Product features change often and depend on your plan and settings; check each vendor’s current documentation before teaching a feature.</em></p>
+<p>Data engineers use AI tools to draft SQL, models, tests and documentation, and to explain errors and query plans. The output often runs without errors but answers a different question: a join that duplicates rows, a filter that drops NULLs, a date in the wrong time zone. The working rule: give the assistant the schema, review for grain and keys, and prove the result with tests and reconciliation.</p>
+<h2>AI tools in the data stack</h2>
+<table><tr><th>Where</th><th>Examples</th><th>Typical use</th></tr><tr><td>Warehouse assistants</td><td>Snowflake Cortex, Databricks Assistant, Gemini in BigQuery</td><td>Draft and explain SQL, natural-language questions over tables</td></tr><tr><td>Transformation tools</td><td>dbt, with its official MCP server</td><td>Let assistants read models, lineage and metrics</td></tr><tr><td>Editor assistants</td><td>Coding assistants in VS Code and notebooks</td><td>Pipeline code, tests, refactoring</td></tr><tr><td>Agents with tools</td><td>Assistants connected through MCP servers</td><td>Run approved queries and report results</td></tr></table>
+<p>Give every request the <strong>tables, columns, keys, grain and SQL dialect</strong>. Without them, assistants invent plausible column names.</p>
+<h2>Grain, joins and fan-out</h2>
+<p>The <strong>grain</strong> is what one row represents. Joining to a table whose key is not unique multiplies rows (<strong>fan-out</strong>) and inflates every sum.</p>
+<ul><li>Fan-out = joined rows ÷ left rows; it should be 1 for a lookup join.</li><li>Check row counts before and after each join and add <strong>unique</strong> tests on dimension keys.</li><li>For slowly changing dimensions, join on the key <strong>and</strong> the date range.</li><li>Do not hide fan-out with <code>SELECT DISTINCT</code>; fix the key or aggregate first.</li></ul>
+<p><strong>Worked example 1: inflated revenue.</strong> Orders keys [101, 102, 102, 103]; customers keys [101, 102, 102, 103] because customer 102 has two rows. The LEFT JOIN returns 1 + 2 + 2 + 1 = <strong>6</strong> rows, a fan-out of 1.5, and both orders for 102 are counted twice.</p>
+<h2>NULLs, types and time zones</h2>
+<ul><li>Any comparison with NULL is unknown: <code>WHERE status &lt;&gt; &#39;cancelled&#39;</code> also drops rows with NULL status.</li><li><code>COUNT(*)</code> counts rows; <code>COUNT(column)</code> skips NULLs.</li><li>Truncate timestamps to dates <strong>after</strong> converting to the business time zone.</li><li>Watch implicit casts, such as text dates sorting as text.</li></ul>
+<h2>Incremental loads</h2>
+<p>Full refreshes are simple but costly: rebuilding 2 TB daily to add 20 GB scans about <strong>100 times</strong> more data. An incremental load stores a <strong>watermark</strong> (the latest <code>updated_at</code> loaded) and reads only newer rows.</p>
+<ul><li>Add a <strong>look-back</strong> window for late-arriving rows.</li><li>Deduplicate each batch to the latest version per key.</li><li><strong>Merge</strong> on a unique key so re-read rows update instead of duplicating.</li><li>Keep a backfill or full-refresh path and reconcile counts with the source.</li></ul>
+<p><strong>Worked example 2: a look-back.</strong> Watermark 10:00, 1-hour look-back, rows at 08:00, 09:45, 10:30 and 11:00 (the last two for the same id). The load reads from 09:00: the 09:45 row and the latest version of the repeated id. The new watermark is 11:00.</p>
+<h2>Tests and reconciliation</h2>
+<table><tr><th>Test</th><th>Catches</th></tr><tr><td>unique, not_null</td><td>Duplicated or missing keys</td></tr><tr><td>relationships</td><td>Orders without a matching customer</td></tr><tr><td>accepted values or ranges</td><td>Impossible statuses or amounts</td></tr><tr><td>freshness and row volume</td><td>Stale or missing loads</td></tr><tr><td>reconciliation</td><td>Counts and totals that differ from the source or old version</td></tr></table>
+<p>Passing tests only prove what the tests check. When numbers move after a change, add the test that would have caught it.</p>
+<h2>Safe access</h2>
+<ul><li>Assistants and MCP servers use a <strong>read-only role</strong> limited to the schemas they need.</li><li>Credentials live in a secret store or environment variables, never in prompts or code.</li><li>Preview every <code>DELETE</code> or <code>UPDATE</code> with a <code>SELECT</code> using the same <code>WHERE</code>; require review or approval for writes.</li><li>Set query cost limits and keep logs. Prompt injection is limited by what the role can do.</li><li>For natural-language questions, a semantic layer with defined metrics keeps answers consistent.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Summing after a one-to-many join.</li><li>Fixing duplicates with <code>DISTINCT</code> instead of the key.</li><li>Forgetting NULLs in filters and counts.</li><li>Grouping UTC timestamps by local business day.</li><li>Full refreshes of large tables every run.</li><li>Giving an agent the admin role.</li></ul>
+<h2>Check yourself</h2>
+<ol><li>Orders keys [1, 2, 3, 4], customers keys [1, 2, 2, 2, 3]. What is the fan-out?</li></ol>
+<p>   <em>1 + 3 + 1 + 1 = 6 rows; 6 / 4 = 1.5.</em></p>
+<ol><li>Why does <code>WHERE status &lt;&gt; &#39;cancelled&#39;</code> drop NULL statuses?</li></ol>
+<p>   <em>A comparison with NULL is unknown, and WHERE keeps only TRUE rows.</em></p>
+<ol><li>What stops a re-read late row from being loaded twice?</li></ol>
+<p>   <em>Deduplicating the batch and merging on a unique key.</em></p></article>
+<p><a class="btn primary big" href="../../#/topic/ai-data-engineering">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

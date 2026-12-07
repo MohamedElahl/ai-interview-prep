@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPU memory for an LLM calculator | AI Interview Prep</title>
+<meta name="description" content="Will a model fit on your GPU? Weights, KV cache and training state, added up. Free calculator with the formulas explained and what to say in an interview.">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/tools/gpu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="GPU memory for an LLM">
+<meta property="og:description" content="Will a model fit on your GPU? Weights, KV cache and training state, added up. Free calculator with the formulas explained and what to say in an interview.">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/tools/gpu/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/tool-gpu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GPU memory for an LLM: AI engineering calculator">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/tools/gpu";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">AI engineering calculator</p>
+<h1>GPU memory for an LLM</h1>
+<p class="lead">Will a model fit on your GPU? Weights, KV cache and training state, added up.</p>
+<p><a class="btn primary big" href="../../#/tools/gpu">Open the calculator</a></p>
+<h2>What you enter</h2><p>Model · Parameters · Layers · KV heads · Head size · Use · Weight precision · KV cache precision · Context length · Sequences at once · GPU memory</p>
+<h2>How it is worked out</h2><article class="lesson"><ul><li><strong>Weights</strong> = parameters × bytes per parameter. 8 billion × 2 bytes (FP16) ≈ 15 GB.</li><li><strong>KV cache</strong> = 2 (keys and values) × layers × KV heads × head size × bytes × context length × sequences. Models with grouped-query attention (few KV heads) need far less.</li><li><strong>Full fine-tuning with Adam</strong> in mixed precision needs about 16 bytes per parameter: BF16 weights and gradients (2 + 2), plus an FP32 master copy and two Adam moments (4 + 4 + 4). Activations come on top.</li><li><strong>LoRA</strong> trains small adapters (here about 1% of the parameters) on frozen weights; with INT4 base weights it is QLoRA.</li><li>The 10% overhead covers the CUDA context, temporary buffers and fragmentation. Real use varies by framework. GB here means 1024³ bytes, the way GPU memory is quoted.</li></ul></article>
+<h2>Say it in an interview</h2><p>Start from bytes per parameter, then add the KV cache, which grows with context length and concurrent users. That is why long-context serving runs out of memory before the weights do.</p>
+<h2>Learn more</h2><ul><li><a href="../../topics/local-llms/">Open-weight LLMs and running them locally</a></li><li><a href="../../topics/cuda-gpu/">GPU and CUDA fundamentals</a></li><li><a href="../../topics/quantization/">Quantisation in depth</a></li><li><a href="../../topics/llm-ops/">LLM systems in production: deployment, monitoring and cost</a></li></ul>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

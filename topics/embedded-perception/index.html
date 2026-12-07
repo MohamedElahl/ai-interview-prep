@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Embedded perception architecture: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Perception and edge roles are not only about models. Interviewers want to see that you understand the software around the model: how a camera frame gets from…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/embedded-perception/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Embedded perception architecture">
+<meta property="og:description" content="Perception and edge roles are not only about models. Interviewers want to see that you understand the software around the model: how a camera frame gets from…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/embedded-perception/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-embedded-perception.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Embedded perception architecture: Topic · Lessons from real AI systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/embedded-perception";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Embedded perception architecture","description":"Perception and edge roles are not only about models. Interviewers want to see that you understand the software around the model: how a camera frame gets from…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/embedded-perception/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Lessons from real AI systems</p>
+<h1>Embedded perception architecture</h1>
+<p class="lead">Perception and edge roles are not only about models. Interviewers want to see that you understand the software around the model: how a camera frame gets from the sensor into memory, how tasks share a small processor without missing deadlines, how time is kept consistent across sensors, how you prove the pipeline fits its latency and memory budget, and how you find out what went wrong on a device in the field.</p>
+<p><a class="btn primary big" href="../../#/topic/embedded-perception">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Layers of an embedded perception stack <span class="muted small">· 8 steps</span></li><li>Basic software and RTOS abstraction <span class="muted small">· 8 steps</span></li><li>Sensor drivers and camera state machines <span class="muted small">· 8 steps</span></li><li>Frame buffers and DMA <span class="muted small">· 8 steps</span></li><li>Timestamps and synchronisation <span class="muted small">· 8 steps</span></li><li>Latency and memory budgets <span class="muted small">· 8 steps</span></li><li>Logging and diagnostics <span class="muted small">· 8 steps</span></li><li>Where the learned model fits <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Describe the layers of an embedded perception software stack. <span class="lv lv-easy">Easy</span></li><li>Why do embedded camera pipelines use DMA and multiple frame buffers? <span class="lv lv-easy">Easy</span></li><li>What is the difference between latency and throughput in a perception pipeline? <span class="lv lv-easy">Easy</span></li><li>Walk me through a camera driver state machine and how it recovers from errors. <span class="lv lv-medium">Medium</span></li><li>How do you timestamp and synchronise camera frames with other sensors? <span class="lv lv-medium">Medium</span></li><li>How would you build a latency and memory budget for a camera perception pipeline? <span class="lv lv-medium">Medium</span></li><li>How do you design logging and diagnostics for an embedded perception system? <span class="lv lv-medium">Medium</span></li><li>How does a learned model fit into an embedded perception architecture? <span class="lv lv-hard">Hard</span></li><li>Inference occasionally takes twice as long as usual and frames pile up. How do you handle it? <span class="lv lv-hard">Hard</span></li><li>You must port a working camera perception stack to a new processor in three months. How do you plan it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=embedded-perception">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Driver-assistance and parking cameras running detection on a vehicle ECU</li><li>Smart security and industrial inspection cameras with on-device inference</li><li>Drones and mobile robots that perceive with a small onboard computer</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Perception and edge roles are not only about models. Interviewers want to see that you understand the software around the model: how a camera frame gets from the sensor into memory, how tasks share a small processor without missing deadlines, how time is kept consistent across sensors, how you prove the pipeline fits its latency and memory budget, and how you find out what went wrong on a device in the field.</p>
+<h2>A layered stack</h2>
+<p>A camera that detects pedestrians on a small computer is mostly start-up code, an operating system, drivers, buffers, clocks and logs, with the learned model near the top. To keep it manageable the software is built in <strong>layers</strong>, each offering a defined interface to the one above:</p>
+<table><tr><th>Layer</th><th>Contains</th></tr><tr><td>Hardware and board support</td><td>Boot, clocks, memory map, peripherals</td></tr><tr><td>Basic software</td><td>RTOS or OS behind an <strong>OS abstraction layer</strong></td></tr><tr><td>Drivers</td><td>Camera interface, control bus, DMA, other sensors</td></tr><tr><td>Middleware services</td><td>Frame buffers, time base, logging, diagnostics, messaging</td></tr><tr><td>Application</td><td>Preprocessing, the model, post-processing, output</td></tr></table>
+<p>The payoff comes when something changes. Porting to a new chip rewrites the board support, the OS abstraction layer and the camera driver, while the middleware and pipeline stay the same. The model is recompiled and re-verified, not redesigned.</p>
+<h2>Basic software and real-time scheduling</h2>
+<p>An <strong>RTOS</strong> runs the highest-priority ready task. Real-time means the worst-case response is known and bounded, not that everything is fast. Application code calls an <strong>OS abstraction layer</strong> (create task, send to queue, lock mutex), so moving to another OS, or to a desktop for tests, means re-implementing only that layer. Beware <strong>priority inversion</strong>, where a low-priority task holds a mutex the high-priority task needs while a medium-priority task runs; mutexes with priority inheritance fix it.</p>
+<p>Worked example: four tasks use 5 of 50 ms, 20 of 50 ms, 1 of 10 ms and 5 of 100 ms, giving a utilisation of 0.10 + 0.40 + 0.10 + 0.05 = <strong>0.65</strong>. With rate-monotonic priorities, four tasks are guaranteed to meet their deadlines if utilisation is at most 4 × (2^0.25 − 1) ≈ <strong>0.757</strong>, so this set is schedulable. The bound is sufficient, not necessary.</p>
+<h2>Drivers and camera state machines</h2>
+<p>A camera driver powers the sensor in sequence, writes its configuration registers over a control bus and reads them back, sets up DMA, and delivers each frame with a timestamp and sequence number. Model it as an explicit <strong>state machine</strong> (off, powered, configured, streaming, recovering, error) with only legal transitions. On a fault, the driver reports a fault code, marks outputs invalid and tries a <strong>bounded</strong> recovery.</p>
+<p>Worked example: at 30 fps, detecting a lost link after 3 missed frames takes about 100 ms, the reset 50 ms, reconfiguration 120 ms and the first good frame 33 ms. That is an outage of about <strong>303 ms</strong>, during which the system must know that perception is unavailable.</p>
+<h2>Frame buffers and DMA</h2>
+<p><strong>DMA</strong> writes frames straight into memory, so the CPU handles only pointers. Buffers come from a <strong>pool</strong> allocated once at start-up, each with exactly one owner at a time, passed between stages without copying (<strong>zero-copy</strong>). Two classic bugs are stale data in the CPU cache after a DMA write (invalidate the cache or use non-cacheable memory) and a stage reading a buffer it has already released.</p>
+<p>A 1920 × 1080 frame has 2,073,600 pixels: about 3.1 MB in YUV 4:2:0 (1.5 bytes per pixel), 4.1 MB in YUV 4:2:2 and 6.2 MB in RGB. Four 4:2:2 buffers need about 16.6 MB, and at 30 fps one camera moves about 124 MB/s through memory.</p>
+<h2>Timestamps and synchronisation</h2>
+<p>Fusion needs the time the light was captured, so use a <strong>hardware timestamp at exposure</strong>, not the software arrival time, which varies with load. Sequence numbers reveal dropped frames. Rolling-shutter sensors capture rows at different times, which skews fast objects. All sensors need one <strong>time base</strong>, kept continuously synchronised because clocks drift: 50 ppm is 30 ms after 10 minutes. At 30 m/s, a 20 ms timing error becomes 0.6 m of position error.</p>
+<h2>Latency and memory budgets</h2>
+<p>End-to-end <strong>latency</strong> is the sum of the stage times plus queueing. If stages run on separate units they overlap, so the <strong>frame rate</strong> is limited by the slowest stage, which must fit in the period (33.3 ms at 30 fps). Use measured worst-case times on the target. When a stage overruns, bound the queue and keep the newest frame, counting every drop.</p>
+<p>Worked example: stages of 33, 8, 4, 25, 6 and 4 ms give 80 ms against a 100 ms deadline (a 20% margin). The slowest stage, 33 ms, just fits the period. A new 38 ms model would break the rate even though its 93 ms latency still meets the deadline. Memory is budgeted the same way: buffers, weights, activations and stacks, with a margin.</p>
+<h2>Logging and diagnostics</h2>
+<p>Time-critical tasks write compact binary records into a ring buffer that a low-priority task drains. When the ring is full, a record is dropped and counted; the real-time task never blocks. Keep counters (frames received, dropped, late), latency histograms per stage, health data (temperature, clock, memory high-water marks) and <strong>fault codes</strong> with timestamps. Raw video at about 93 MB/s cannot be recorded all the time, but metadata at 200 bytes per frame is only 6 kB/s. So log metadata always, and save a short ring of recent frames when a trigger fires.</p>
+<h2>Where the model fits</h2>
+<p>The model is one component behind a <strong>contract</strong>: exact input format, an output with boxes, classes, confidences, the source frame timestamp and a validity flag, a worst-case execution time and a memory budget. It is compiled or quantised for the accelerator with fixed shapes. A timeout, plausibility checks and a degraded mode surround it, and its version appears in every output. A new model that keeps the same formats still has to be checked against the timing and memory parts of the contract on the target.</p>
+<h2>Common mistakes</h2>
+<ul><li>Pipeline code that talks to the RTOS or sensor registers directly, so nothing can be ported.</li><li>Using software arrival time as the frame timestamp; synchronising clocks only once.</li><li>Unbounded queues that let latency grow without limit.</li><li>Allocating memory per frame; forgetting cache invalidation after DMA.</li><li>Logging that blocks a real-time task.</li><li>Republishing old detections while the camera recovers.</li><li>Budgets built from desktop averages instead of worst-case timings on the target.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Stages of 30, 10, 25 and 5 ms run on separate units at 30 fps. What are the latency and the limiting stage? <em>Latency 70 ms; the 30 ms stage limits the rate, and it fits the 33.3 ms period.</em></li><li>How big is a 1920 × 1080 frame in YUV 4:2:0? <em>2,073,600 × 1.5 = 3,110,400 bytes, about 3.1 MB.</em></li><li>Why use the hardware exposure timestamp? <em>Software arrival times vary with load, and at speed each millisecond of error becomes position error.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/embedded-perception">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

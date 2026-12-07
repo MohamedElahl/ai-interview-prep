@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: binary search: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Binary search works whenever one comparison can throw away half of the candidates. Then n candidates need only about log₂ n steps: 1,000 items take 10, a…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-search/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: binary search">
+<meta property="og:description" content="Binary search works whenever one comparison can throw away half of the candidates. Then n candidates need only about log₂ n steps: 1,000 items take 10, a…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-search/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-search.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: binary search: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-search";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: binary search","description":"Binary search works whenever one comparison can throw away half of the candidates. Then n candidates need only about log₂ n steps: 1,000 items take 10, a…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-search/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: binary search</h1>
+<p class="lead">Binary search works whenever one comparison can throw away half of the candidates. Then n candidates need only about log₂ n steps: 1,000 items take 10, a million take 20, a billion take 30.</p>
+<p><a class="btn primary big" href="../../#/topic/pat-search">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognise binary search <span class="muted small">· 10 steps</span></li><li>The template, step by step <span class="muted small">· 10 steps</span></li><li>Worked problem: trace it by hand <span class="muted small">· 11 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Binary search on real numbers <span class="muted small">· 7 steps</span></li><li>Searching 2D grids as one list <span class="muted small">· 7 steps</span></li><li>Peaks and unimodal arrays <span class="muted small">· 7 steps</span></li><li>Mock interview: minimum eating speed <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain binary search and the invariant you keep so that you avoid off-by-one errors. <span class="lv lv-easy">Easy</span></li><li>What does &quot;binary search on the answer&quot; mean? Use shipping packages within D days as an example. <span class="lv lv-medium">Medium</span></li><li>How would you search for a value in a rotated sorted array, and what are the edge cases? <span class="lv lv-medium">Medium</span></li><li>You are given a monotonic condition that is expensive to evaluate and an unbounded or very large range. How do you find the boundary, and what are the trade-offs? <span class="lv lv-hard">Hard</span></li><li>What does binary search require, and what does it cost? <span class="lv lv-easy">Easy</span></li><li>How do you find the position where a value should be inserted into a sorted list? <span class="lv lv-easy">Easy</span></li><li>Find the first and last positions of a target in a sorted array with duplicates. <span class="lv lv-medium">Medium</span></li><li>How do you find the minimum of a rotated sorted array of distinct values? <span class="lv lv-medium">Medium</span></li><li>Explain how to find the median of two sorted arrays in logarithmic time. <span class="lv lv-hard">Hard</span></li><li>Your binary search loops forever on some inputs. How do you debug and fix it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-search">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Databases and search indexes keep keys in sorted order and use binary search (or B-tree descent) to find a row among billions in a few dozen steps</li><li>Release engineering tools such as automated bisect find the first bad build or commit by testing the middle of the range, halving it each time</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>Binary search works whenever <strong>one comparison can throw away half of the candidates</strong>. Then n candidates need only about log₂ n steps: 1,000 items take 10, a million take 20, a billion take 30.</p>
+<p>The textbook case is a sorted array, but the real requirement is weaker: a yes/no test that changes <strong>only once</strong> as the value grows, like false, false, false, true, true. Binary search finds the boundary between them. That opens three families of problems:</p>
+<ul><li><strong>Search in a sorted array:</strong> find a value, its first or last copy, or its insert position.</li><li><strong>Search in a &quot;nearly sorted&quot; array:</strong> rotated lists, peaks, unimodal curves. Each probe still tells you which half to keep.</li><li><strong>Search on the answer:</strong> the question asks for the smallest speed, capacity or limit that works. If <code>feasible(x)</code> is monotonic (any larger x also works), binary search x itself. Cost: one check × log(range).</li></ul>
+<h2>Template: lower bound (first index with a[i] &gt;= target)</h2>
+<pre><code>lo, hi = 0, len(a)                # half-open: the answer may be len(a)
+while lo &lt; hi:
+    mid = (lo + hi) // 2
+    if a[mid] &lt; target:
+        lo = mid + 1              # mid is too small, discard it
+    else:
+        hi = mid                  # mid might be the answer, keep it
+return lo</code></pre>
+<h2>Template: smallest x that is feasible</h2>
+<pre><code>lo, hi = smallest_possible, largest_possible
+while lo &lt; hi:
+    mid = (lo + hi) // 2
+    if feasible(mid): hi = mid
+    else: lo = mid + 1
+return lo</code></pre>
+<p>Pick bounds that surely contain the answer: for splitting or shipping, <code>max(items)</code> to <code>sum(items)</code>; for eating speed, <code>1</code> to <code>max(piles)</code>.</p>
+<h2>Worked example 1: lower bound of 4</h2>
+<p><code>a = [1, 2, 4, 4, 4, 7]</code>, <code>lo = 0</code>, <code>hi = 6</code>.</p>
+<table><tr><th>lo</th><th>hi</th><th>mid</th><th>a[mid]</th><th>move</th></tr><tr><td>0</td><td>6</td><td>3</td><td>4</td><td>not &lt; 4: hi = 3</td></tr><tr><td>0</td><td>3</td><td>1</td><td>2</td><td>&lt; 4: lo = 2</td></tr><tr><td>2</td><td>3</td><td>2</td><td>4</td><td>not &lt; 4: hi = 2</td></tr></table>
+<p>Answer <strong>2</strong>, the first 4. Finding a 4 at index 3 did not end the search; <code>hi = mid</code> kept it as a candidate while looking further left. The last 4 is the lower bound of 5 minus one: 5 − 1 = 4.</p>
+<h2>Worked example 2: ship packages within 3 days</h2>
+<p>Weights <code>[3, 2, 2, 4, 1, 4]</code>. <code>days(c)</code> fills a day until the next package would overflow c. Range 4 to 16.</p>
+<table><tr><th>lo</th><th>hi</th><th>mid</th><th>days(mid)</th><th>move</th></tr><tr><td>4</td><td>16</td><td>10</td><td>2</td><td>fits: hi = 10</td></tr><tr><td>4</td><td>10</td><td>7</td><td>3</td><td>fits: hi = 7</td></tr><tr><td>4</td><td>7</td><td>5</td><td>4</td><td>fails: lo = 6</td></tr><tr><td>6</td><td>7</td><td>6</td><td>3</td><td>fits: hi = 6</td></tr></table>
+<p>Answer <strong>6</strong>: [3, 2], [2, 4], [1, 4]. Four checks of O(n) each, instead of trying every capacity from 4 to 16.</p>
+<h2>Worked example 3: rotated sorted list</h2>
+<p>Find 0 in <code>[4, 5, 6, 7, 0, 1, 2]</code>. mid = 3 (7): the left half [4..7] is sorted (4 ≤ 7) and 0 is not in it, so lo = 4. mid = 5 (1): the left half [0..1] is sorted and contains 0, so hi = 4. mid = 4: <strong>found</strong>. In a rotated list, one half is always sorted, and a range check on that half decides where to go.</p>
+<h2>Complexity</h2>
+<table><tr><th>Problem</th><th>Time</th><th>Space</th></tr><tr><td>Search, lower or upper bound</td><td>O(log n)</td><td>O(1)</td></tr><tr><td>First and last position</td><td>O(log n) (two searches)</td><td>O(1)</td></tr><tr><td>Search on the answer, O(n) check</td><td>O(n log range)</td><td>O(1)</td></tr><tr><td>Rotated list, distinct values</td><td>O(log n)</td><td>O(1)</td></tr><tr><td>Rotated list with duplicates</td><td>O(n) worst case</td><td>O(1)</td></tr><tr><td>Matrix flattened as one list</td><td>O(log(m · n))</td><td>O(1)</td></tr><tr><td>Real-valued search to tolerance ε</td><td>O(log(W / ε)) checks</td><td>O(1)</td></tr></table>
+<h2>Classic problem types</h2>
+<ul><li>Search insert position, first and last position, count of a value.</li><li>Integer square root, cube root to a tolerance.</li><li>Rotated search and rotated minimum, peak element.</li><li>Koko eating bananas, ship within D days, split array largest sum, smallest divisor under a threshold.</li><li>K-th smallest pair distance (sort, then search the distance with a two-pointer count).</li><li>Median of two sorted arrays (search the split in the shorter array).</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong><code>lo = mid</code> with mid rounded down:</strong> when hi = lo + 1, nothing changes and the loop never ends. Use <code>lo = mid + 1</code>, or round mid up when searching for the last true value.</li><li><strong>Mixing inclusive and half-open bounds</strong> in one loop.</li><li><strong>Bounds that miss the answer or break the check,</strong> such as starting a capacity search below the largest item (a package that fits in no day), or ending an insert search at <code>len(a) - 1</code>.</li><li><strong>A feasibility test that is not monotonic:</strong> discarding half can then lose the answer.</li><li><strong>Find-then-walk</strong> for the first copy: O(n) when most items are equal.</li><li><strong>Comparing floats for equality:</strong> stop on width or a fixed number of steps.</li></ul>
+<h2>How to talk about it</h2>
+<p>Say why the condition is monotonic (&quot;a bigger capacity never needs more days&quot;), state the bounds and why they contain the answer, write the loop with its invariant (&quot;the answer is in [lo, hi]&quot;), test sizes 0, 1 and 2, and give the cost as checks × log(range).</p>
+<h2>Check yourself</h2>
+<ul><li>Why <code>hi = mid</code> but <code>lo = mid + 1</code> in the lower-bound loop? <em>mid may be the answer when a[mid] ≥ target, but is ruled out when a[mid] &lt; target.</em></li><li>How many checks for a range of 10⁹ values? <em>About 30.</em></li><li>What capacity ships [3, 2, 2, 4, 1, 4] in 3 days? <em>6.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-search">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

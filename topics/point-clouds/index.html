@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Point clouds and LiDAR perception: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Perception, robotics and autonomous-driving roles expect you to handle 3D data without hand-waving: how a LiDAR measures, how points move between frames, how…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/point-clouds/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Point clouds and LiDAR perception">
+<meta property="og:description" content="Perception, robotics and autonomous-driving roles expect you to handle 3D data without hand-waving: how a LiDAR measures, how points move between frames, how…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/point-clouds/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-point-clouds.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Point clouds and LiDAR perception: Topic · 3D perception and open-vocabulary vision">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/point-clouds";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Point clouds and LiDAR perception","description":"Perception, robotics and autonomous-driving roles expect you to handle 3D data without hand-waving: how a LiDAR measures, how points move between frames, how…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/point-clouds/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · 3D perception and open-vocabulary vision</p>
+<h1>Point clouds and LiDAR perception</h1>
+<p class="lead">Perception, robotics and autonomous-driving roles expect you to handle 3D data without hand-waving: how a LiDAR measures, how points move between frames, how to find obstacles with and without deep learning, and how 3D detectors are scored.</p>
+<p><a class="btn primary big" href="../../#/topic/point-clouds">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>What a point cloud is <span class="muted small">· 8 steps</span></li><li>Frames and transforms <span class="muted small">· 8 steps</span></li><li>Cleaning and clustering <span class="muted small">· 8 steps</span></li><li>Learning on points <span class="muted small">· 8 steps</span></li><li>3D boxes and metrics <span class="muted small">· 8 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 7 steps</span></li><li>Case study: a campus shuttle <span class="muted small">· 7 steps</span></li><li>Interview drill: point clouds <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is a point cloud and how does a LiDAR produce one? <span class="lv lv-easy">Easy</span></li><li>How do you transform points from the LiDAR frame into the vehicle frame? <span class="lv lv-easy">Easy</span></li><li>Why is a point cloud harder to feed into a neural network than an image? <span class="lv lv-easy">Easy</span></li><li>Walk me through a classic, non-learned pipeline to detect obstacles in a LiDAR sweep. <span class="lv lv-medium">Medium</span></li><li>Compare point-based, voxel-based, pillar-based and range-view 3D detectors. <span class="lv lv-medium">Medium</span></li><li>How are 3D detectors evaluated, for example on nuScenes? <span class="lv lv-medium">Medium</span></li><li>Why do LiDAR sweeps need motion compensation, and how do you do it? <span class="lv lv-medium">Medium</span></li><li>Your LiDAR detector works well in the test city but poorly after the sensor is mounted on a new vehicle. How do you investigate? <span class="lv lv-hard">Hard</span></li><li>How would you detect objects at long range, where LiDAR returns only a few points? <span class="lv lv-hard">Hard</span></li><li>Design the perception for a delivery robot that must avoid obstacles using a single low-cost LiDAR and a compute board with no GPU. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=point-clouds">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Obstacle detection for driver assistance and autonomous vehicles</li><li>Robot and drone navigation</li><li>Mapping, surveying and digital twins</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/open-vocab-3d">Search a driving scene in 3D with text</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/sensors/">Sensor range and stopping distance</a></p>
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Perception, robotics and autonomous-driving roles expect you to handle 3D data without hand-waving: how a LiDAR measures, how points move between frames, how to find obstacles with and without deep learning, and how 3D detectors are scored.</p>
+<h2>How a LiDAR sees</h2>
+<p>A LiDAR fires laser pulses and times their return. Half the round-trip time multiplied by the speed of light is the <strong>range</strong>; the beam’s known direction turns range into an x, y, z point. A spinning sensor sweeps the full circle about 10 times a second and returns a <strong>point cloud</strong>: an unordered set of points, each with coordinates, usually an <strong>intensity</strong> and a <strong>timestamp</strong>.</p>
+<p>Three properties shape everything that follows:</p>
+<ul><li><strong>Sparse with distance.</strong> Beams are a fixed angle apart, so the gap between points grows with range. With 0.2-degree spacing the gap is about 3.5 cm at 10 m and 35 cm at 100 m.</li><li><strong>Unordered and variable.</strong> The number of points changes every sweep and their order means nothing.</li><li><strong>Captured over time.</strong> A sweep takes about 0.1 s; at 20 m/s the car moves 2 m during it.</li></ul>
+<h2>Frames and transforms</h2>
+<p>Every sensor reports in its own frame. To fuse or track, move everything into the <strong>vehicle frame</strong> with the sensor’s <strong>extrinsic calibration</strong>: a rotation R and translation t, packed into a 4 by 4 homogeneous matrix. Append a 1 to each point and one matrix product does the job; chaining frames is multiplying matrices.</p>
+<p>Worked example: a LiDAR mounted 1.5 m forward and 1.8 m up, rotated 90 degrees about z. The point (10, 0, 0) rotates to (0, 10, 0) and shifts to <strong>(1.5, 10, 1.8)</strong>. Angular calibration errors grow with range: half a degree is about 0.5 m at 60 m.</p>
+<p><strong>Motion compensation</strong> uses each point’s timestamp and the vehicle pose at that moment to bring the whole sweep to one reference time.</p>
+<h2>A classic pipeline</h2>
+<ol><li>Motion-compensate and transform to the vehicle frame; crop a region of interest.</li><li><strong>Voxel downsample</strong>: keep the centroid of the points in each small cube (use floor for voxel indices, so −0.1 m lands in voxel −1).</li><li>Remove outliers such as rain and spray (too few neighbours).</li><li><strong>Remove the ground</strong>: RANSAC plane fit, or local height minima for slopes.</li><li><strong>Euclidean clustering</strong>: points within a radius are connected, transitively. Grow the radius with range, because far objects are sparser.</li><li>Fit a box per cluster and pass it to a tracker.</li></ol>
+<p>It needs no training data and catches any solid object, but it cannot tell a car from a hedge.</p>
+<h2>Learning on points</h2>
+<table><tr><th>Representation</th><th>Idea</th><th>Trade-off</th></tr><tr><td>Points (PointNet, PointNet++)</td><td>Shared network per point, symmetric pooling</td><td>Exact geometry, slow neighbour search</td></tr><tr><td>Voxels</td><td>Sparse 3D convolutions</td><td>Accurate, heavier</td></tr><tr><td>Pillars</td><td>Vertical columns → 2D pseudo-image</td><td>Very fast, less vertical detail</td></tr><tr><td>Range image</td><td>Beam × azimuth grid</td><td>Dense and compact, size varies with distance</td></tr></table>
+<p>Most detectors predict in <strong>bird’s-eye view (BEV)</strong>, where a car has the same size at any distance. Sizing example: 0 to 70 m by −40 to 40 m at 0.2 m pillars is a 350 × 400 grid; halving the pillar size quadruples it.</p>
+<h2>Boxes and metrics</h2>
+<p>A 3D box has <strong>7 numbers</strong>: centre x, y, z, length, width, height and yaw. Predictions are matched to ground truth by <strong>3D or BEV IoU</strong> (KITTI) or by <strong>centre distance</strong> of 0.5, 1, 2 and 4 m (nuScenes), giving AP per class and <strong>mAP</strong>. nuScenes adds <strong>NDS</strong>, which includes the errors in translation, size, orientation, velocity and attributes of matched boxes.</p>
+<p>BEV IoU, worked through: A spans x 0 to 4, y 0 to 2; B spans x 1 to 5, y 0.5 to 2.5. Overlap 3 × 1.5 = 4.5; union 8 + 8 − 4.5 = 11.5; IoU ≈ 0.39. A 1 m shift ruins IoU for a pedestrian entirely, which is why nuScenes prefers centre distance. Always report results <strong>by distance band</strong>.</p>
+<h2>Common mistakes</h2>
+<ul><li>Axis conventions mixed (z up versus y down), flipped yaw sign, degrees passed as radians.</li><li>Transforms applied in the wrong direction or order; the extrinsic skipped, so boxes float above the road.</li><li>Sweeps not motion-compensated; labels from a different timestamp than the points.</li><li>One fixed clustering radius for all ranges.</li><li>A model trained on one LiDAR and deployed on another with a different beam pattern or mounting height.</li></ul>
+<p>Plot the cloud with labels and predictions, from above and from the side, before changing the model.</p>
+<h2>Check yourself</h2>
+<ul><li>Why are far objects hard for LiDAR? <em>Point spacing grows with range, so they get very few points.</em></li><li>What does PointNet’s max pooling buy? <em>Invariance to point order.</em></li><li>Why does nuScenes match by centre distance? <em>IoU punishes small objects for tiny offsets.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/point-clouds">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

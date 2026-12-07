@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: stacks, queues and monotonic stacks: lessons and interview questions | AI…</title>
+<meta name="description" content="A stack hands back the most recent item first (last in, first out). It fits anything that nests or must be undone in reverse: brackets, undo, expression…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-stacks/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: stacks, queues and monotonic stacks">
+<meta property="og:description" content="A stack hands back the most recent item first (last in, first out). It fits anything that nests or must be undone in reverse: brackets, undo, expression…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-stacks/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-stacks.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: stacks, queues and monotonic stacks: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-stacks";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: stacks, queues and monotonic stacks","description":"A stack hands back the most recent item first (last in, first out). It fits anything that nests or must be undone in reverse: brackets, undo, expression…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-stacks/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: stacks, queues and monotonic stacks</h1>
+<p class="lead">A stack hands back the most recent item first (last in, first out). It fits anything that nests or must be undone in reverse: brackets, undo, expression evaluation, decoding &quot;3[a2[c]]&quot;, backspaces. A queue hands back the oldest item first (first in, first out): breadth-first search, scheduling, &quot;requests in the last 3,000 ms&quot;.</p>
+<p><a class="btn primary big" href="../../#/topic/pat-stacks">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognise stacks, queues and monotonic stacks <span class="muted small">· 10 steps</span></li><li>The template, step by step <span class="muted small">· 10 steps</span></li><li>Worked problem: trace it by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Matching brackets <span class="muted small">· 7 steps</span></li><li>Queues for recent events <span class="muted small">· 7 steps</span></li><li>Previous greater elements: stock span <span class="muted small">· 7 steps</span></li><li>Mock interview: a stack with constant-time minimum <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>When would you choose a stack over a queue, and what are the classic problems for each? <span class="lv lv-easy">Easy</span></li><li>Explain the monotonic stack with the &quot;next greater element&quot; problem, and why it is O(n). <span class="lv lv-medium">Medium</span></li><li>Walk me through sliding window maximum using a deque. Why not just take max() of each window? <span class="lv lv-medium">Medium</span></li><li>Describe how you would solve the largest rectangle in a histogram. What are the complexity and the common mistakes? <span class="lv lv-hard">Hard</span></li><li>How do you check whether a string of brackets is balanced? <span class="lv lv-easy">Easy</span></li><li>Why do Python programmers use collections.deque for a queue instead of a list? <span class="lv lv-easy">Easy</span></li><li>Design a stack that returns its minimum in O(1). <span class="lv lv-medium">Medium</span></li><li>Walk me through evaluating an expression in reverse Polish notation. <span class="lv lv-medium">Medium</span></li><li>Implement a queue using two stacks and explain the amortised cost. <span class="lv lv-hard">Hard</span></li><li>How would you compute trapped rain water between bars, and how does a stack solution compare with two pointers? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-stacks">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Compilers, calculators and spreadsheet engines evaluate nested expressions with a stack, and editors use one for undo history</li><li>Trading and monitoring dashboards use a monotonic deque to report the maximum of a rolling window in constant amortised time per update</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>A <strong>stack</strong> hands back the most recent item first (last in, first out). It fits anything that nests or must be undone in reverse: brackets, undo, expression evaluation, decoding &quot;3[a2[c]]&quot;, backspaces. A <strong>queue</strong> hands back the oldest item first (first in, first out): breadth-first search, scheduling, &quot;requests in the last 3,000 ms&quot;.</p>
+<p>The <strong>monotonic stack</strong> is the interview favourite. Keep a stack of items that are still waiting for an answer, in sorted order. When a new item arrives, it resolves every waiting item it beats: pop them and record the answer. Then push the new item. It answers &quot;next greater&quot;, &quot;next smaller&quot;, &quot;previous greater&quot; (stock span) and histogram questions in O(n). It looks like a nested loop, but each item is pushed once and popped at most once, so the total work is at most 2n steps.</p>
+<p>A <strong>monotonic deque</strong> adds expiry from the front, which gives the maximum or minimum of every sliding window in O(n).</p>
+<h2>Template: next greater element</h2>
+<pre><code>out = [-1] * len(a)
+stack = []                       # indexes waiting for a bigger value
+for i, x in enumerate(a):
+    while stack and a[stack[-1]] &lt; x:
+        out[stack.pop()] = x
+    stack.append(i)</code></pre>
+<p>Store <strong>indexes</strong>, not values: you often need distances (days until warmer) and positions.</p>
+<h2>Template: window maximum</h2>
+<pre><code>from collections import deque
+dq, out = deque(), []
+for i, x in enumerate(a):
+    while dq and a[dq[-1]] &lt;= x:  # smaller values can never be the max again
+        dq.pop()
+    dq.append(i)
+    if dq[0] &lt;= i - k:            # front has left the window
+        dq.popleft()
+    if i &gt;= k - 1:
+        out.append(a[dq[0]])</code></pre>
+<h2>Worked example 1: days until a warmer temperature</h2>
+<p>Temperatures <code>[73, 74, 75, 71, 69, 72, 76, 73]</code>, answer <code>out[j] = i - j</code>.</p>
+<table><tr><th>i</th><th>temp</th><th>pops (answer)</th><th>stack after (indexes)</th></tr><tr><td>0</td><td>73</td><td>none</td><td>[0]</td></tr><tr><td>1</td><td>74</td><td>0 (1)</td><td>[1]</td></tr><tr><td>2</td><td>75</td><td>1 (1)</td><td>[2]</td></tr><tr><td>3</td><td>71</td><td>none</td><td>[2, 3]</td></tr><tr><td>4</td><td>69</td><td>none</td><td>[2, 3, 4]</td></tr><tr><td>5</td><td>72</td><td>4 (1), 3 (2)</td><td>[2, 5]</td></tr><tr><td>6</td><td>76</td><td>5 (1), 2 (4)</td><td>[6]</td></tr><tr><td>7</td><td>73</td><td>none</td><td>[6, 7]</td></tr></table>
+<p>Result <strong>[1, 1, 4, 2, 1, 1, 0, 0]</strong>. Days 6 and 7 stay on the stack and keep 0. Eight pushes and six pops.</p>
+<h2>Worked example 2: window maximum with k = 3</h2>
+<p><code>[1, 3, −1, −3, 5, 3]</code>: the deque (as values) goes [1], [3], [3, −1], [3, −1, −3], [5], [5, 3], and the outputs are <strong>[3, 3, 5, 5]</strong>. When 5 arrives it removes everything smaller from the back, because none of them can be a maximum while 5 is in the window.</p>
+<h2>Worked example 3: decoding &quot;3[a2[c]]&quot;</h2>
+<p>On &quot;[&quot; push (text so far, count) and start a fresh string; on &quot;]&quot; pop and rebuild. Inside, &quot;c&quot; becomes &quot;cc&quot;, then &quot;a&quot; + &quot;cc&quot; = &quot;acc&quot;, and the outer bracket gives <strong>&quot;accaccacc&quot;</strong>. Build multi-digit counts with <code>count = count * 10 + digit</code>.</p>
+<h2>Complexity</h2>
+<table><tr><th>Problem</th><th>Time</th><th>Space</th></tr><tr><td>Balanced brackets</td><td>O(n)</td><td>O(n)</td></tr><tr><td>Next greater, stock span, daily temperatures</td><td>O(n)</td><td>O(n)</td></tr><tr><td>Window maximum (deque)</td><td>O(n)</td><td>O(k)</td></tr><tr><td>Largest rectangle in a histogram</td><td>O(n)</td><td>O(n)</td></tr><tr><td>Queue from two stacks</td><td>O(1) amortised per operation</td><td>O(n)</td></tr><tr><td>Min stack</td><td>O(1) per operation</td><td>O(n)</td></tr></table>
+<h2>Classic problem types</h2>
+<ul><li>Balanced brackets, backspace compare, simplify a file path, evaluate reverse Polish notation.</li><li>Decode string, asteroid collisions.</li><li>Next greater or smaller element, daily temperatures, stock span.</li><li>Largest rectangle in a histogram (append a 0 bar so everything is flushed), trapping rain water.</li><li>Sliding-window maximum, requests in the last t milliseconds, moving average.</li><li>Design questions: min stack, queue from two stacks.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong><code>&lt;=</code> versus <code>&lt;</code></strong> in the pop condition: for &quot;strictly warmer&quot;, equal values must stay on the stack.</li><li><strong>Pushing values when you need indexes</strong> for distances or expiry.</li><li><strong>Popping an empty stack:</strong> always test <code>stack and ...</code> first.</li><li><strong>Forgetting the leftovers:</strong> items still on the stack at the end have no answer; set the default (−1 or 0) or flush with a sentinel.</li><li><strong><code>list.pop(0)</code></strong> as a queue: O(n) per pop; use <code>deque.popleft</code>.</li><li><strong>Reading only the last digit</strong> of a repeat count, so &quot;10[x]&quot; repeats 0 times.</li><li><strong>Operand order</strong> in reverse Polish notation: the first pop is the right operand.</li></ul>
+<h2>How to talk about it</h2>
+<p>State the brute force (look ahead from every item, O(n²)). Then state the invariant: what is on the stack and in which order (&quot;indexes of days still waiting for a warmer day, temperatures decreasing&quot;). Code the loop, test equal values and an empty input, and justify O(n) by counting pushes and pops.</p>
+<h2>Check yourself</h2>
+<ul><li>Why is a monotonic stack O(n) despite the inner <code>while</code>? <em>Each index is pushed once and popped at most once.</em></li><li>In window maximum, why remove smaller values from the back? <em>They are older and smaller, so they can never be the maximum while the new value is in the window.</em></li><li>What is the next greater element array for [2, 1, 5, 3]? <em>[5, 5, −1, −1].</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-stacks">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

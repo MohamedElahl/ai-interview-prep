@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Embedded and edge deployment: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Automotive, robotics and IoT teams need models that run on small processors with hard deadlines. Interviewers listen for budgets stated as numbers, quick…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/edge-deploy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Embedded and edge deployment">
+<meta property="og:description" content="Automotive, robotics and IoT teams need models that run on small processors with hard deadlines. Interviewers listen for budgets stated as numbers, quick…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/edge-deploy/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-edge-deploy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Embedded and edge deployment: Topic · MLOps and system design">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/edge-deploy";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Embedded and edge deployment","description":"Automotive, robotics and IoT teams need models that run on small processors with hard deadlines. Interviewers listen for budgets stated as numbers, quick…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/edge-deploy/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · MLOps and system design</p>
+<h1>Embedded and edge deployment</h1>
+<p class="lead">Automotive, robotics and IoT teams need models that run on small processors with hard deadlines. Interviewers listen for budgets stated as numbers, quick arithmetic done aloud, and the habit of measuring on the real device before promising anything. A model that is fast on a laptop GPU tells you little about a camera chip.</p>
+<p><a class="btn primary big" href="../../#/topic/edge-deploy">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why run on the device? <span class="muted small">· 10 steps</span></li><li>Shrinking a model <span class="muted small">· 10 steps</span></li><li>Conversion and verification <span class="muted small">· 10 steps</span></li><li>Real-time systems and interview level <span class="muted small">· 11 steps</span></li><li>Deeper: how quantisation works <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: in-cabin driver monitoring <span class="muted small">· 11 steps</span></li><li>Interview drill: edge deployment <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you deploy a Python-trained model to an embedded target in C? <span class="lv lv-medium">Medium</span></li><li>What techniques reduce model size and latency, and what are the trade-offs? <span class="lv lv-medium">Medium</span></li><li>How do you ensure quality for ML software in a regulated automotive project? <span class="lv lv-hard">Hard</span></li><li>Why run a model on the device instead of in the cloud? <span class="lv lv-easy">Easy</span></li><li>What are the main constraints of an embedded target compared with a server? <span class="lv lv-easy">Easy</span></li><li>What does a model converter or inference runtime do on an edge device? <span class="lv lv-easy">Easy</span></li><li>How do you benchmark a model on the target device? <span class="lv lv-medium">Medium</span></li><li>How do you update models on a fleet of edge devices in the field? <span class="lv lv-medium">Medium</span></li><li>Your model fits in flash but misses the 20 millisecond cycle time on the target. What do you do? <span class="lv lv-hard">Hard</span></li><li>Design a model deployment process for a large fleet of devices where raw data cannot leave the device. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=edge-deploy">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/object-detector">Real-time object detector</a></li><li><a href="../../#/project/edge-vision">Deploy a vision model on an edge device</a></li><li><a href="../../#/project/keyword-spotting">Keyword spotting on a microcontroller budget</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/quant/">Quantisation: size and speed</a></p>
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Automotive, robotics and IoT teams need models that run on small processors with hard deadlines. Interviewers listen for budgets stated as numbers, quick arithmetic done aloud, and the habit of measuring on the real device before promising anything. A model that is fast on a laptop GPU tells you little about a camera chip.</p>
+<h2>Why run on the device</h2>
+<p>Four reasons push inference to the edge: <strong>latency</strong> (no network round trip), <strong>connectivity</strong> (it works with no signal), <strong>privacy</strong> (raw data stays local) and <strong>cost</strong> (no per-request cloud bill across millions of devices).</p>
+<p>Worked example: a camera at 30 frames per second with 100 KB frames produces 3 MB/s, about <strong>10.8 GB per hour</strong>. Running the model locally and sending a 1 KB event each second sends about <strong>3.6 MB per hour</strong>, 3,000 times less.</p>
+<h2>The constraints</h2>
+<ul><li>Limited flash and RAM, often no GPU, sometimes no floating-point unit.</li><li>Power and heat: sustained load can cause <strong>thermal throttling</strong>.</li><li>Real-time deadlines: <strong>worst-case execution time</strong> (WCET) matters, not the average.</li><li>Coding standards (MISRA C) and process standards (ASPICE, ISO 26262) in vehicles.</li></ul>
+<p>Write the budget down first: latency per frame (30 fps leaves about 33 ms), RAM, flash, power and an accuracy floor.</p>
+<h2>Making a model smaller and faster</h2>
+<table><tr><th>Technique</th><th>What it does</th><th>Typical gain</th></tr><tr><td>Quantisation</td><td>Float32 to int8</td><td>About 4× smaller, faster</td></tr><tr><td>Pruning</td><td>Removes weights or channels</td><td>Real speed-up only when structured or with sparse support</td></tr><tr><td>Distillation</td><td>Small student learns from a large teacher</td><td>Large</td></tr><tr><td>Efficient architecture</td><td>Depthwise separable convolutions, smaller input</td><td>Large</td></tr></table>
+<p>A depthwise separable convolution splits a 3×3 convolution into one 3×3 filter per input channel plus a 1×1 convolution. From 32 to 64 channels that is 3·3·32 + 32·64 = 2,336 weights instead of 18,432. On a 56 × 56 output the work falls from about 57.8 million to about 7.3 million multiply-accumulates, a factor of 7.9.</p>
+<h2>Quantisation in brief</h2>
+<pre><code>q = round(x / scale) + zero_point      # clip to [-128, 127]
+x ≈ (q - zero_point) * scale</code></pre>
+<p>Worked example: an activation in the range −1.0 to 3.0 gets scale 4 ÷ 255 ≈ 0.01569 and zero point round(−128 + 63.75) = −64. The value 0.5 becomes round(31.875) − 64 = −32, and dequantises to 0.01569 × 32 ≈ 0.502. Real zero maps exactly to −64.</p>
+<ul><li><strong>Post-training quantisation</strong> needs a small, representative calibration set to find activation ranges.</li><li><strong>Quantisation-aware training</strong> simulates rounding during training; use it when post-training loses too much.</li><li><strong>Per-channel</strong> weight scales beat one per-tensor scale when channels have very different ranges.</li></ul>
+<h2>Getting to the target</h2>
+<ul><li>Export through ONNX, then TensorRT, TFLite (LiteRT), OpenVINO or a vendor toolchain. Each supports only certain operators, so design the model with the target in mind.</li><li>For microcontrollers, generate C code. Tree models become nested <code>if</code> statements or tables.</li><li><strong>Back-to-back testing:</strong> the same inputs through the reference and the converted version must agree within a tolerance, and the final decisions must agree too. An output of 0.501 that becomes 0.497 is only 0.004 apart, yet it flips a 0.5 threshold.</li><li>Then re-measure accuracy on the full validation set, sliced by condition.</li></ul>
+<h2>What to measure on the device</h2>
+<p>Flash, RAM, stack, worst-case and sustained latency, power, and accuracy after conversion. Peak RAM is usually the largest pair of tensors alive at once: a 112 × 112 × 32 input and a 56 × 56 × 64 output hold 602,112 values, about 0.6 MB in int8 and 2.4 MB in float32.</p>
+<p>Time the <strong>whole pipeline</strong>: capture, resize, colour conversion, inference and postprocessing. Preprocessing on a slow CPU often costs more than the network.</p>
+<h2>Real time</h2>
+<p>A late answer is a wrong answer. Pre-allocate memory, bound every loop, fix input sizes, pin threads and test under sustained load at the worst temperature. Keep a margin: with a 33 ms deadline and a 20% margin, the worst case must stay below 26.4 ms. A mean of 14 ms with a maximum of 31 ms fails.</p>
+<p>Base timing logic on timestamps, not frame counts. An alert that needs 45 frames (1.5 s at 30 fps) fires after 2.25 s if throttling drops the rate to 20 fps.</p>
+<h2>Common mistakes</h2>
+<ul><li>Colour order (RGB or BGR), layout (channels first or last), normalisation or resize method different from training.</li><li>Calibration data that misses a condition, such as night images.</li><li>Benchmarking the network alone and promising the frame rate of the whole product.</li><li>Reporting average latency instead of worst case and sustained latency.</li><li>Unstructured pruning that leaves dense kernels doing the same work.</li><li>Updating devices in place, so a power cut leaves no working model.</li></ul>
+<h2>A good interview story</h2>
+<p>&quot;The model was accurate but too slow. I measured, found the bottleneck, applied these changes, verified equivalence and met the timing budget.&quot; Bring numbers.</p>
+<h2>Check yourself</h2>
+<ul><li>A 90 MB float32 model must fit in 12 MB of flash. Is int8 quantisation enough? <em>No: it gives about 22.5 MB, so you also need a smaller architecture, pruning or distillation.</em></li><li>Outputs match within tolerance, yet accuracy fell. What else do you compare? <em>Final decisions near the threshold, and accuracy on the full validation set by slice.</em></li><li>Why can latency rise after ten minutes? <em>Thermal throttling lowers the clock speed under sustained load.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/edge-deploy">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL practice: window functions and analytics: lessons and interview questions | AI…</title>
+<meta name="description" content="An aggregate with GROUP BY collapses many rows into one. A window function keeps every row and adds a value computed over a related set of rows, its window:">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/sql-analytics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="SQL practice: window functions and analytics">
+<meta property="og:description" content="An aggregate with GROUP BY collapses many rows into one. A window function keeps every row and adds a value computed over a related set of rows, its window:">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/sql-analytics/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-sql-analytics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SQL practice: window functions and analytics: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/sql-analytics";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"SQL practice: window functions and analytics","description":"An aggregate with GROUP BY collapses many rows into one. A window function keeps every row and adds a value computed over a related set of rows, its window:","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/sql-analytics/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>SQL practice: window functions and analytics</h1>
+<p class="lead">An aggregate with GROUP BY collapses many rows into one. A window function keeps every row and adds a value computed over a related set of rows, its window:</p>
+<p><a class="btn primary big" href="../../#/topic/sql-analytics">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>18</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Read the question, choose the grain <span class="muted small">· 10 steps</span></li><li>Core patterns <span class="muted small">· 11 steps</span></li><li>A worked problem, traced <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 11 steps</span></li><li>Top N per group <span class="muted small">· 7 steps</span></li><li>Shares of a total <span class="muted small">· 7 steps</span></li><li>Cohorts and retention <span class="muted small">· 7 steps</span></li><li>Mock interview: a conversion funnel <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain ROW_NUMBER, RANK and DENSE_RANK and when each is the right choice. <span class="lv lv-easy">Easy</span></li><li>How would you return the top 3 products by revenue in each category? <span class="lv lv-medium">Medium</span></li><li>You have a raw event log with user ids and timestamps. How do you turn it into sessions? <span class="lv lv-medium">Medium</span></li><li>Design a query for month-one retention by signup cohort. What traps do you watch for? <span class="lv lv-hard">Hard</span></li><li>What is a window function, and how is it different from GROUP BY? <span class="lv lv-easy">Easy</span></li><li>How do you compute a running total and a 7-day moving average in SQL? <span class="lv lv-easy">Easy</span></li><li>How do you compare each row with the previous one, for example month-on-month growth? <span class="lv lv-medium">Medium</span></li><li>Explain frame clauses in window functions: ROWS versus RANGE, and the default frame. <span class="lv lv-medium">Medium</span></li><li>How would you find users who were active on at least 3 consecutive days? <span class="lv lv-hard">Hard</span></li><li>A dashboard shows daily active users from a large events table and the query is slow and inconsistent. How do you redesign it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=sql-analytics">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Product analytics teams compute retention cohorts, funnels and sessions from raw event logs to see where users drop off</li><li>Finance and IoT teams use running totals, moving averages and year-over-year change to track revenue trends and spot faulty sensors</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Window functions in one picture</h2>
+<p>An aggregate with <code>GROUP BY</code> collapses many rows into one. A <strong>window function</strong> keeps every row and adds a value computed over a related set of rows, its window:</p>
+<pre><code>function(...) OVER (PARTITION BY group ORDER BY order frame)</code></pre>
+<p>So the first question for any analytics task is: do I want <strong>fewer rows</strong> (aggregate) or <strong>the same rows with an extra column</strong> (window)? &quot;Total goals per team&quot; is an aggregate. &quot;Each match with the team’s running points&quot; or &quot;each user’s best day, with the whole row&quot; needs a window.</p>
+<p>Every window needs three decisions, and strong answers say them aloud:</p>
+<ol><li><strong>PARTITION BY</strong>: which rows belong together (one team, one user, one sensor). Forget it and the calculation runs across everybody.</li><li><strong>ORDER BY</strong>: the order inside the group (match date, day, timestamp).</li><li><strong>Tie rule and frame</strong>: what happens when two rows share the order value, and exactly which rows the calculation covers.</li></ol>
+<p>Windows are computed after <code>WHERE</code>, <code>GROUP BY</code> and <code>HAVING</code>, so you cannot filter on them in the same query. Wrap the query in a CTE or subquery and filter outside: <code>WHERE rn = 1</code>.</p>
+<h2>Cheat sheet</h2>
+<table><tr><th>Pattern</th><th>Shape</th><th>Mistake it avoids</th></tr><tr><td>One row per group</td><td><code>ROW_NUMBER()</code> with a tie-break, keep <code>rn = 1</code></td><td>Arbitrary winner on ties</td></tr><tr><td>Nth highest value</td><td><code>DENSE_RANK()</code></td><td><code>RANK</code> skips places after ties</td></tr><tr><td>Top N including ties</td><td><code>RANK() &lt;= N</code></td><td><code>ROW_NUMBER</code> cuts a tie at the border</td></tr><tr><td>Filter on a window</td><td>wrap in a CTE or subquery</td><td>Window functions cannot sit in <code>WHERE</code></td></tr><tr><td>Running total</td><td><code>SUM(x) OVER (ORDER BY d ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)</code></td><td>Default <code>RANGE</code> frame gives tied rows the same total</td></tr><tr><td>Moving average</td><td><code>AVG(x) OVER (ORDER BY d ROWS BETWEEN 2 PRECEDING AND CURRENT ROW)</code></td><td>Partial windows at the start</td></tr><tr><td>Previous or next row</td><td><code>LAG(x)</code>, <code>LEAD(x)</code> with <code>PARTITION BY</code></td><td>Mixing readings from different sensors</td></tr><tr><td>Share of total</td><td><code>x / SUM(x) OVER (PARTITION BY g)</code></td><td>A second query for the total</td></tr><tr><td>Equal-sized buckets</td><td><code>NTILE(n)</code></td><td>Uneven sizes: the first buckets get the extra rows</td></tr><tr><td>Median</td><td><code>ROW_NUMBER</code> and <code>COUNT</code> per group, average the middle one or two</td><td><code>AVG</code> is not the median; NULLs shift positions</td></tr><tr><td>Year over year</td><td>join on the shifted month</td><td><code>LAG(12)</code> breaks when months are missing</td></tr><tr><td>Cohort retention</td><td><code>LEFT JOIN</code> activity in the target month, <code>COUNT(DISTINCT)</code></td><td>Cohorts with no returners vanish; heavy users counted many times</td></tr><tr><td>Funnel</td><td>first time per step with <code>MIN(CASE ...)</code>, then compare times</td><td>Counting steps without checking their order</td></tr><tr><td>Sessions</td><td><code>LAG</code>, flag gaps above the timeout, running <code>SUM</code> of flags</td><td>Grouping by calendar day</td></tr><tr><td>Streaks (gaps and islands)</td><td>row number minus row number within the state, group by that</td><td>Duplicate days inflate the streak</td></tr></table>
+<h2>Ranking in one table</h2>
+<p>Goals 12, 10, 10, 8. <code>ROW_NUMBER</code> gives 1, 2, 3, 4 (the tie is split by whatever tie-break you add). <code>RANK</code> gives 1, 2, 2, 4. <code>DENSE_RANK</code> gives 1, 2, 2, 3. Choose by the business rule: exactly one row per group, everyone tied for a place, or the second-highest distinct value.</p>
+<h2>Worked example: running points through a season</h2>
+<p><code>matches(match_date, home_team, away_team, home_goals, away_goals)</code>. Rovers beat United 2–1, then drew 1–1 away at United, then lost 0–3 at home to United.</p>
+<p>Each match row describes two teams, so first build one row per team per match with <code>UNION ALL</code>, scoring 3, 1 or 0 from that team’s point of view. Then:</p>
+<pre><code>SUM(points) OVER (PARTITION BY team ORDER BY match_date
+                  ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)</code></pre>
+<table><tr><th>team</th><th>match</th><th>points</th><th>running</th></tr><tr><td>Rovers</td><td>1</td><td>3</td><td>3</td></tr><tr><td>Rovers</td><td>2</td><td>1</td><td>4</td></tr><tr><td>Rovers</td><td>3</td><td>0</td><td>4</td></tr><tr><td>United</td><td>1</td><td>0</td><td>0</td></tr><tr><td>United</td><td>2</td><td>1</td><td>1</td></tr><tr><td>United</td><td>3</td><td>3</td><td>4</td></tr></table>
+<p>Without <code>PARTITION BY team</code> the running total would mix both teams; without the home and away union, United would only get points for its home matches.</p>
+<h2>Worked example: frames and moving averages on step counts</h2>
+<p>Steps on days 1 to 5: 4000, 6000, 8000, 2000, 10000.</p>
+<ul><li>Running total: 4000, 10000, 18000, 20000, 30000.</li><li>Three-row moving average (<code>2 PRECEDING AND CURRENT ROW</code>): 4000, 5000, 6000, 5333.3, 6666.7. The first two values average one and two rows, so either accept partial windows or hide the first two days.</li><li>If day 2 were NULL, the day-3 average would be (4000 + 8000) / 2 = 6000, because <code>AVG</code> skips NULLs even inside a window.</li></ul>
+<p>Now the frame trap. Revenue rows (d1, 10), (d2, 5), (d2, 7), (d3, 4). <code>SUM(rev) OVER (ORDER BY day)</code> gives 10, <strong>22, 22</strong>, 26, because the default frame is <code>RANGE</code> up to the current <strong>value</strong> and both d2 rows are included together. With a tie-break and a <code>ROWS</code> frame you get 10, 15, 22, 26. Neither is wrong; they answer different questions, so choose the frame on purpose.</p>
+<h2>Gaps and islands in one paragraph</h2>
+<p>For a team’s results in date order, compute <code>ROW_NUMBER() OVER (PARTITION BY team ORDER BY d)</code> minus <code>ROW_NUMBER() OVER (PARTITION BY team, unbeaten ORDER BY d)</code>. Inside a run of consecutive unbeaten matches that difference is constant, and it changes after every defeat. Group by team and that difference, count, and take the maximum: the longest unbeaten run. The same trick gives login streaks when you subtract the row number from the date.</p>
+<h2>Common mistakes</h2>
+<ul><li>No <code>PARTITION BY</code>: the window mixes customers, teams or sensors.</li><li><code>ROW_NUMBER</code> without a tie-break: a different winner on each run.</li><li><code>RANK</code> where <code>DENSE_RANK</code> was meant, so &quot;second place&quot; disappears after a tie.</li><li>Relying on the default frame when the order column repeats.</li><li><code>LAST_VALUE</code> with the default frame, which returns the current row; widen the frame to <code>UNBOUNDED FOLLOWING</code>.</li><li><code>LAG(x, 12)</code> for year over year on a table with missing months.</li><li>Filtering on a window result in <code>WHERE</code> instead of an outer query.</li></ul>
+<h2>Habits</h2>
+<ul><li>Always state the <code>PARTITION BY</code>, the <code>ORDER BY</code> and the tie rule.</li><li>Decide the frame explicitly when the order column can repeat.</li><li>Test on shuffled input, ties, a single-row group, NULLs and a year boundary.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Salaries 100, 100, 90: what are their <code>RANK</code> and <code>DENSE_RANK</code> values? <em>RANK 1, 1, 3; DENSE_RANK 1, 1, 2.</em></li><li>Why can’t you write <code>WHERE ROW_NUMBER() OVER (...) = 1</code>? <em>Window functions are computed after WHERE; filter in an outer query.</em></li><li>A team’s goals are 2, 0, 3. What does <code>goals - LAG(goals) OVER (ORDER BY d)</code> return? <em>NULL, −2, 3.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/sql-analytics">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

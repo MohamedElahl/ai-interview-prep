@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Models suggest, checks decide: verification loops: lessons and interview questions | AI…</title>
+<meta name="description" content="Teams that put LLMs into real products quickly learn that fluent output is not the same as correct output. Interviewers for GenAI and MLOps roles want to…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/verify-loops/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Models suggest, checks decide: verification loops">
+<meta property="og:description" content="Teams that put LLMs into real products quickly learn that fluent output is not the same as correct output. Interviewers for GenAI and MLOps roles want to…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/verify-loops/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-verify-loops.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Models suggest, checks decide: verification loops: Topic · Lessons from real AI systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/verify-loops";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Models suggest, checks decide: verification loops","description":"Teams that put LLMs into real products quickly learn that fluent output is not the same as correct output. Interviewers for GenAI and MLOps roles want to…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/verify-loops/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Lessons from real AI systems</p>
+<h1>Models suggest, checks decide: verification loops</h1>
+<p class="lead">Teams that put LLMs into real products quickly learn that fluent output is not the same as correct output. Interviewers for GenAI and MLOps roles want to hear how you would make generated queries, code or designs trustworthy: which checks you would build, how a failed check turns into a repair, when you would stop retrying, and where a person must sign off.</p>
+<p><a class="btn primary big" href="../../#/topic/verify-loops">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Models suggest, checks decide <span class="muted small">· 8 steps</span></li><li>Building good validators <span class="muted small">· 9 steps</span></li><li>Classifying failures <span class="muted small">· 8 steps</span></li><li>Targeted repair <span class="muted small">· 8 steps</span></li><li>Avoiding futile retries <span class="muted small">· 8 steps</span></li><li>Red-teaming the output <span class="muted small">· 8 steps</span></li><li>Human checkpoints and traceability <span class="muted small">· 8 steps</span></li><li>Case study: a text-to-SQL assistant <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What does &quot;models suggest, checks decide&quot; mean, and why use it? <span class="lv lv-easy">Easy</span></li><li>What kinds of validators would you put around an LLM that writes SQL? <span class="lv lv-easy">Easy</span></li><li>What is a human checkpoint, and where would you place one? <span class="lv lv-easy">Easy</span></li><li>How do you classify failures in a verification loop, and why does it matter? <span class="lv lv-medium">Medium</span></li><li>Walk me through targeted repair. Why not just regenerate everything? <span class="lv lv-medium">Medium</span></li><li>How do you avoid futile retries in a repair loop? <span class="lv lv-medium">Medium</span></li><li>What is red-teaming in an LLM pipeline, and how is it different from ordinary validation? <span class="lv lv-medium">Medium</span></li><li>What is requirement traceability, and how would you use it for an AI-generated deliverable? <span class="lv lv-medium">Medium</span></li><li>Design a code-generation assistant that opens pull requests automatically. How do you keep it safe and useful? <span class="lv lv-hard">Hard</span></li><li>Your verification loop is slow and expensive: on average 4.5 generator calls per accepted answer. How do you investigate and improve it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=verify-loops">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Text-to-SQL assistants that run every generated query through a guard and a test database</li><li>Code generation checked by compilers, linters and unit tests before it is merged</li><li>Engineering design assistants whose proposals must pass rule checks and simulation</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Teams that put LLMs into real products quickly learn that fluent output is not the same as correct output. Interviewers for GenAI and MLOps roles want to hear how you would make generated queries, code or designs trustworthy: which checks you would build, how a failed check turns into a repair, when you would stop retrying, and where a person must sign off.</p>
+<h2>Models suggest, checks decide</h2>
+<p>The central idea is a division of labour. The <strong>model proposes</strong> a candidate: a SQL query, a function, a circuit, a JSON tool call. <strong>Deterministic checks decide</strong> whether it is accepted. A deterministic check gives the same verdict for the same input every time, so it can be tested, trusted and debugged. Asking the model whether its own answer is right is not such a check: it is one more prediction, and a model that misunderstood the task will often misjudge its answer in the same way.</p>
+<table><tr><th>Generated thing</th><th>Typical checks</th></tr><tr><td>SQL</td><td>Parser, schema and allow-list, read-only guard, run on a sample database</td></tr><tr><td>Code</td><td>Compiler, linter, type checker, unit tests</td></tr><tr><td>Engineering design</td><td>Component database, design rules, simulation</td></tr><tr><td>Tool-call JSON</td><td>Schema validation, value ranges</td></tr></table>
+<p>Only a candidate that passes reaches a user or the next system. A failure produces an error message that becomes feedback for another attempt.</p>
+<h2>Building validators</h2>
+<p>A good validator is deterministic, specific and structured: it returns a code, a location and, where possible, the allowed values, for example <code>unknown_column, table=orders, allowed=[id, customer_id, total]</code>. Codes let the loop route failures and spot repeats; details let the generator fix the exact problem. Validators are code, so they need their own tests: a check that wrongly rejects good candidates wastes attempts, and one that wrongly accepts bad ones defeats the purpose.</p>
+<p>Run checks <strong>cheapest first</strong>, like a funnel.</p>
+<p>Worked example: parse (1 ms), schema (2 ms) and a run on a sample database (200 ms). Of 100 candidates, 10% fail parsing and 10% of the rest fail the schema check. Cheapest first costs 100 × 1 + 90 × 2 + 81 × 200 = <strong>16,480 ms</strong>. Running the database check first on all 100 already costs 20,000 ms. The more candidates the cheap checks reject, the bigger the saving.</p>
+<h2>Classifying failures</h2>
+<p>Each failure belongs to a class, and each class has its own response:</p>
+<ul><li><strong>Format:</strong> the output does not parse. Repair with the parse error.</li><li><strong>Content:</strong> a test fails or a rule is broken. Repair the part that failed.</li><li><strong>Environment:</strong> a tool timed out or a service is down. Retry later and do not charge the attempt to the generator.</li><li><strong>Specification:</strong> the request is impossible, contradictory or ambiguous. Stop and ask a person.</li></ul>
+<p>Without classification, every failure triggers &quot;try again&quot;, and the loop spends money on problems that no regeneration can solve.</p>
+<h2>Targeted repair</h2>
+<p>A candidate usually has parts: functions, query clauses, design blocks. When one part fails, regenerate <strong>only that part</strong>, give the generator the exact error and the frozen passing parts as context, then re-run <strong>all</strong> checks, because a local change can still break an interface.</p>
+<p>Worked example: a module has 4 functions of about 500 tokens each, each right with probability 0.9. One fails. Regenerating the whole module costs 2,000 tokens and gets all four right with probability 0.9⁴ ≈ <strong>0.66</strong>. Repairing only the failing function costs 500 tokens and succeeds with probability <strong>0.9</strong>, because the other three are already known to pass.</p>
+<h2>Avoiding futile retries</h2>
+<p>Every loop needs a budget on attempts, time and cost. Budgets alone are crude, so also watch <strong>progress</strong>. Record a failure signature per attempt, such as the sorted list of failing checks, and stop when it repeats. Keep the whole history, because a loop can <strong>oscillate</strong>: fixing A breaks B, fixing B breaks A, and two consecutive attempts never match.</p>
+<p>Retry maths explains the diminishing returns. If attempts were independent with success probability 0.4, the chance of success within 3 attempts is 1 − 0.6³ = <strong>0.784</strong>, and within 5 it is 1 − 0.6⁵ ≈ 0.922. Real failures are correlated, so real gains are smaller, and for a specification failure the chance stays at zero. When the loop stops, change strategy (a different prompt, a stronger model, a smaller sub-task) or escalate with the evidence.</p>
+<h2>Red-teaming</h2>
+<p>Ordinary checks confirm the expected behaviour on expected inputs. A <strong>red-team</strong> step assumes there is a flaw and hunts for it: edge cases and property-based tests for code, injection and access attempts for SQL, worst-case temperature and tolerances for designs. A generated <code>final_price(price, discount_pct)</code> that passes tests at 10%, 25% and 50% returns 50 × (1 − 1.2) = −10 for a 120% discount. Every finding becomes a permanent deterministic check or regression test.</p>
+<h2>Human checkpoints and traceability</h2>
+<p>Put a <strong>human checkpoint</strong> before irreversible or costly actions: merging to production, manufacturing, emailing customers, spending money. Show the reviewer the evidence (checks passed, what changed, red-team findings), and watch for rubber-stamping: a gate that approves everything within seconds is not a real control.</p>
+<p>A <strong>requirement traceability matrix</strong> links each requirement to its checks and their latest evidence. With 6 requirements, 5 with checks and 4 passing, only 4 of 6 (67%) are verified. A pipeline can be all green while an important requirement has no check at all, so use &quot;all must-have requirements verified&quot; as the release gate.</p>
+<h2>A text-to-SQL loop in numbers</h2>
+<p>Of 1,000 daily questions, 700 pass first time. Of the 300 failures, 60 are specification failures and go back to the analyst as clarifying questions. The other 240 are repairable, and each round fixes half of those still failing: 120 in round one, 60 in round two. That gives 880 accepted answers and 60 honest &quot;could not answer&quot; replies, for 1,360 generator calls in total.</p>
+<h2>Common mistakes</h2>
+<ul><li>Treating the model’s self-assessment as verification.</li><li>Free-text errors such as &quot;invalid&quot;, which cannot be routed or repaired precisely.</li><li>Retrying everything, including impossible specifications and infrastructure outages.</li><li>Regenerating the whole output when one part failed, and breaking parts that had passed.</li><li>Comparing only the last two attempts and missing oscillation.</li><li>Untested validators that reject good work.</li><li>A human gate that sees only the output, not the evidence.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why should an environment failure not use up the generator’s attempt budget? <em>It says nothing about the candidate; the same candidate might pass once the tool recovers.</em></li><li>Each of 5 parts is right with probability 0.9. About how likely is a full regeneration to get all five right? <em>0.9⁵ ≈ 0.59, against 0.9 for repairing only the failing part.</em></li><li>A matrix shows 20 requirements, 16 with checks and 14 passing. What share is verified? <em>14 of 20, which is 70%.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/verify-loops">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PyTorch in practice: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="PyTorch is a Python library built on two ideas. The first is the tensor: an n-dimensional array of numbers with a shape and a data type that can live on a…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pytorch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="PyTorch in practice">
+<meta property="og:description" content="PyTorch is a Python library built on two ideas. The first is the tensor: an n-dimensional array of numbers with a shape and a data type that can live on a…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pytorch/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pytorch.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PyTorch in practice: Topic · Deep learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pytorch";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"PyTorch in practice","description":"PyTorch is a Python library built on two ideas. The first is the tensor: an n-dimensional array of numbers with a shape and a data type that can live on a…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pytorch/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deep learning</p>
+<h1>PyTorch in practice</h1>
+<p class="lead">PyTorch is a Python library built on two ideas. The first is the tensor: an n-dimensional array of numbers with a shape and a data type that can live on a CPU or a GPU. The second is autograd: every operation on a tensor that asks for gradients is recorded, so PyTorch can compute the derivative of a loss with respect to every weight automatically. Everything else, from layers to optimisers and data loaders, is built on these two. Most published research models and open language models are written in it, so interviews for machine learning roles expect you to read and write a training loop fluently and to debug one.</p>
+<p><a class="btn primary big" href="../../#/topic/pytorch">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>What is a tensor? <span class="muted small">· 11 steps</span></li><li>Autograd: gradients for free <span class="muted small">· 11 steps</span></li><li>Layers, modules and the training loop <span class="muted small">· 11 steps</span></li><li>Data, batches and evaluation <span class="muted small">· 11 steps</span></li><li>Deeper: broadcasting, views and devices <span class="muted small">· 11 steps</span></li><li>Debugging: the bugs everyone writes <span class="muted small">· 11 steps</span></li><li>Case study: spotting faulty parts on a production line <span class="muted small">· 12 steps</span></li><li>Interview drill: PyTorch <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Walk me through a PyTorch training loop. <span class="lv lv-medium">Medium</span></li><li>How does autograd work? <span class="lv lv-easy">Easy</span></li><li>How do you save and load a model, and what goes wrong with devices? <span class="lv lv-medium">Medium</span></li><li>What is a tensor, and how does it differ from a NumPy array? <span class="lv lv-easy">Easy</span></li><li>What do model.train() and model.eval() do, and when do you use each? <span class="lv lv-easy">Easy</span></li><li>How do Dataset and DataLoader work, and how would you tune them? <span class="lv lv-medium">Medium</span></li><li>What is broadcasting, and what bug can it hide? <span class="lv lv-medium">Medium</span></li><li>Your training loss becomes NaN after a few hundred steps. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>You hit a CUDA out-of-memory error. What can you do? <span class="lv lv-hard">Hard</span></li><li>Training is slow and the GPU utilisation is low. How do you find and fix the bottleneck? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pytorch">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Training and fine-tuning most published research models and open language models</li><li>Production vision and recommendation models exported to TorchScript or ONNX</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/rl-agent">Train a reinforcement-learning agent</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What PyTorch gives you</h2>
+<p>PyTorch is a Python library built on two ideas. The first is the <strong>tensor</strong>: an n-dimensional array of numbers with a shape and a data type that can live on a CPU or a GPU. The second is <strong>autograd</strong>: every operation on a tensor that asks for gradients is recorded, so PyTorch can compute the derivative of a loss with respect to every weight automatically. Everything else, from layers to optimisers and data loaders, is built on these two. Most published research models and open language models are written in it, so interviews for machine learning roles expect you to read and write a training loop fluently and to debug one.</p>
+<h2>Tensors, shapes and broadcasting</h2>
+<p>A tensor’s <strong>shape</strong> lists the size of each axis: a batch of 64 colour images of 32 × 32 pixels is (64, 3, 32, 32) in PyTorch’s (batch, channels, height, width) order. Its <strong>dtype</strong> matters too: float32 for most maths, int64 for class labels and indexes. Reductions take a <code>dim</code>, and the dim you reduce over disappears: for a (3, 4) tensor, <code>sum(dim=0)</code> gives 4 column totals and <code>sum(dim=1)</code> gives 3 row totals.</p>
+<p>When shapes differ, PyTorch <strong>broadcasts</strong>: it pads the shorter shape with 1s on the left and compares axes from the right; each pair must be equal or contain a 1, which is stretched. (3, 1) plus (1, 4) gives (3, 4). The same rule produces the most common silent bug: <code>pred</code> of shape (32, 1) minus <code>y</code> of shape (32,) gives (32, 32), and the loss averages 1,024 meaningless differences while training carries on.</p>
+<p><code>view</code> and <code>reshape</code> change the shape without moving data where possible, <code>permute</code> reorders axes (for example (N, H, W, C) to (N, C, H, W)), and <code>.to(device)</code> moves a tensor. All tensors in one operation must be on the same device.</p>
+<h2>Autograd</h2>
+<p>When a tensor has <code>requires_grad=True</code>, PyTorch builds a graph of the operations applied to it during the forward pass. The graph is rebuilt on every pass, so normal Python control flow works. <code>loss.backward()</code> walks the graph in reverse, applies the chain rule and <strong>adds</strong> each result to the <code>.grad</code> of the leaf tensors. Because gradients accumulate, a training loop clears them every step.</p>
+<h3>Worked example: two operations by hand</h3>
+<p>With w = 3, b = 1, x = 2 and y = (w·x + b)²:</p>
+<ol><li>Forward: z = 3 × 2 + 1 = 7, y = 49.</li><li>dy/dz = 2z = 14.</li><li>dy/dw = 14 × x = 28 and dy/db = 14 × 1 = 14.</li><li>x was created without <code>requires_grad</code>, so <code>x.grad</code> stays None.</li></ol>
+<p>Calling backward a second time on a rebuilt graph without clearing would leave <code>w.grad</code> at 56. With learning rate 0.01, one plain gradient step moves w to 3 − 0.01 × 28 = 2.72.</p>
+<h2>Modules and the training loop</h2>
+<p>A model is a class that inherits from <code>nn.Module</code>: layers are created in <code>__init__</code> and connected in <code>forward</code>. You call <code>model(x)</code>, not <code>model.forward(x)</code>, so hooks run. <code>nn.Linear(4, 8)</code> stores a weight of shape (8, 4) and 8 biases, 40 parameters.</p>
+<pre><code>for x, y in loader:
+    opt.zero_grad()
+    loss = loss_fn(model(x), y)
+    loss.backward()
+    opt.step()</code></pre>
+<table><tr><th>Piece</th><th>Role</th></tr><tr><td><code>Dataset</code> / <code>DataLoader</code></td><td>One sample by index / shuffled mini-batches with workers</td></tr><tr><td><code>nn.Module</code></td><td>Holds layers and defines <code>forward</code></td></tr><tr><td>Loss function</td><td>One number to minimise</td></tr><tr><td>Optimiser</td><td>Updates weights from the gradients in <code>.grad</code></td></tr></table>
+<p><code>backward</code> computes gradients; <code>step</code> only uses them. An optimiser updates exactly the parameters it was built with, and parameters with <code>requires_grad=False</code> are skipped, which is how a pretrained backbone is frozen while a new head is trained.</p>
+<h3>Worked example: sizing a layer after a convolution</h3>
+<p>Images of shape (32, 3, 32, 32) pass through <code>Conv2d(3, 16, kernel_size=3, padding=1)</code>, <code>MaxPool2d(2)</code> and <code>Flatten</code>. The convolution keeps the size: (32 + 2 × 1 − 3) / 1 + 1 = 32, giving (32, 16, 32, 32). Pooling halves it to (32, 16, 16, 16). Flattening gives 16 × 16 × 16 = 4,096 features, so the next layer is <code>Linear(4096, 10)</code>. Without padding the convolution gives 30 × 30, pooling 15 × 15, and the layer needs 16 × 15 × 15 = 3,600 inputs. The convolution itself has 16 × (3 × 3 × 3) + 16 = 448 parameters.</p>
+<h2>Evaluation and saving</h2>
+<p><code>model.eval()</code> switches dropout off and makes batch norm use its running statistics; <code>torch.no_grad()</code> stops graph recording. They do different things, so validation uses both, and <code>model.train()</code> switches back. For classification, <code>logits.argmax(dim=1)</code> gives one predicted class per example, and <code>(pred == y).float().mean()</code> gives accuracy.</p>
+<p>Save <code>model.state_dict()</code>, not the pickled object. To resume training also store the optimiser state and the epoch, and load on a CPU-only machine with <code>map_location=&quot;cpu&quot;</code>.</p>
+<h3>Worked example: memory for training</h3>
+<p>A model with 100 million parameters in float32 needs 400 MB for weights, 400 MB for gradients and 800 MB for Adam’s two moment estimates: 1.6 GB before any activations. Activations grow with batch size and sequence length, so the usual fixes for an out-of-memory error are a smaller batch with <strong>gradient accumulation</strong> (for example four batches of 64 with the loss divided by 4, then one step, for an effective batch of 256), mixed precision and gradient checkpointing.</p>
+<h2>Common mistakes</h2>
+<ul><li>Forgetting <code>zero_grad()</code>, so gradients grow every step and the loss climbs.</li><li>Shape mismatches hidden by broadcasting, such as (32, 1) against (32,).</li><li>Float labels for <code>CrossEntropyLoss</code>, or a softmax layer before it; it expects raw logits and int64 classes.</li><li>Validating without <code>eval()</code> (noisy accuracy) or without <code>no_grad()</code> (wasted memory).</li><li>Mixing devices, or loading a GPU checkpoint without <code>map_location</code>.</li><li>Storing loss tensors in a list instead of <code>loss.item()</code>, which keeps every graph alive.</li><li>Judging an imbalanced problem by accuracy: with 3% defects, a model that never flags anything scores 97%.</li></ul>
+<p>A good habit catches most of these: print shapes after each layer, overfit one batch of eight examples before a long run, and log training and validation loss separately.</p>
+<h2>Check yourself</h2>
+<ol><li>A tensor of shape (4, 1, 3) is added to one of shape (5, 1). What is the result’s shape? <em>(4, 5, 3): pad to (1, 5, 1) and stretch each 1.</em></li><li>You call <code>backward()</code> three times without clearing, and each pass produces a gradient of 2.0. What does <code>.grad</code> hold? <em>6.0, because gradients accumulate.</em></li><li>How many parameters does <code>nn.Linear(8, 3)</code> have? <em>27: 24 weights and 3 biases.</em></li></ol></article>
+<p><a class="btn primary big" href="../../#/topic/pytorch">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linear and logistic regression: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Linear models are the standard &quot;implement it from scratch&quot; question and the base for understanding neural networks. Interviewers want the mechanics (model…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/linear-models/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Linear and logistic regression">
+<meta property="og:description" content="Linear models are the standard &quot;implement it from scratch&quot; question and the base for understanding neural networks. Interviewers want the mechanics (model…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/linear-models/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-linear-models.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Linear and logistic regression: Topic · Core machine learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/linear-models";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Linear and logistic regression","description":"Linear models are the standard \"implement it from scratch\" question and the base for understanding neural networks. Interviewers want the mechanics (model…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/linear-models/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Core machine learning</p>
+<h1>Linear and logistic regression</h1>
+<p class="lead">Linear models are the standard &quot;implement it from scratch&quot; question and the base for understanding neural networks. Interviewers want the mechanics (model, loss, gradient, penalty) and the ability to explain a coefficient in plain words.</p>
+<p><a class="btn primary big" href="../../#/topic/linear-models">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Fitting a line <span class="muted small">· 10 steps</span></li><li>Gradient descent <span class="muted small">· 10 steps</span></li><li>Logistic regression <span class="muted small">· 10 steps</span></li><li>Regularisation and interview level <span class="muted small">· 11 steps</span></li><li>Deeper linear models: R², odds and softmax <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: predicting delivery time <span class="muted small">· 12 steps</span></li><li>Interview drill: linear models <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain how gradient descent works and how the learning rate affects it. <span class="lv lv-medium">Medium</span></li><li>What is regularisation, and how do L1 and L2 differ? <span class="lv lv-medium">Medium</span></li><li>What are the assumptions of linear regression, and what do you do when they fail? <span class="lv lv-hard">Hard</span></li><li>How does linear regression find its coefficients, and what does least squares mean? <span class="lv lv-easy">Easy</span></li><li>How does logistic regression turn a linear score into a probability, and how do you read its coefficients? <span class="lv lv-easy">Easy</span></li><li>What does a coefficient in a linear model tell you, and why do you need to be careful interpreting it? <span class="lv lv-easy">Easy</span></li><li>Why do you scale features for linear models, and which methods does it matter for? <span class="lv lv-medium">Medium</span></li><li>How do you choose the regularisation strength, and when would you use elastic net? <span class="lv lv-medium">Medium</span></li><li>Why does logistic regression use cross-entropy loss rather than mean squared error? <span class="lv lv-hard">Hard</span></li><li>You add a feature to a linear model and several existing coefficients change sign and the standard errors blow up. What is going on and what do you do? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=linear-models">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Linear models are the standard &quot;implement it from scratch&quot; question and the base for understanding neural networks. Interviewers want the mechanics (model, loss, gradient, penalty) and the ability to explain a coefficient in plain words.</p>
+<h2>Linear regression</h2>
+<p>The model predicts a number as a weighted sum of the inputs. With one feature, h(x) = θ0 + θ1·x: θ1 is the slope, how much the prediction changes when x rises by one, and θ0 is the intercept, the prediction when x is zero. In matrix form, <code>y_hat = X @ w + b</code>, with one weight per feature.</p>
+<p>Training means finding the parameters with the smallest <strong>cost</strong>. The usual cost is the mean squared error; many courses write it as J = (1 / 2m) Σ(prediction − y)², where the ½ only cancels the 2 that appears when differentiating and does not move the minimum. Squaring makes all errors positive and punishes large ones; <strong>MAE</strong>, the mean absolute error, is easier to explain (&quot;3 minutes off on average&quot;) and less sensitive to outliers.</p>
+<p><strong>Worked example: least squares by hand.</strong> x = 1, 2, 3, 4, 5 and y = 2, 4, 5, 4, 5. The means are 3 and 4. The slope is Σ(x − x̄)(y − ȳ) / Σ(x − x̄)² = 6 / 10 = 0.6 and the intercept 4 − 0.6 × 3 = 2.2. Predictions 2.8, 3.4, 4.0, 4.6, 5.2 leave a sum of squared errors of 2.4. Always predicting the mean leaves 6, so R² = 1 − 2.4 / 6 = 0.6. For x = 6 the model predicts 5.8.</p>
+<p><strong>R²</strong> compares your errors with those of the mean: 1 is perfect, 0 is no better than the mean, and on new data it can be negative. Adding any feature never lowers the training R², so judge features on validation data.</p>
+<p>A model is <strong>linear in its weights</strong>, not necessarily in the raw input. Adding x² as a column gives <strong>polynomial regression</strong>, a curved fit that is still a linear model and can overfit quickly at high degrees.</p>
+<h2>Gradient descent</h2>
+<p>Picture the cost as a bowl over all possible parameter values. Gradient descent starts anywhere and repeatedly steps downhill: θ = θ − learning rate × gradient.</p>
+<p><strong>Worked example: one step.</strong> Data x = 1, 2, 3, y = 2, 4, 6, start at θ0 = θ1 = 0, learning rate 0.1, cost J = (1 / 2m) Σ error². The errors are −2, −4, −6, so J = 56 / 6 ≈ 9.33. The gradients are mean(error × x) = −28 / 3 ≈ −9.33 for θ1 and mean(error) = −4 for θ0. After one step θ1 ≈ 0.93 and θ0 = 0.4, both moving toward the true line y = 2x.</p>
+<pre><code>for _ in range(epochs):
+    err = X @ w + b - y
+    w -= lr * (X.T @ err) / n
+    b -= lr * err.mean()</code></pre>
+<ul><li><strong>Learning rate</strong> too high bounces or diverges; too low crawls. Try it:</li></ul>
+<ul><li><strong>Batch</strong> uses all data per step, <strong>stochastic</strong> one sample, <strong>mini-batch</strong> a small batch (the usual choice).</li><li>Scale features first, so one large-valued feature does not stretch the bowl.</li><li>The closed form <code>w = (XᵀX)⁻¹ Xᵀy</code> exists, but inverting a features-by-features matrix becomes expensive with many features.</li></ul>
+<h2>Logistic regression</h2>
+<p>For yes/no targets, take the linear score z and squash it with the <strong>sigmoid</strong>, p = 1 / (1 + e^(−z)). z = 0 gives 0.5, large positive z gives p near 1. The loss is <strong>log-loss</strong>, which punishes confident wrong answers heavily, and its gradient has the same shape as before: <code>X.T @ (p - y) / n</code>. The decision boundary, where z = 0, is a straight line (a hyperplane).</p>
+<p>Coefficients act on the <strong>log-odds</strong>, log(p / (1 − p)). exp(coefficient) is the <strong>odds ratio</strong> for a one-unit increase. For more than two classes, <strong>softmax</strong> turns scores into probabilities that add up to 1.</p>
+<p><strong>Worked example: explaining one prediction.</strong> A churn model has z = −2 + 0.8 × complaints − 0.5 × years. A customer with 3 complaints and 2 years has z = −2 + 2.4 − 1 = −0.6, so p ≈ 0.35. Complaints push the risk up most. Each extra complaint multiplies the odds of churning by e^0.8 ≈ 2.23, and each extra year multiplies them by e^−0.5 ≈ 0.61. That last sentence is what a manager can use.</p>
+<h2>Regularisation</h2>
+<ul><li><strong>Ridge</strong> adds λ·Σw². It shrinks all weights and copes well with correlated features.</li><li><strong>Lasso</strong> adds λ·Σ|w|. It sets some weights to exactly zero, which selects features.</li><li><strong>Elastic net</strong> mixes both, useful for many correlated features.</li></ul>
+<p>With one feature and no intercept, ridge gives w = Σxy / (Σx² + λ). For x = 1, 2, 3 and y = 2, 4, 6, that is 2 when λ = 0, 1 when λ = 14 and 0.5 when λ = 42: the weight shrinks but never reaches zero. Tune λ by cross-validation and scale features first, because the penalty treats all weights alike.</p>
+<h2>Assumptions to mention</h2>
+<p>Linearity, independent errors with constant variance, and no strong multicollinearity. Check with residual plots: a curve means a missing feature or transformation; residuals that fan out as predictions grow suggest modelling the log of the target.</p>
+<h2>Common mistakes</h2>
+<ul><li>A wrong sign in the update, so the loss grows every step.</li><li>Forgetting to scale features before gradient descent or regularisation.</li><li>One-hot encoding every category and keeping an intercept: the columns add up to 1 and the weights are not unique. Drop one level, which becomes the baseline.</li><li>Reading a coefficient as causal, or comparing coefficients of unscaled features.</li><li>Using linear regression for a 0/1 target, which can predict values outside 0 to 1.</li><li>Trusting the training R².</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Predictions 3 and 5, true values 1 and 5. What is the MSE? <em>(4 + 0) / 2 = 2.</em></li><li>A probability of 0.8 corresponds to what odds? <em>0.8 / 0.2 = 4.</em></li><li>Why does lasso give exact zeros but ridge does not? <em>The absolute-value penalty has a corner at zero, so the optimum often lands exactly there; the squared penalty only shrinks.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/linear-models">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

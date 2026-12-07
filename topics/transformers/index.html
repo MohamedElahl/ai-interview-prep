@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transformers and attention: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Transformers are behind every modern language model and most vision and speech models, so interviews for GenAI, NLP and many ML roles expect you to explain…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/transformers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Transformers and attention">
+<meta property="og:description" content="Transformers are behind every modern language model and most vision and speech models, so interviews for GenAI, NLP and many ML roles expect you to explain…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/transformers/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-transformers.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Transformers and attention: Topic · Deep learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/transformers";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Transformers and attention","description":"Transformers are behind every modern language model and most vision and speech models, so interviews for GenAI, NLP and many ML roles expect you to explain…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/transformers/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deep learning</p>
+<h1>Transformers and attention</h1>
+<p class="lead">Transformers are behind every modern language model and most vision and speech models, so interviews for GenAI, NLP and many ML roles expect you to explain them from the ground up: how text becomes vectors, how attention mixes information between tokens, what a block contains, how the three families differ, and what limits speed and memory when a model generates text. Strong candidates can do the arithmetic on a whiteboard: shapes, parameter counts, attention weights and KV-cache sizes.</p>
+<p><a class="btn primary big" href="../../#/topic/transformers">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Words as vectors <span class="muted small">· 10 steps</span></li><li>Attention <span class="muted small">· 10 steps</span></li><li>The transformer block <span class="muted small">· 10 steps</span></li><li>Efficiency and interview level <span class="muted small">· 11 steps</span></li><li>Under the hood: shapes, sizes and decoding <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: semantic product search <span class="muted small">· 11 steps</span></li><li>Interview drill: attention and LLM inference <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain self-attention and why it replaced recurrent networks. <span class="lv lv-medium">Medium</span></li><li>Describe the components of a transformer block. <span class="lv lv-medium">Medium</span></li><li>What is the difference between encoder-only, decoder-only and encoder-decoder models? <span class="lv lv-hard">Hard</span></li><li>What are queries, keys and values in attention? <span class="lv lv-easy">Easy</span></li><li>What is tokenisation, and why do modern models use subword tokens? <span class="lv lv-easy">Easy</span></li><li>Why do transformers need positional encoding? <span class="lv lv-easy">Easy</span></li><li>Why does a transformer use multi-head attention instead of a single attention? <span class="lv lv-medium">Medium</span></li><li>How does masked self-attention work, and how does a decoder generate text one token at a time? <span class="lv lv-medium">Medium</span></li><li>Attention cost grows quadratically with sequence length. What causes that, and how do people deal with long contexts? <span class="lv lv-hard">Hard</span></li><li>How would you fine-tune a large transformer when you only have a single GPU with limited memory? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=transformers">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/lora-summariser">Fine-tune a summariser with LoRA</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Transformers are behind every modern language model and most vision and speech models, so interviews for GenAI, NLP and many ML roles expect you to explain them from the ground up: how text becomes vectors, how attention mixes information between tokens, what a block contains, how the three families differ, and what limits speed and memory when a model generates text. Strong candidates can do the arithmetic on a whiteboard: shapes, parameter counts, attention weights and KV-cache sizes.</p>
+<h2>From tokens to vectors</h2>
+<p>Text is split into <strong>subword tokens</strong> (byte-pair encoding and similar methods), so a fixed vocabulary can still spell rare or new words. Each token id selects one row of an <strong>embedding table</strong>. With a 50,000-token vocabulary and width 768, that table alone has 50,000 × 768 = 38.4 million parameters. An embedding is fixed per token: &quot;bank&quot; gets the same row in &quot;river bank&quot; and &quot;bank account&quot;. Attention is what adds context. Because attention by itself ignores order, <strong>positional information</strong> is added: sinusoidal or learned position vectors, or rotary embeddings (RoPE), which rotate queries and keys by an angle that depends on position.</p>
+<h2>Attention</h2>
+<p>Each token is projected into a <strong>query</strong>, a <strong>key</strong> and a <strong>value</strong>. A query is compared with every key; the scores are scaled, turned into weights by softmax, and used to mix the values:</p>
+<pre><code>scores = Q @ K.T / sqrt(d)        # how relevant is each key to each query
+weights = softmax(scores)         # each row sums to 1
+output = weights @ V              # weighted mix of the values</code></pre>
+<p>Scaling matters: with entries of variance 1, a dot product over d = 64 dimensions has a standard deviation of 8, which would push softmax into saturation; dividing by √64 brings it back to 1.</p>
+<p>Worked example: query [1, 0] and keys [1, 0], [0, 1], [1, 1] with d = 2. The dot products are [1, 0, 1]; scaled by √2 they become [0.707, 0, 0.707]. Softmax gives weights <strong>[0.401, 0.198, 0.401]</strong>. With values [10, 0], [0, 10] and [5, 5], the output is about <strong>[6.02, 3.98]</strong>. The orthogonal key gets the least weight, but never exactly zero unless a mask forces it.</p>
+<p><strong>Multi-head</strong> attention splits the width into several heads, for example 768 / 12 = 64 dimensions each, so heads can follow different relations at the same total cost. Self-attention compares every token with every other one, so compute and memory for the scores grow with the <strong>square</strong> of the sequence length: one layer’s score matrices for 8,192 tokens and 32 heads in float16 would take 4 GiB, which is why tiled kernels such as FlashAttention never store them.</p>
+<h2>The block</h2>
+<ol><li>Multi-head self-attention</li><li>Residual connection and layer normalisation</li><li>A feed-forward network applied to each position (width usually 4d)</li><li>Residual connection and layer normalisation</li></ol>
+<p>The block returns the same shape it received, (batch, tokens, d), so blocks stack. <strong>Pre-norm</strong> (normalising before each sub-layer) trains deep stacks more stably. Layer norm, not batch norm, is used because it does not depend on batch statistics or sequence length.</p>
+<p>Worked example of parameter counting with d = 768 and a 3,072-wide feed-forward network, ignoring biases: attention 4 × 768² = 2,359,296; feed-forward 2 × 768 × 3,072 = 4,718,592; one block 7,077,888. Twelve blocks give about 85 million, and the embedding table for 30,000 tokens adds 23 million: about <strong>108 million</strong>, close to the classic base-sized encoder. Two-thirds of each block is the feed-forward network.</p>
+<h2>Three families</h2>
+<table><tr><th>Family</th><th>Example</th><th>Attention</th><th>Good for</th></tr><tr><td>Encoder-only</td><td>BERT</td><td>Bidirectional</td><td>Classification, embeddings, extraction</td></tr><tr><td>Decoder-only</td><td>GPT</td><td>Causal mask</td><td>Text generation, today’s LLMs</td></tr><tr><td>Encoder-decoder</td><td>T5</td><td>Both, plus cross-attention</td><td>Translation, summarisation</td></tr></table>
+<p>A <strong>causal mask</strong> lets each position attend only to itself and earlier positions: for 5 tokens, 15 of the 25 pairs are allowed. In <strong>cross-attention</strong>, the decoder’s queries look up the encoder’s keys and values. A <strong>vision transformer</strong> cuts an image into patches and treats each as a token: a 224 × 224 image in 16 × 16 patches gives 196 tokens, plus a class token.</p>
+<h2>Generating text quickly</h2>
+<p>A decoder generates one token at a time. Without a cache, each step would recompute keys and values for the whole prefix: a 400-token prompt plus 100 new tokens costs 44,950 token computations, against 499 with a <strong>KV cache</strong>. The cache costs memory:</p>
+<pre><code>bytes per token = 2 × layers × kv_heads × head_dim × bytes_per_value</code></pre>
+<p>With 32 layers, 8 key/value heads, head dimension 128 and float16, that is 128 KB per token, so a 32,768-token conversation needs 4 GB. <strong>Grouped-query attention</strong> shares key/value heads between query heads; with 32 instead of 8 key/value heads, the cache would be 4 times larger. Decoding settings then pick the next token: greedy, temperature (dividing logits by 2 turns [2, 0] from probabilities 0.88 / 0.12 into 0.73 / 0.27), top-k or top-p.</p>
+<h2>Common mistakes</h2>
+<ul><li>A missing or wrongly built causal mask: the loss looks wonderful and generation is gibberish. Test it by changing a later token and checking that earlier outputs do not move.</li><li>Softmax over the wrong dimension: normalise over the keys, the last axis.</li><li>Padding without a padding mask, so results depend on the batch; padding not excluded from the loss.</li><li>A different tokeniser at serving time than in training.</li><li>float16 overflow in scores at long context; compute softmax in float32 or use bfloat16.</li><li>Assuming a model trained on 2,048 tokens works at 8,192 without context-extension methods and further training.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why divide scores by √d? <em>Dot products grow with d and would saturate the softmax.</em></li><li>How many KV-cache bytes per token for 24 layers, 16 KV heads, head dimension 64, float16? <em>2 × 24 × 16 × 64 × 2 = 98,304.</em></li><li>Where do most of a block’s parameters sit? <em>In the feed-forward network, about two-thirds with a 4d hidden width.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/transformers">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

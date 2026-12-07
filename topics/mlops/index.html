@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLOps and model deployment: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Companies hire people who can ship. A model that only lives in a notebook helps nobody, so interviewers ask how you would deploy it, how you would know it…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/mlops/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="MLOps and model deployment">
+<meta property="og:description" content="Companies hire people who can ship. A model that only lives in a notebook helps nobody, so interviewers ask how you would deploy it, how you would know it…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/mlops/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-mlops.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MLOps and model deployment: Topic · MLOps and system design">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/mlops";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"MLOps and model deployment","description":"Companies hire people who can ship. A model that only lives in a notebook helps nobody, so interviewers ask how you would deploy it, how you would know it…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/mlops/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · MLOps and system design</p>
+<h1>MLOps and model deployment</h1>
+<p class="lead">Companies hire people who can ship. A model that only lives in a notebook helps nobody, so interviewers ask how you would deploy it, how you would know it still works next month, and what you would do when it quietly gets worse. They listen for four ideas without prompting: reproducibility, safe release, monitoring and ownership.</p>
+<p><a class="btn primary big" href="../../#/topic/mlops">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>From notebook to product <span class="muted small">· 10 steps</span></li><li>Serving a model <span class="muted small">· 10 steps</span></li><li>Releasing and monitoring <span class="muted small">· 10 steps</span></li><li>Pipelines, CI/CD and interview level <span class="muted small">· 11 steps</span></li><li>Deeper: lineage and point-in-time data <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: fraud scoring for card payments <span class="muted small">· 11 steps</span></li><li>Interview drill: MLOps <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Walk me through taking a model from a notebook to production. <span class="lv lv-medium">Medium</span></li><li>How do you monitor a model in production? <span class="lv lv-medium">Medium</span></li><li>How would you serve a model that must answer in under 50 milliseconds? <span class="lv lv-hard">Hard</span></li><li>What is the difference between data drift and concept drift? <span class="lv lv-easy">Easy</span></li><li>What are experiment tracking and a model registry, and why do teams use them? <span class="lv lv-easy">Easy</span></li><li>How is CI/CD for machine learning different from CI/CD for ordinary software? <span class="lv lv-easy">Easy</span></li><li>How do you choose between batch, online and streaming inference? <span class="lv lv-medium">Medium</span></li><li>Explain shadow deployment, canary release and A/B testing for models, and how rollback works. <span class="lv lv-medium">Medium</span></li><li>What is training-serving skew, and how do you prevent it? <span class="lv lv-hard">Hard</span></li><li>Your model accuracy seems to have dropped in production, but labels arrive weeks late. How do you investigate and decide whether to retrain? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=mlops">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/fraud-detection">Card fraud detection</a></li><li><a href="../../#/project/model-api">Model as a production API</a></li><li><a href="../../#/project/ml-pipeline">Training pipeline with monitoring</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Companies hire people who can ship. A model that only lives in a notebook helps nobody, so interviewers ask how you would deploy it, how you would know it still works next month, and what you would do when it quietly gets worse. They listen for four ideas without prompting: <strong>reproducibility</strong>, <strong>safe release</strong>, <strong>monitoring</strong> and <strong>ownership</strong>.</p>
+<h2>The lifecycle</h2>
+<p>Data, training, evaluation, packaging, deployment, monitoring and retraining form a loop, not a line. MLOps is the practice of making each step repeatable and, where it pays, automated, in the same way DevOps did for ordinary software. Start small: version everything and automate the step that hurts most, rather than building a platform on day one.</p>
+<h2>Reproducibility</h2>
+<p>A result you cannot rebuild is a result you cannot trust or debug. Four things must be recorded for every run:</p>
+<ul><li><strong>Code</strong> in Git, as a commit.</li><li><strong>Data</strong> as a versioned snapshot (DVC or a data catalogue).</li><li><strong>Configuration</strong>: hyperparameters, seeds, feature lists.</li><li><strong>Environment</strong>: a container image with pinned library versions.</li></ul>
+<p>An <strong>experiment tracker</strong> stores parameters, metrics and artefacts per run; a <strong>model registry</strong> stores approved versions and which one is live. <strong>Lineage</strong> links each model back to its commit, snapshot and pipeline version, so a bug in a cleaning step becomes a query (&quot;which models used it?&quot;) rather than a guess.</p>
+<p>Worked example: model v7 has AUC 0.842. Re-running its recorded commit, snapshot v14, config and image gives 0.842 again. Swapping only the snapshot to v15 gives 0.851. Because only the data changed, the difference is due to the data.</p>
+<h2>Serving patterns</h2>
+<table><tr><th>Pattern</th><th>Use when</th><th>Example</th></tr><tr><td>Batch</td><td>Predictions can be precomputed</td><td>Nightly churn scores</td></tr><tr><td>Online API</td><td>Response needed in milliseconds</td><td>Fraud check at payment</td></tr><tr><td>Streaming</td><td>Continuous events</td><td>Sensor anomaly detection</td></tr><tr><td>Edge</td><td>No network, privacy, or hard real time</td><td>In-vehicle perception</td></tr></table>
+<p>A typical online stack is a small web service inside a container, on Kubernetes or a managed endpoint. Load the model once at start-up, validate inputs, preprocess exactly as in training, and log the inputs, model version, prediction and a request id for every call.</p>
+<h2>Latency percentiles</h2>
+<p>Averages hide pain, so teams track p50, p95 and p99. Worked example: 20 sorted latencies, 12, 13, 13, 14, 14, 15, 15, 15, 16, 16, 17, 17, 18, 18, 19, 20, 22, 25, 90 and 400 ms. With the nearest-rank rule (position ⌈p × n⌉), p50 is the 10th value, <strong>16 ms</strong>; p95 is the 19th, <strong>90 ms</strong>; p99 is the 20th, <strong>400 ms</strong>. The mean is 789 ÷ 20 = <strong>39.45 ms</strong>, more than twice what a typical user waited.</p>
+<h2>Safe releases</h2>
+<ul><li><strong>Shadow:</strong> the new model runs on live traffic, but its answers are only logged, so no user sees them.</li><li><strong>Canary:</strong> a small share of traffic goes to it, with alerts and a fast rollback.</li><li><strong>A/B test:</strong> measure the business effect of each version.</li><li>An <strong>evaluation gate</strong> in CI/CD blocks promotion if the candidate is worse than production on a fixed evaluation set, overall and per slice.</li></ul>
+<p>Size a canary with arithmetic: 5% of 2,000,000 daily transactions is 100,000; at a 0.1% fraud rate that is 100 frauds a day, so seeing 500 takes 5 days plus label delay.</p>
+<h2>Monitoring and drift</h2>
+<p>Monitor four layers: the <strong>service</strong> (latency, errors, throughput), the <strong>data</strong> (schema, nulls, ranges, row counts, drift), the <strong>predictions</strong> (score distribution, flag rate) and the <strong>outcome</strong> (real accuracy once labels arrive). Each alert needs a threshold, an owner and a runbook.</p>
+<p><strong>Data drift</strong> is a change in the inputs; <strong>concept drift</strong> is a change in the relation between inputs and target. The <strong>population stability index</strong> measures input drift: PSI = Σ (a − e) × ln(a / e) over bins, with e the training share and a the live share. Below 0.1 is usually stable, above 0.25 is significant.</p>
+<p>Worked example: training shares 0.5, 0.3, 0.2 and live shares 0.3, 0.3, 0.4 give (−0.2) × ln(0.6) = 0.102, then 0, then 0.2 × ln(2) = 0.139. PSI = <strong>0.241</strong>: close to the line, so investigate the upstream change before retraining.</p>
+<p>When labels are late (loan defaults, chargebacks), watch input drift, the score distribution and proxy metrics in the meantime, and let labels <strong>mature</strong> before training on them.</p>
+<h2>Two failure modes to name</h2>
+<ul><li><strong>Training-serving skew:</strong> a feature is computed differently online and offline, for example SQL in training and Python in serving with different null handling. Define each feature once, or use a feature store, and log online features to compare.</li><li><strong>Leakage:</strong> training data contains information not available at prediction time. A point-in-time join takes the latest feature value <strong>at or before</strong> each event; joining today’s values leaks the future.</li></ul>
+<h2>Choosing a threshold by cost</h2>
+<p>With 2,000 frauds among 2,000,000 daily transactions, a miss costing 100 and a false alarm costing 2: threshold A catches 1,600 and flags 6,000 (4,400 false alarms), costing 40,000 + 8,800 = <strong>48,800</strong>; threshold B catches 1,800 and flags 20,000 (18,200 false alarms), costing 20,000 + 36,400 = <strong>56,400</strong>. The model is the same; the business decision is the threshold.</p>
+<h2>Common mistakes</h2>
+<ul><li>Fitting a scaler or encoder on all rows before the split.</li><li>Random splits on time-ordered data.</li><li>Serving features in a different order or unit from training.</li><li>Watching only the mean latency or only overall accuracy, so tails and weak slices hide.</li><li>Auto-promoting a model whose gate scored it on data from the same broken pipeline.</li><li>Alerts with no owner, which become noise and are ignored.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Live AUC is far below offline AUC. What do you suspect first? <em>Leakage or training-serving skew: compare the features seen online with those used in training.</em></li><li>Why can a candidate with better overall recall still fail the gate? <em>A slice, such as new customers, may have dropped more than the gate allows.</em></li><li>Labels arrive in 60 days. What do you monitor until then? <em>Input drift, the score distribution and proxy metrics such as the flag rate.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/mlops">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

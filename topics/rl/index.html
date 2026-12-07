@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reinforcement learning basics: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Supervised learning is told the right answer for each example. Reinforcement learning (RL) is not: an agent acts in an environment, observes a state, chooses…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/rl/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Reinforcement learning basics">
+<meta property="og:description" content="Supervised learning is told the right answer for each example. Reinforcement learning (RL) is not: an agent acts in an environment, observes a state, chooses…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/rl/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-rl.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reinforcement learning basics: Topic · Core machine learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/rl";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Reinforcement learning basics","description":"Supervised learning is told the right answer for each example. Reinforcement learning (RL) is not: an agent acts in an environment, observes a state, chooses…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/rl/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Core machine learning</p>
+<h1>Reinforcement learning basics</h1>
+<p class="lead">Supervised learning is told the right answer for each example. Reinforcement learning (RL) is not: an agent acts in an environment, observes a state, chooses an action and receives a reward, a single number saying how good that step was. Over many interactions it must discover a policy, a rule from states to actions, that maximises the long-term total reward. Two features make this hard. Rewards are often delayed, so the agent must work out which earlier actions deserve the credit. And the agent&#39;s own choices decide what data it sees, so it must explore to find out whether untried actions are better.</p>
+<p><a class="btn primary big" href="../../#/topic/rl">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Learning by trial and reward <span class="muted small">· 11 steps</span></li><li>Returns and discounting <span class="muted small">· 11 steps</span></li><li>Q-learning on a small world <span class="muted small">· 11 steps</span></li><li>Exploration versus exploitation <span class="muted small">· 11 steps</span></li><li>Deeper: policies, DQN and when RL fits <span class="muted small">· 11 steps</span></li><li>Debugging RL code <span class="muted small">· 11 steps</span></li><li>Case study: choosing the best headline <span class="muted small">· 12 steps</span></li><li>Interview drill: reinforcement learning <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain Q-learning. <span class="lv lv-medium">Medium</span></li><li>What is the exploration-exploitation trade-off and how do you handle it? <span class="lv lv-medium">Medium</span></li><li>When would you use reinforcement learning, and when not? <span class="lv lv-hard">Hard</span></li><li>What are the main components of a reinforcement learning problem? <span class="lv lv-easy">Easy</span></li><li>What does the discount factor gamma do? <span class="lv lv-easy">Easy</span></li><li>What is the difference between value-based and policy-based methods? <span class="lv lv-easy">Easy</span></li><li>What is the difference between on-policy and off-policy learning? <span class="lv lv-medium">Medium</span></li><li>How does a Deep Q-Network work, and which tricks make it stable? <span class="lv lv-medium">Medium</span></li><li>You are designing the reward for a warehouse robot. What can go wrong, and how do you design it well? <span class="lv lv-hard">Hard</span></li><li>Your RL agent is not learning. How do you debug it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=rl">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Game-playing agents that beat human champions at Go, chess and video games</li><li>Bandit algorithms that choose headlines, adverts and recommendations online</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/rl-agent">Train a reinforcement-learning agent</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>Learning by trial and reward</h2>
+<p>Supervised learning is told the right answer for each example. Reinforcement learning (RL) is not: an <strong>agent</strong> acts in an <strong>environment</strong>, observes a <strong>state</strong>, chooses an <strong>action</strong> and receives a <strong>reward</strong>, a single number saying how good that step was. Over many interactions it must discover a <strong>policy</strong>, a rule from states to actions, that maximises the long-term total reward. Two features make this hard. Rewards are often <strong>delayed</strong>, so the agent must work out which earlier actions deserve the credit. And the agent&#39;s own choices decide what data it sees, so it must <strong>explore</strong> to find out whether untried actions are better.</p>
+<h2>Returns and discounting</h2>
+<p>The <strong>return</strong> from step t is G = r_t + γ r_{t+1} + γ² r_{t+2} + …, with a discount factor γ between 0 and 1. A small γ makes the agent short-sighted; γ close to 1 makes it plan far ahead. Discounting also keeps the return finite in endless tasks: a reward of 1 forever with γ = 0.9 sums to 1 / (1 − 0.9) = 10. The <strong>Markov property</strong> assumes the state holds everything needed to predict what happens next.</p>
+<h3>Worked example: returns backwards</h3>
+<p>Rewards [0, 0, 1, 0, 5] with γ = 0.9. Using G = r + γG from the end: 5, then 4.5, then 1 + 4.05 = 5.05, then 4.545, then about 4.09 for the first step. One backward pass gives every step&#39;s return. With γ = 0.5 the first step&#39;s return falls to 0.5625: the distant reward of 5 matters far less.</p>
+<h2>Values and Q-learning</h2>
+<p>The value V(s) is the expected return from state s under a policy; Q(s, a) is the expected return of taking action a in s and then following the policy. If you knew the optimal Q, acting greedily on it would be optimal. Q-learning estimates it from experience:</p>
+<pre><code>target = r + gamma * Q[s2].max() * (1 - done)
+Q[s, a] += alpha * (target - Q[s, a])</code></pre>
+<p>The bracket is the <strong>temporal-difference (TD) error</strong>: what happened minus what was expected. The target uses the best next action whatever the agent actually does, so Q-learning is <strong>off-policy</strong>. <strong>SARSA</strong> uses the action actually taken next, which makes it <strong>on-policy</strong> and more cautious when exploration is risky. At a terminal state the future term must be zero.</p>
+<h3>Worked example: value travelling back</h3>
+<p>A corridor with cells 0 and 1 before a goal; entering the goal gives +1 and ends the episode. All Q start at 0, α = 0.5, γ = 0.9, and the agent always moves right. Episode 1: Q(0, right) stays 0 and Q(1, right) becomes 0.5. Episode 2: Q(0, right) = 0.5 × 0.9 × 0.5 = 0.225 and Q(1, right) = 0.75. Episode 3: Q(0, right) = 0.225 + 0.5 × (0.675 − 0.225) = 0.45. The reward spreads back one cell per episode, towards the true values of 0.9 and 1.</p>
+<p>On the same step, the two methods can disagree. With Q(s, a) = 1, reward 0 and next-state values of 2.0 (greedy) and 0.0 (taken by exploration), Q-learning moves Q to 1.4 while SARSA moves it to 0.5.</p>
+<h2>Exploration</h2>
+<p>With <strong>ε-greedy</strong>, the agent picks a random action with probability ε and the best-known one otherwise; ε usually decays to a small floor. <strong>UCB</strong> adds an uncertainty bonus √(2 ln t / n) that is large for rarely tried actions: after 100 pulls, an arm with mean 0.25 from 20 pulls scores 0.93 and beats one with mean 0.30 from 80 pulls (0.64). <strong>Thompson sampling</strong> keeps a belief, such as Beta(1 + successes, 1 + failures), samples from each and picks the largest.</p>
+<h2>Bandits</h2>
+<p>A <strong>bandit</strong> has one state and several arms, so actions do not change the future. Headlines, adverts and some recommendations fit this. Compared with a fixed A/B/C split, a bandit wastes less traffic: with true click rates of 5%, 4% and 3% and 30,000 visitors, an even split earns 1,200 clicks against 1,500 for always showing the best, a regret of 300. A <strong>contextual bandit</strong> adds features such as device or time of day.</p>
+<h2>Scaling up</h2>
+<table><tr><th>Idea</th><th>Example</th><th>Notes</th></tr><tr><td>Neural network for Q</td><td>DQN</td><td>Replay buffer and target network for stability</td></tr><tr><td>Learn the policy directly</td><td>REINFORCE, PPO</td><td>Handles continuous actions; subtract a baseline to cut variance</td></tr><tr><td>Actor-critic</td><td>A policy plus a value estimate</td><td>The critic&#39;s TD error guides the actor</td></tr></table>
+<p>Max over noisy estimates overestimates values; double Q-learning picks the action with one estimate and evaluates it with another. Learning only from logs (offline RL) risks trusting values of actions that were rarely tried.</p>
+<h2>Reward design</h2>
+<p>Agents optimise exactly what they are paid for. A robot paid for each step closer to a goal can earn forever by stepping back and forth. <strong>Potential-based shaping</strong>, F = γΦ(s′) − Φ(s), stops loops from paying (with γ = 1 a loop earns exactly zero), so it speeds learning without changing the best policy.</p>
+<h2>Common mistakes</h2>
+<ul><li>Bootstrapping from the next state after the episode has ended.</li><li>Leaving ε on during evaluation, or setting it to 0 with all Q equal, so ties always pick action 0.</li><li>Off-by-one discounting: starting the exponent at 1 halves a return with γ = 0.5.</li><li>Trusting one seed&#39;s learning curve; results vary widely between runs.</li><li>Celebrating a rising reward without watching the behaviour that earned it.</li><li>Using RL where supervised learning or a bandit would do.</li></ul>
+<h2>Check yourself</h2>
+<ol><li>Rewards [1, 1, 1, 1] with γ = 0.5: what is the return? <em>1 + 0.5 + 0.25 + 0.125 = 1.875.</em></li><li>Q = 2, r = 1, γ = 0.9, max next Q = 5, α = 0.1: what is the new Q? <em>The target is 5.5, so Q = 2 + 0.1 × 3.5 = 2.35.</em></li><li>Why is Q-learning off-policy? <em>Its target uses the best next action, not the one the exploring agent actually takes.</em></li></ol></article>
+<p><a class="btn primary big" href="../../#/topic/rl">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

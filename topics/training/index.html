@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Training and debugging models: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Senior interviewers care less about theory than about whether you can make a model train, and debugging stories carry a lot of weight. Expect to explain the…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/training/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Training and debugging models">
+<meta property="og:description" content="Senior interviewers care less about theory than about whether you can make a model train, and debugging stories carry a lot of weight. Expect to explain the…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/training/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-training.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Training and debugging models: Topic · Deep learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/training";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Training and debugging models","description":"Senior interviewers care less about theory than about whether you can make a model train, and debugging stories carry a lot of weight. Expect to explain the…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/training/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deep learning</p>
+<h1>Training and debugging models</h1>
+<p class="lead">Senior interviewers care less about theory than about whether you can make a model train, and debugging stories carry a lot of weight. Expect to explain the training loop, choose an optimiser and learning-rate schedule, read loss curves, estimate memory, and walk through what you do when the loss will not fall.</p>
+<p><a class="btn primary big" href="../../#/topic/training">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>The training loop <span class="muted small">· 10 steps</span></li><li>Optimisers and learning rates <span class="muted small">· 10 steps</span></li><li>Reading curves and debugging <span class="muted small">· 10 steps</span></li><li>Transfer learning and interview level <span class="muted small">· 11 steps</span></li><li>Under the hood: Adam, memory and schedules <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: spotting defects on a production line <span class="muted small">· 12 steps</span></li><li>Interview drill: training in practice <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Your model’s loss is not decreasing. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>How do you choose and tune hyperparameters? <span class="lv lv-medium">Medium</span></li><li>What is transfer learning and when would you fine-tune instead of training from scratch? <span class="lv lv-medium">Medium</span></li><li>What is early stopping, and how does it work? <span class="lv lv-easy">Easy</span></li><li>What is data augmentation, and when does it help? <span class="lv lv-easy">Easy</span></li><li>What should you save in a checkpoint so that you can resume training properly? <span class="lv lv-easy">Easy</span></li><li>How do learning-rate schedules and warm-up work, and why do they matter? <span class="lv lv-medium">Medium</span></li><li>What is mixed-precision training and what are its benefits and risks? <span class="lv lv-medium">Medium</span></li><li>Your training loss suddenly turns into NaN halfway through training. How do you find the cause? <span class="lv lv-hard">Hard</span></li><li>What are the main ways to train a model across multiple GPUs, and what pitfalls should you watch for? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=training">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/lora-summariser">Fine-tune a summariser with LoRA</a></li><li><a href="../../#/project/text-classifier">Text classification: baseline to transformer</a></li><li><a href="../../#/project/image-classifier">Image classifier with transfer learning</a></li><li><a href="../../#/project/object-detector">Real-time object detector</a></li><li><a href="../../#/project/segmentation">Semantic segmentation with U-Net</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Senior interviewers care less about theory than about whether you can make a model train, and debugging stories carry a lot of weight. Expect to explain the training loop, choose an optimiser and learning-rate schedule, read loss curves, estimate memory, and walk through what you do when the loss will not fall.</p>
+<h2>The training loop</h2>
+<p>Every framework repeats five steps per batch: forward pass, loss, <code>backward()</code> to compute gradients, <code>step()</code> to update the weights, and <code>zero_grad()</code> to clear the gradients, which PyTorch otherwise accumulates. One pass over the data is an <strong>epoch</strong>; one update is a <strong>step</strong>. Use <code>model.train()</code> while training and <code>model.eval()</code> plus <code>torch.no_grad()</code> while validating, so dropout and batch norm behave correctly and no graph is stored.</p>
+<p>Schedules are defined in steps, so count them. With 50,000 samples and batch 128 there are 390 full batches plus one of 80: 391 steps per epoch, 3,910 for ten epochs.</p>
+<h2>Optimisers and learning rates</h2>
+<ul><li><strong>SGD with momentum</strong> keeps a velocity <code>v = 0.9v + g</code>. In a consistent direction it approaches g / (1 − 0.9), ten times the plain step; when gradients flip sign they cancel. Simple and strong for vision.</li><li><strong>Adam</strong> keeps running averages of the gradient (m) and its square (v) and steps by <code>lr × m̂ / (sqrt(v̂) + ε)</code>, so every weight gets its own step size. Bias correction (m̂ = m / (1 − 0.9ᵗ)) fixes the zero start.</li><li><strong>AdamW</strong> applies weight decay directly to the weights instead of through the adaptive gradient; it is the default for transformers.</li></ul>
+<p>The <strong>learning rate</strong> matters most: search it on a log scale (1e-5, 1e-4, 1e-3, 1e-2). <strong>Warm-up</strong> raises it gradually at the start, when gradients are unreliable; <strong>cosine decay</strong> lowers it smoothly afterwards, reaching half the peak at the midpoint.</p>
+<h3>Worked example: Adam’s first step</h3>
+<p>Gradient 0.5, learning rate 0.001. Then m = 0.1 × 0.5 = 0.05 and v = 0.001 × 0.25 = 0.00025. Corrected, m̂ = 0.5 and v̂ = 0.25, so the step is 0.001 × 0.5 / 0.5 = 0.001. Without correction it would be 0.001 × 0.05 / 0.0158 ≈ 0.0032, more than three times too large. With a gradient of 50 the corrected first step is still 0.001: Adam responds to the gradient’s consistency, not its scale, which is why it needs less tuning than SGD.</p>
+<h2>Reading loss curves</h2>
+<ul><li>Training falls, validation rises: <strong>overfitting</strong>. Keep the best checkpoint (early stopping with patience), add data, augmentation or regularisation.</li><li>Both flat and high: <strong>underfitting</strong>, a bug, or a learning rate that is too low.</li><li>Wild oscillation: learning rate too high. <strong>NaN</strong>: rate too high, <code>log(0)</code>, division by zero or exploding gradients.</li><li>Validation slightly below training is not necessarily a bug: dropout is active in training and the training loss is averaged while the weights improve.</li></ul>
+<h3>Worked example: a training log</h3>
+<p>Validation losses by epoch are 1.25, 0.90, 0.78, 0.76, 0.80 and 0.88, while training loss falls from 1.20 to 0.22. The best epoch is 4. With patience 2, epochs 5 and 6 fail to improve, so training stops after epoch 6 and the epoch 4 checkpoint is restored; with patience 1 it would stop after epoch 5.</p>
+<h2>A debugging routine</h2>
+<ol><li><strong>Overfit one small batch.</strong> A correct pipeline drives the loss near zero on ten examples; if not, there is a bug.</li><li><strong>Look at the data</strong> after preprocessing: are inputs and labels aligned, scaled, shuffled?</li><li><strong>Check the loss</strong> matches the output layer: <code>CrossEntropyLoss</code> expects raw logits, so no softmax before it. A K-class model should start near ln(K).</li><li><strong>Sweep the learning rate</strong> and watch <strong>gradient norms</strong>; clip by norm if they explode. Clipping [6, 8] to a norm of 5 gives [3, 4], keeping the direction.</li><li><strong>Check modes and checkpoints:</strong> switch back to <code>train()</code> each epoch, and restore optimiser and scheduler state when resuming.</li></ol>
+<h2>Memory and scale</h2>
+<p>Training in float32 with Adam stores 16 bytes per parameter: weights, gradients and two moments. A 1-billion-parameter model needs 16 GB before activations. <strong>Mixed precision</strong> cuts memory and time (with loss scaling so tiny float16 gradients do not underflow); <strong>gradient checkpointing</strong> recomputes activations to save memory; <strong>gradient accumulation</strong> simulates a large batch, as long as each loss is divided by the number of accumulation steps. The effective batch is per-GPU batch × GPUs × accumulation steps; when it grows, a common heuristic scales the learning rate in proportion and lengthens warm-up.</p>
+<h2>Transfer learning</h2>
+<p>Start from a pre-trained model. With little data, freeze the backbone and train a new head (for 5 classes on 2,048 features that is just 10,245 parameters); with more, unfreeze and fine-tune with a much lower rate, to avoid destroying what was learned. <strong>LoRA</strong> trains two low-rank matrices beside a frozen weight: rank 8 on a 4,096 × 4,096 matrix is 65,536 parameters, about 0.4% of it.</p>
+<h2>Common mistakes</h2>
+<ul><li>Never calling <code>zero_grad()</code>, so gradients pile up across steps.</li><li>Evaluating in train mode, or never switching back to train mode.</li><li><code>shuffle=False</code> on data sorted by class.</li><li>Summing accumulated losses without dividing.</li><li>Choosing hyperparameters on the test set, or comparing single runs without checking seed-to-seed noise.</li><li>Leaky splits: photos of the same object on both sides, or normalisation fitted on all data.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>8 GPUs, 32 samples each, 4 accumulation steps: what is the effective batch? <em>1,024.</em></li><li>The loss is flat from step one and the model cannot overfit ten examples. Tuning or bug? <em>A bug: check data, labels, loss and that the optimiser holds the model’s parameters.</em></li><li>Why does AdamW differ from Adam with an L2 penalty? <em>Adam rescales the penalty’s gradient per weight; AdamW applies the decay to the weights directly.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/training">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

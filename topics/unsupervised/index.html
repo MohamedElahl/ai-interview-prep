@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unsupervised learning: clustering and PCA: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="Unsupervised learning finds structure in data that has no target column. Nobody tells the algorithm which customers belong together or which readings are…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/unsupervised/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Unsupervised learning: clustering and PCA">
+<meta property="og:description" content="Unsupervised learning finds structure in data that has no target column. Nobody tells the algorithm which customers belong together or which readings are…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/unsupervised/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-unsupervised.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Unsupervised learning: clustering and PCA: Topic · Core machine learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/unsupervised";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Unsupervised learning: clustering and PCA","description":"Unsupervised learning finds structure in data that has no target column. Nobody tells the algorithm which customers belong together or which readings are…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/unsupervised/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Core machine learning</p>
+<h1>Unsupervised learning: clustering and PCA</h1>
+<p class="lead">Unsupervised learning finds structure in data that has no target column. Nobody tells the algorithm which customers belong together or which readings are unusual; it works from similarity, usually a distance between rows. The two workhorses are clustering (group similar rows) and dimensionality reduction (describe each row with fewer numbers). Both are used for exploration, for segmentation that a business can act on, as preprocessing before a supervised model, and for spotting anomalies.</p>
+<p><a class="btn primary big" href="../../#/topic/unsupervised">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Learning without answers <span class="muted small">· 11 steps</span></li><li>k-means step by step <span class="muted small">· 11 steps</span></li><li>Choosing k and judging clusters <span class="muted small">· 11 steps</span></li><li>PCA: fewer numbers, most of the information <span class="muted small">· 11 steps</span></li><li>Deeper: other clusterers and anomalies <span class="muted small">· 11 steps</span></li><li>Debugging unsupervised workflows <span class="muted small">· 11 steps</span></li><li>Case study: segmenting online shoppers <span class="muted small">· 12 steps</span></li><li>Interview drill: unsupervised learning <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain k-means and its weaknesses. <span class="lv lv-easy">Easy</span></li><li>What is PCA and when would you use it? <span class="lv lv-medium">Medium</span></li><li>How would you detect anomalies when you have no labels? <span class="lv lv-hard">Hard</span></li><li>What is the difference between supervised and unsupervised learning? Give examples. <span class="lv lv-easy">Easy</span></li><li>How does hierarchical clustering work, and what is a dendrogram? <span class="lv lv-easy">Easy</span></li><li>How do you choose the number of clusters? <span class="lv lv-medium">Medium</span></li><li>Compare k-means, DBSCAN and Gaussian mixture models. <span class="lv lv-medium">Medium</span></li><li>Compare PCA with t-SNE and UMAP for visualising high-dimensional data. <span class="lv lv-medium">Medium</span></li><li>You cluster customers but the clusters look unstable and meaningless. How do you diagnose and improve the result? <span class="lv lv-hard">Hard</span></li><li>Distances become less meaningful in high dimensions. What does that mean for clustering and what do you do? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=unsupervised">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Customer segmentation for marketing and product decisions</li><li>Fraud and equipment-fault detection where no labels exist</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/customer-segmentation">Customer segmentation</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>Learning without labels</h2>
+<p>Unsupervised learning finds structure in data that has no target column. Nobody tells the algorithm which customers belong together or which readings are unusual; it works from <strong>similarity</strong>, usually a distance between rows. The two workhorses are <strong>clustering</strong> (group similar rows) and <strong>dimensionality reduction</strong> (describe each row with fewer numbers). Both are used for exploration, for segmentation that a business can act on, as preprocessing before a supervised model, and for spotting anomalies.</p>
+<p>Because there is no answer key, the hard part is not running the algorithm but judging the result: are the groups real, stable and useful?</p>
+<h2>Distance and scaling</h2>
+<p>Euclidean distance between (1, 2) and (4, 6) is √(3² + 4²) = 5. Distances are only meaningful when features are on comparable scales.</p>
+<p><strong>Worked example: what scaling does.</strong> Customer A is 25 years old with an income of 50,000; B is 60 with 51,000; C is 26 with 58,000. Raw distances: A–B ≈ 1,001 and A–C ≈ 8,000, so A looks like B, although B is 35 years older. After standardising (age sd 15, income sd 10,000) A–B ≈ 2.34 and A–C ≈ 0.80, so A is now nearest to C. The units, not the meaning, decided the first answer. Standardise numeric features, log-transform heavily skewed ones such as spend, and never feed arbitrary category codes (1 = UK, 2 = France) into a distance as if they were numbers.</p>
+<h2>k-means</h2>
+<ol><li>Pick k starting centres.</li><li>Assign each point to its nearest centre.</li><li>Move each centre to the mean of its points.</li><li>Repeat until nothing changes.</li></ol>
+<p>It minimises <strong>inertia</strong>, the sum of squared distances from each point to its centre.</p>
+<p><strong>Worked example: k-means by hand.</strong> One feature, points 1, 2, 9 and 10, starting centres 0 and 12. Points 1 and 2 go to the first centre and 9 and 10 to the second. The centres move to 1.5 and 9.5. Nothing changes on the next pass, so the algorithm stops. Inertia = 0.5² × 4 = 1. In two dimensions with a poor start the same loop can take a few iterations: points may switch cluster as the centres move, until an assignment step changes nothing.</p>
+<p>Weaknesses: you must choose k; it assumes round clusters of similar size; it is sensitive to scale and outliers, because centres are means and distances are squared; and the result depends on the start. Use <code>k-means++</code> initialisation, several restarts (<code>n_init</code>) and a fixed <code>random_state</code>.</p>
+<pre><code>from sklearn.cluster import KMeans
+km = KMeans(n_clusters=4, n_init=10, random_state=0).fit(X)
+km.labels_, km.inertia_</code></pre>
+<h2>Choosing k</h2>
+<p>The best achievable inertia falls as k grows and reaches zero when every point is its own cluster, so the lowest inertia cannot be used to choose k.</p>
+<ul><li><strong>Elbow method</strong>: plot inertia against k and look for where the gains flatten. Inertia 1,000, 520, 300, 260, 235, 220 for k = 1 to 6 drops 48%, 42%, then only 13%, so k = 3.</li><li><strong>Silhouette</strong>: for each point, a is the mean distance to its own cluster and b the mean distance to the nearest other cluster; s = (b − a) / max(a, b), from −1 to 1. For clusters {1, 2, 3} and {8, 9}, the point 3 has a = 1.5, b = 5.5 and s ≈ 0.73. A negative value suggests the point sits in the wrong cluster.</li><li><strong>Business sense</strong>: can you name the groups, are they big enough to act on, and do they survive on a second sample?</li></ul>
+<h2>Other clustering methods</h2>
+<table><tr><th>Method</th><th>Good for</th><th>Watch out</th></tr><tr><td>Hierarchical</td><td>A tree of merges (dendrogram), small data</td><td>Slow on large data</td></tr><tr><td>DBSCAN</td><td>Arbitrary shapes, labels noise as −1</td><td>Choosing eps and min_samples</td></tr><tr><td>Gaussian mixture</td><td>Soft, elliptical clusters with probabilities</td><td>Assumes Gaussian shapes</td></tr></table>
+<p>DBSCAN on 1, 2, 3, 10, 11, 12, 25 with eps = 1.5 and min_samples = 3 finds two clusters and marks 25 as noise; with min_samples = 4 no point is dense enough and everything is noise.</p>
+<h2>PCA</h2>
+<p>PCA finds new axes, <strong>principal components</strong>, ordered by how much variance they capture. They are at right angles to each other and each is a linear mix of the original features. Use it to compress correlated features, to draw high-dimensional data in 2-D, and to speed up later models.</p>
+<p><strong>Worked example: how many components.</strong> Six standardised features give eigenvalues 3.0, 1.5, 0.6, 0.4, 0.3 and 0.2, which add up to about 6. The explained variance ratios are 0.50, 0.25, 0.10, 0.067, 0.05 and 0.033; cumulatively 0.50, 0.75, 0.85, 0.917, and so on. Keeping 80% needs 3 components, 90% needs 4, and a 2-D picture still shows 75% of the variance.</p>
+<pre><code>X = StandardScaler().fit_transform(X)
+pca = PCA(n_components=0.95).fit(X)
+np.cumsum(pca.explained_variance_ratio_)</code></pre>
+<p>Always <strong>standardise first</strong>, otherwise the feature with the largest units dominates. PCA keeps variance, not usefulness: a low-variance direction can be exactly what a classifier needs.</p>
+<h2>Anomalies without labels</h2>
+<p>Define &quot;unusual&quot; with domain experts, then score rows: distance to the nearest cluster centre, <strong>Isolation Forest</strong> (anomalies are separated by few random splits), or reconstruction error from PCA. A high score is a reason to look, not proof of fraud; review the top-ranked cases by hand.</p>
+<h2>Judging and using the result</h2>
+<p>Profile each cluster by its feature means and sizes, check stability on a resample, and test whether acting on the groups changes a business outcome. In an RFM segmentation of 50,000 shoppers, an &quot;at risk&quot; group of 15,000 customers spending 600 a year holds 9.0 m of 20.34 m total spend, about 44%, which makes winning them back the first campaign to try. Customers move between segments, so recompute them regularly.</p>
+<h2>Common mistakes</h2>
+<ul><li>Clustering unscaled features, or skewed features dominated by a few huge values.</li><li>Treating category codes as numbers.</li><li>Choosing the k with the lowest inertia.</li><li>Reading cluster numbers as an order or as stable names between runs.</li><li>Fitting the scaler or PCA on data you meant to hold out.</li><li>Claiming the data &quot;has 5 groups&quot; because k-means was asked for 5.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why does k-means need features on similar scales? <em>It uses distances, so the feature with the largest numeric range dominates.</em></li><li>A point has a = 2 and b = 8. What is its silhouette value? <em>(8 − 2) / 8 = 0.75.</em></li><li>Explained variance ratios are 0.6, 0.25, 0.1, 0.05. How many components reach 90%? <em>Three: 0.6 + 0.25 + 0.1 = 0.95.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/unsupervised">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

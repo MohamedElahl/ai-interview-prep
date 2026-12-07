@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantisation in depth: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="A trained network is millions of numbers, stored by default as 32-bit floats. Quantisation stores and computes with small integers instead, usually 8 bits…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/quantization/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Quantisation in depth">
+<meta property="og:description" content="A trained network is millions of numbers, stored by default as 32-bit floats. Quantisation stores and computes with small integers instead, usually 8 bits…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/quantization/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-quantization.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quantisation in depth: Topic · Deployment: C++, GPU, ECU and cloud">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/quantization";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Quantisation in depth","description":"A trained network is millions of numbers, stored by default as 32-bit floats. Quantisation stores and computes with small integers instead, usually 8 bits…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/quantization/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deployment: C++, GPU, ECU and cloud</p>
+<h1>Quantisation in depth</h1>
+<p class="lead">A trained network is millions of numbers, stored by default as 32-bit floats. Quantisation stores and computes with small integers instead, usually 8 bits. An int8 model is about 4 times smaller, moves a quarter of the data through memory, and runs on integer units that process more values per instruction. That makes it the standard step for CPUs, microcontrollers and accelerators, and 4-bit weights are what let large language models run on one GPU or a laptop. The price is a small rounding error on every value; good quantisation keeps the final accuracy drop within an agreed limit, and you always measure it.</p>
+<p><a class="btn primary big" href="../../#/topic/quantization">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why make numbers smaller? <span class="muted small">· 10 steps</span></li><li>Scale and zero point <span class="muted small">· 10 steps</span></li><li>PTQ, QAT and calibration <span class="muted small">· 10 steps</span></li><li>Fixed point and interview level <span class="muted small">· 11 steps</span></li><li>Symmetric, per-channel and the int32 accumulator <span class="muted small">· 12 steps</span></li><li>Fixed-point bugs and how to catch them <span class="muted small">· 12 steps</span></li><li>Case study: keyword spotting on a tiny chip <span class="muted small">· 12 steps</span></li><li>Interview drill: quantisation <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain post-training quantisation and quantisation-aware training. <span class="lv lv-medium">Medium</span></li><li>A quantised model is much less accurate than the float model. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>How would you run a model on a microcontroller without a floating-point unit? <span class="lv lv-hard">Hard</span></li><li>What is quantisation and why is it used? <span class="lv lv-easy">Easy</span></li><li>Compare FP32, FP16, bfloat16 and INT8. <span class="lv lv-easy">Easy</span></li><li>What are the scale and zero-point in affine quantisation? <span class="lv lv-easy">Easy</span></li><li>Explain per-tensor versus per-channel and symmetric versus asymmetric quantisation. <span class="lv lv-medium">Medium</span></li><li>What is the difference between dynamic and static quantisation, and between weight-only and full quantisation? <span class="lv lv-medium">Medium</span></li><li>Why is INT8 not always four times faster than FP32, and how do you estimate real gains? <span class="lv lv-medium">Medium</span></li><li>How would you quantise a large language model to 4-bit, and what do you worry about? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=quantization">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/edge-vision">Deploy a vision model on an edge device</a></li><li><a href="../../#/project/keyword-spotting">Keyword spotting on a microcontroller budget</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/gpu/">GPU memory for an LLM</a> · <a href="../../tools/quant/">Quantisation: size and speed</a></p>
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>A trained network is millions of numbers, stored by default as 32-bit floats. Quantisation stores and computes with small integers instead, usually 8 bits. An int8 model is about 4 times smaller, moves a quarter of the data through memory, and runs on integer units that process more values per instruction. That makes it the standard step for CPUs, microcontrollers and accelerators, and 4-bit weights are what let large language models run on one GPU or a laptop. The price is a small rounding error on every value; good quantisation keeps the final accuracy drop within an agreed limit, and you always measure it.</p>
+<h2>Affine quantisation</h2>
+<pre><code>q = clip(round(x / scale) + zero_point, qmin, qmax)
+x ≈ (q - zero_point) * scale</code></pre>
+<ul><li><code>scale = (xmax - xmin) / (qmax - qmin)</code> is the size of one integer step.</li><li>The <strong>zero point</strong> is the integer that represents 0.0 exactly. Padding and ReLU produce many exact zeros, so this matters.</li><li><strong>Symmetric</strong> (zero point 0, scale = max_abs ÷ 127) is used for weights. <strong>Asymmetric</strong> is used for activations such as ReLU outputs.</li><li><strong>Per-channel</strong> scales for convolution weights, <strong>per-tensor</strong> for activations.</li><li>Values outside the range <strong>saturate</strong> to the nearest limit. Inside the range, the error is at most half a step.</li></ul>
+<p>Worked example: a ReLU6 output in [0, 6] mapped to int8 has scale 6 ÷ 255 ≈ 0.02353 and zero point −128. The value 3.1 gives 3.1 ÷ 0.02353 = 131.75, rounded to 132, so q = 4; it comes back as 132 × 0.02353 ≈ 3.106. The value 7.0 saturates at q = 127 and comes back as 6.0.</p>
+<h2>Choosing the range</h2>
+<p>Weights are known, but activation ranges depend on data, so post-training quantisation runs a <strong>calibration set</strong> through the model. Range selection can use min and max, percentile clipping or entropy (KL) calibration. Outliers are expensive: if an activation normally lies in [0, 4] but once reached 400, a min/max range gives a step of 1.569 and errors up to 0.78 on typical values; clipping at 4 gives a step of 0.0157 and errors up to 0.0078, at the cost of saturating the rare outlier.</p>
+<h2>Two workflows</h2>
+<table><tr><th></th><th>Post-training (PTQ)</th><th>Quantisation-aware training (QAT)</th></tr><tr><td>Needs</td><td>A few hundred calibration samples</td><td>Training data and time</td></tr><tr><td>How</td><td>Measure activation ranges, pick scales</td><td>Simulate rounding during training</td></tr><tr><td>Use when</td><td>Accuracy drop is acceptable</td><td>PTQ loses too much, or below 8 bits</td></tr></table>
+<p>QAT rounds in the forward pass and uses the <strong>straight-through estimator</strong> in the backward pass, because rounding has a zero gradient almost everywhere. Fold batch normalisation into the preceding convolution first.</p>
+<h2>Integer-only inference</h2>
+<p>int8 × int8 products reach 16,384, and a convolution sums hundreds of them, so the sum lives in an <strong>int32 accumulator</strong>. It is then rescaled to the output scale. On integer hardware the real factor becomes an integer multiplier and a right shift.</p>
+<p>Worked example: input scale 0.02, weight scale 0.005, output scale 0.1 give a factor of 0.001, implemented as 33 ÷ 32768. An accumulator of 3,000 becomes (3,000 × 33 + 16,384) &gt;&gt; 15 = 3, which is 0.3, exactly 3,000 × 0.02 × 0.005. Tensors with different scales, such as the two inputs of a residual add, must be rescaled to a common scale before their integers are added.</p>
+<h2>Fixed point (Q format)</h2>
+<p>In Q15 an <code>int16</code> value <code>v</code> means <code>v / 32768</code>, from −1 up to just under 1. Multiply two Q15 values in 32 bits (the product is Q30), add 16,384 for rounding, shift right by 15 and saturate. Worked example: 0.75 × (−0.5) is 24,576 × (−16,384) = −402,653,184; adding 16,384 and shifting gives −12,288, which is −0.375.</p>
+<h2>Memory and speed arithmetic</h2>
+<p>A 25-million-weight model is 100 MB in float32 and 25 MB in int8. If each inference reads every weight once at 10 GB/s, that is 10 ms against 2.5 ms of memory traffic alone. On a 128 KB microcontroller, add up every buffer alive at once (activations, audio, features) and leave room for the stack.</p>
+<h2>Debugging accuracy loss</h2>
+<ol><li>Compare float and quantised outputs layer by layer to find the first divergence.</li><li>Check that the calibration set is representative of deployment.</li><li>Try per-channel weights and a clipped range.</li><li>Keep the first, last or other sensitive layers in higher precision.</li><li>Move to QAT.</li></ol>
+<h2>Common mistakes</h2>
+<ul><li>A 16-bit accumulator that wraps on real data: four products of 9,000 become −29,536.</li><li>Casting with <code>(int8_t)</code>, which wraps 200 to −56, instead of saturating.</li><li>Truncating shifts in C where the reference rounds to nearest, giving off-by-one outputs.</li><li>Calibrating on clean or narrow data, then deploying in noise or darkness.</li><li>Adding integers that have different scales.</li><li>Saying &quot;int8 is lossless&quot;; report the measured drop on representative data.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why must 0.0 map exactly to an integer? <em>Padding and ReLU zeros would otherwise carry an error everywhere.</em></li><li>PTQ loses too much accuracy. What do you try, in order? <em>Better calibration and per-channel scales, mixed precision for sensitive layers, then QAT.</em></li><li>What is the symmetric int8 scale for a largest absolute value of 12.7? <em>12.7 ÷ 127 = 0.1.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/quantization">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

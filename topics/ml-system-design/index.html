@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ML system design: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Mid-level and senior interviews include a 45-minute open design question: &quot;Design a recommendation feed&quot;, &quot;Design fraud detection&quot;. There is no single right…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/ml-system-design/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="ML system design">
+<meta property="og:description" content="Mid-level and senior interviews include a 45-minute open design question: &quot;Design a recommendation feed&quot;, &quot;Design fraud detection&quot;. There is no single right…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/ml-system-design/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-ml-system-design.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ML system design: Topic · MLOps and system design">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/ml-system-design";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"ML system design","description":"Mid-level and senior interviews include a 45-minute open design question: \"Design a recommendation feed\", \"Design fraud detection\". There is no single right…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/ml-system-design/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · MLOps and system design</p>
+<h1>ML system design</h1>
+<p class="lead">Mid-level and senior interviews include a 45-minute open design question: &quot;Design a recommendation feed&quot;, &quot;Design fraud detection&quot;. There is no single right answer. Interviewers score structure (a clear path), trade-offs (what each choice costs), depth where they probe, and communication (thinking aloud and inviting corrections). Naming a model in the first minute is the most common way to lose points.</p>
+<p><a class="btn primary big" href="../../#/topic/ml-system-design">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>1</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Start with the problem <span class="muted small">· 10 steps</span></li><li>Data and features <span class="muted small">· 10 steps</span></li><li>Architecture patterns <span class="muted small">· 10 steps</span></li><li>Evaluate, operate and interview level <span class="muted small">· 11 steps</span></li><li>Deeper: back-of-envelope estimates <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: homepage recommendations <span class="muted small">· 11 steps</span></li><li>Interview drill: ML system design <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Design a recommendation system for an e-commerce app. <span class="lv lv-hard">Hard</span></li><li>Design a system that answers employee questions from internal company documents. <span class="lv lv-hard">Hard</span></li><li>How do you decide whether a problem needs machine learning at all? <span class="lv lv-easy">Easy</span></li><li>How do you start an ML system design question? <span class="lv lv-easy">Easy</span></li><li>How do you choose metrics for an ML system, offline versus online? <span class="lv lv-easy">Easy</span></li><li>Design a fraud detection system for card payments. <span class="lv lv-medium">Medium</span></li><li>Design a content moderation system for user posts. <span class="lv lv-medium">Medium</span></li><li>What is a feature store and when is it worth using? <span class="lv lv-medium">Medium</span></li><li>What is a feedback loop in a deployed ML system, and how can it cause problems? <span class="lv lv-medium">Medium</span></li><li>Design a predictive maintenance system for a fleet of vehicles using sensor data. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=ml-system-design">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/recsys">Two-stage recommender</a></li><li><a href="../../#/project/ml-pipeline">Training pipeline with monitoring</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Mid-level and senior interviews include a 45-minute open design question: &quot;Design a recommendation feed&quot;, &quot;Design fraud detection&quot;. There is no single right answer. Interviewers score <strong>structure</strong> (a clear path), <strong>trade-offs</strong> (what each choice costs), <strong>depth</strong> where they probe, and <strong>communication</strong> (thinking aloud and inviting corrections). Naming a model in the first minute is the most common way to lose points.</p>
+<h2>A framework you can reuse</h2>
+<ol><li><strong>Clarify.</strong> Goal, users, scale, latency, constraints. Ask before designing.</li><li><strong>Metrics.</strong> One business metric, one offline metric, guardrails.</li><li><strong>Data.</strong> Sources, labels, freshness, privacy, biases.</li><li><strong>Baseline.</strong> Rules or a simple model. State what it would achieve.</li><li><strong>Model.</strong> Features, architecture, training, why this over alternatives.</li><li><strong>Serving.</strong> Batch or online, latency budget, caching, cost.</li><li><strong>Evaluation.</strong> Offline split that respects time, then an A/B test.</li><li><strong>Monitoring and iteration.</strong> Drift, feedback loops, retraining.</li></ol>
+<p>Spend the first five minutes on steps 1 and 2. Say your assumptions aloud so the interviewer can correct them early.</p>
+<h2>Baselines earn their place</h2>
+<p>A baseline ships fast, sets the bar and shows whether complexity is worth it. Worked example: popular items reach recall@10 of 0.18, logistic regression 0.22 and a deep model 0.24 at ten times the serving cost. Logistic regression delivers two thirds of the total gain; the deep model must justify the last 0.02 in an A/B test.</p>
+<h2>Labels and their biases</h2>
+<p>Labels can be explicit (people label), implicit (clicks, purchases) or delayed (fraud confirmed weeks later). Watch for selection bias: a lender that approved 6,000 of 10,000 applicants has no outcome for the other 40%, so a model trained on approvals only has never seen how rejected applicants behave. Click data has position bias, because users can only click what was shown.</p>
+<h2>Patterns worth knowing</h2>
+<ul><li><strong>Two-stage retrieval and ranking</strong> for search and recommendations.</li><li><strong>Feature store</strong> for consistent offline and online features.</li><li><strong>RAG</strong> for question answering over documents, with permission-aware retrieval.</li><li><strong>Human in the loop</strong> for high-risk decisions and for labelling.</li><li><strong>Cascade:</strong> a cheap model handles easy cases, an expensive one the rest.</li></ul>
+<p>Worked example of a two-stage budget of 200 ms: 40 ms network, 10 ms retrieval of 500 candidates, 30 ms feature fetch, 5 batches of 100 at 8 ms (40 ms) for ranking, 5 ms for rules: <strong>125 ms</strong> in total. Ranking all 10 million items the same way would take 800 seconds.</p>
+<p>Stages multiply. If retrieval captures 70% of what the user would watch and the ranker puts 60% of that in the top 10, the system shows 0.42. Raising retrieval to 85% gives 0.51, more than raising the ranker to 70% (0.49).</p>
+<h2>Back-of-envelope numbers</h2>
+<p>A day has 86,400 seconds. Fifty million requests a day is about 579 per second; at three times for peak, 1,736. With 100 per replica and 30% headroom, 23 replicas. Twenty million 256-dimension float32 embeddings take 20.48 GB; int8 cuts that to 5.12 GB. Caches change the arithmetic: with 2 ms hits and 50 ms misses, an 80% hit rate gives 11.6 ms on average, a 50% hit rate 26 ms.</p>
+<h2>Evaluation</h2>
+<p>Offline metrics (recall@k, NDCG, AUC) on a <strong>time-based split</strong> filter ideas cheaply. NDCG rewards putting the most relevant items first: grades 2, 3, 0 give DCG 2 + 3 ÷ log₂3 = 3.893 against an ideal 4.262, so NDCG ≈ 0.913. Online, an <strong>A/B test</strong> on the business metric decides, with <strong>guardrails</strong> such as latency and complaints, run long enough to cover weekly cycles and novelty effects.</p>
+<h2>Trade-offs to discuss</h2>
+<ul><li>Accuracy against latency and cost.</li><li>Freshness against complexity (batch or streaming).</li><li>Precision against recall, tied to the cost of each error.</li><li>Build against buy.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Naming a model before asking about the goal, scale and cost of errors.</li><li>No baseline, so nobody knows whether the complex model helps.</li><li>Accuracy as the metric for a rare class.</li><li>Random splits on time-ordered data.</li><li>Forgetting cold start for new users and items.</li><li>Capacity planned for the average instead of the peak.</li><li>Feedback loops: training only on what the model chose to show. Add exploration and log propensities.</li><li>Cache keys that ignore part of the input, so users see each other’s results.</li></ul>
+<h2>Common questions</h2>
+<p>Recommendation feed, search ranking, fraud detection, demand forecasting, document question answering, content moderation, and for automotive roles a perception or driver-monitoring pipeline.</p>
+<h2>Closing well</h2>
+<p>Summarise the design, name the biggest risk and say what you would build first.</p>
+<h2>Check yourself</h2>
+<ul><li>Retrieval recall is 0.6 and the ranker is excellent. What limits the system? <em>Retrieval: the ranker can only reorder what it receives.</em></li><li>Offline NDCG rose but the A/B test is flat. Why might that be? <em>The offline metric is a weak proxy, or the logged data is biased by the old model.</em></li><li>How many requests per second is 8.64 million a day? <em>100 on average, before allowing for peaks.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/ml-system-design">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: trees and recursion: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="A tree is a node plus smaller trees. That one sentence is the whole method: if you know the answer for an empty tree, and you know how to combine a node’s…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-trees/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: trees and recursion">
+<meta property="og:description" content="A tree is a node plus smaller trees. That one sentence is the whole method: if you know the answer for an empty tree, and you know how to combine a node’s…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-trees/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-trees.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: trees and recursion: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-trees";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: trees and recursion","description":"A tree is a node plus smaller trees. That one sentence is the whole method: if you know the answer for an empty tree, and you know how to combine a node’s…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-trees/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: trees and recursion</h1>
+<p class="lead">A tree is a node plus smaller trees. That one sentence is the whole method: if you know the answer for an empty tree, and you know how to combine a node’s value with the answers for its two subtrees, recursion does the rest. Most tree questions are one of two shapes:</p>
+<p><a class="btn primary big" href="../../#/topic/pat-trees">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognising a tree problem <span class="muted small">· 10 steps</span></li><li>The recursive template, step by step <span class="muted small">· 10 steps</span></li><li>A worked problem traced by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Level by level with a queue <span class="muted small">· 7 steps</span></li><li>Binary search trees <span class="muted small">· 7 steps</span></li><li>Serialising and rebuilding trees <span class="muted small">· 7 steps</span></li><li>Mock interview: the diameter of a tree <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you decide between recursion and an iterative approach for a tree problem? <span class="lv lv-easy">Easy</span></li><li>Explain how you would check that a binary tree is a valid binary search tree. <span class="lv lv-medium">Medium</span></li><li>Walk me through the maximum path sum problem and its complexity. <span class="lv lv-hard">Hard</span></li><li>You get a tree problem where the same subtrees seem to be solved many times. What do you do? <span class="lv lv-hard">Hard</span></li><li>Explain pre-order, in-order and post-order traversal, and how they differ from level-order. <span class="lv lv-easy">Easy</span></li><li>What is a binary search tree, and what does searching it cost? <span class="lv lv-easy">Easy</span></li><li>How do you compute the diameter of a binary tree? <span class="lv lv-medium">Medium</span></li><li>Return the values of a binary tree level by level, as a list of lists. <span class="lv lv-medium">Medium</span></li><li>Design functions to serialise a binary tree to a string and rebuild it. <span class="lv lv-hard">Hard</span></li><li>Find the lowest common ancestor of two nodes in a general binary tree, not a BST. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-trees">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>File systems and the browser DOM are trees; tools that search, copy or size a folder walk them recursively, node by node</li><li>Database indexes (B-trees) and decision-tree models answer a query by descending from the root, so lookups cost the height of the tree rather than the number of items</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>A tree is <strong>a node plus smaller trees</strong>. That one sentence is the whole method: if you know the answer for an empty tree, and you know how to combine a node’s value with the answers for its two subtrees, recursion does the rest. Most tree questions are one of two shapes:</p>
+<ul><li><strong>Bottom-up (post-order):</strong> the node needs its children’s answers first. Height, size, diameter, balanced check, maximum path sum, house robber.</li><li><strong>Top-down (pre-order):</strong> the node needs information from above. BST bounds, path sums with a remaining target, depth of each node.</li></ul>
+<p>When the question is about <strong>levels</strong> or the <strong>nearest</strong> node, use breadth-first search with a queue instead.</p>
+<p>Visiting every node once costs O(n). Recursion uses stack space equal to the height h: about log n for a balanced tree, n for a chain. Python’s default recursion limit of about 1,000 frames means a deep chain needs an explicit stack.</p>
+<h2>Template: bottom-up</h2>
+<pre><code>def solve(node):
+    if node is None:
+        return BASE            # 0 for height, (0, 0) for robber pairs
+    left = solve(node.left)
+    right = solve(node.right)
+    return combine(node.val, left, right)</code></pre>
+<h2>Template: top-down with bounds</h2>
+<pre><code>def check(node, low, high):
+    if node is None:
+        return True
+    if not (low &lt; node.val &lt; high):
+        return False
+    return check(node.left, low, node.val) and check(node.right, node.val, high)</code></pre>
+<h2>Template: level order</h2>
+<pre><code>out, queue = [], deque([root] if root else [])
+while queue:
+    level = []
+    for _ in range(len(queue)):        # exactly one level
+        node = queue.popleft()
+        level.append(node.val)
+        if node.left: queue.append(node.left)
+        if node.right: queue.append(node.right)
+    out.append(level)</code></pre>
+<h2>Worked example 1: maximum path sum</h2>
+<p>Tree: root 2; left −5; right 4 with children −1 and 3. <code>down(node)</code> returns the best chain going down from the node through at most one child, clamped at 0; at each node a global best tries the path that bends there.</p>
+<table><tr><th>Node</th><th>Left chain</th><th>Right chain</th><th>Bends here</th><th>down(node)</th></tr><tr><td>−5</td><td>0</td><td>0</td><td>−5</td><td>−5</td></tr><tr><td>−1</td><td>0</td><td>0</td><td>−1</td><td>−1</td></tr><tr><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td></tr><tr><td>4</td><td>0</td><td>3</td><td>7</td><td>7</td></tr><tr><td>2</td><td>0</td><td>7</td><td><strong>9</strong></td><td>9</td></tr></table>
+<p>Answer 9 (2 → 4 → 3). The parent receives a <strong>one-sided</strong> chain, because a path cannot fork. Start the best at the root’s value, not 0, so an all-negative tree returns its largest node.</p>
+<h2>Worked example 2: BST validation</h2>
+<p>Root 5; left 3 with children 1 and 6; right 8. The bounds for node 6 are (3, 5): it is in the right subtree of 3 but the left subtree of 5. 6 &gt; 5, so the tree is <strong>not</strong> a BST, even though 6 is correctly larger than its parent 3. Checking only parent and child misses this.</p>
+<h2>Worked example 3: house robber on a tree</h2>
+<p>Root 4; left 1 with children 2 and 3; right 5. Each call returns (take, skip): leaves give (2, 0), (3, 0), (5, 0); node 1 gives (1, 5); the root gives take = 4 + 5 + 0 = 9 and skip = 5 + 5 = 10. Answer <strong>10</strong> (houses 2, 3, 5). Returning both states from one call keeps it O(n).</p>
+<h2>Complexity</h2>
+<table><tr><th>Task</th><th>Time</th><th>Space</th></tr><tr><td>Any single traversal</td><td>O(n)</td><td>O(h) recursive, O(width) for BFS</td></tr><tr><td>Search, insert in a BST</td><td>O(h)</td><td>O(1) iterative</td></tr><tr><td>Validate a BST</td><td>O(n)</td><td>O(h)</td></tr><tr><td>Diameter, balanced check, path sums</td><td>O(n)</td><td>O(h)</td></tr><tr><td>Serialise and rebuild</td><td>O(n)</td><td>O(n)</td></tr></table>
+<h2>Classic problem types</h2>
+<ul><li>Depth, size, balanced check, diameter, invert or mirror a tree.</li><li>Path sum to a target, maximum path sum, house robber on a tree.</li><li>Validate a BST, k-th smallest, lowest common ancestor (BST and general).</li><li>Level order, right side view, zigzag order, minimum depth (BFS stops at the first leaf).</li><li>Serialise and deserialise; build from pre-order and in-order.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>No base case</strong> for <code>None</code>, or a base value that breaks the formula (use −∞ for a maximum, 0 for a height).</li><li><strong>Checking a BST only against direct children</strong> instead of passing bounds down.</li><li><strong>Returning a two-sided path to the parent</strong> in path-sum problems.</li><li><strong>Recomputing subtrees</strong>, for example calling height at every node or visiting grandchildren separately: return everything the parent needs in one call.</li><li><strong>Treating a node with one child as a leaf</strong> in root-to-leaf questions.</li><li><strong>Deep recursion in Python</strong> on a skewed tree of thousands of nodes.</li></ul>
+<h2>How to talk about it</h2>
+<p>Say what your function returns for a node, handle the empty tree, solve both subtrees, combine, and state O(n) time and O(h) space. Then test an empty tree, a single node and a chain, and mention the iterative version for very deep trees.</p>
+<h2>Check yourself</h2>
+<ul><li>Why does a BST check pass bounds down instead of comparing with children? <em>A deep node must respect every ancestor, not just its parent.</em></li><li>What does in-order traversal of a BST produce? <em>The values in sorted order.</em></li><li>In maximum path sum, why does a call return only one side to its parent? <em>A path through the parent can continue down only one branch.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-trees">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

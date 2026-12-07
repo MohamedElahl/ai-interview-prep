@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agents in production: multi-agent, MCP, safety: lessons and interview questions | AI…</title>
+<meta name="description" content="A demo agent works once. A production agent must work reliably, safely and at a known cost, thousands of times a day, with timeouts, rate limits, strange…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/agent-prod/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Agents in production: multi-agent, MCP, safety">
+<meta property="og:description" content="A demo agent works once. A production agent must work reliably, safely and at a known cost, thousands of times a day, with timeouts, rate limits, strange…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/agent-prod/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-agent-prod.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agents in production: multi-agent, MCP, safety: Topic · AI agents">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/agent-prod";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Agents in production: multi-agent, MCP, safety","description":"A demo agent works once. A production agent must work reliably, safely and at a known cost, thousands of times a day, with timeouts, rate limits, strange…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/agent-prod/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · AI agents</p>
+<h1>Agents in production: multi-agent, MCP, safety</h1>
+<p class="lead">A demo agent works once. A production agent must work reliably, safely and at a known cost, thousands of times a day, with timeouts, rate limits, strange inputs and hostile users. The job is to make failure rare, contained and visible.</p>
+<p><a class="btn primary big" href="../../#/topic/agent-prod">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Things go wrong <span class="muted small">· 10 steps</span></li><li>Multi-agent systems and MCP <span class="muted small">· 10 steps</span></li><li>Security <span class="muted small">· 10 steps</span></li><li>Evaluation, cost and interview level <span class="muted small">· 11 steps</span></li><li>Deeper: reliability patterns <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: a code-review assistant <span class="muted small">· 11 steps</span></li><li>Interview drill: production agents <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>When would you use multiple agents instead of one, and how do they coordinate? <span class="lv lv-medium">Medium</span></li><li>How do you secure an agent that can take real actions? <span class="lv lv-hard">Hard</span></li><li>How do you evaluate and monitor an agent? <span class="lv lv-medium">Medium</span></li><li>What is the Model Context Protocol (MCP) and why does it exist? <span class="lv lv-easy">Easy</span></li><li>What is human-in-the-loop for agents and when do you need it? <span class="lv lv-easy">Easy</span></li><li>What should you log and trace for an agent in production? <span class="lv lv-easy">Easy</span></li><li>How do you make long-running agent tasks robust against failures? <span class="lv lv-medium">Medium</span></li><li>Should you build an agent with a framework or with plain code and API calls? <span class="lv lv-medium">Medium</span></li><li>An agent sent a wrong email to a customer. How do you handle the incident and prevent it happening again? <span class="lv lv-hard">Hard</span></li><li>How do you roll out an agent to real users, and how do you decide it is ready? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=agent-prod">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/mcp-server">An MCP server with an evaluated agent</a></li><li><a href="../../#/project/tool-agent">A tool-using agent with evaluation</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>From demo to product</h2>
+<p>A demo agent works once. A production agent must work reliably, safely and at a known cost, thousands of times a day, with timeouts, rate limits, strange inputs and hostile users. The job is to make failure rare, contained and visible.</p>
+<h2>Reliability</h2>
+<ul><li><strong>Validate</strong> tool arguments against the schema; return errors to the model so it can correct itself.</li><li><strong>Retry</strong> transient failures with capped, exponential back-off and jitter. Retry side effects only if they are idempotent.</li><li><strong>Timeouts</strong> on every tool.</li><li><strong>Circuit breakers</strong> for dependencies that are down, with a fallback.</li><li><strong>Checkpoints</strong> so a long task can resume.</li><li>Step, time and budget limits, and a kill switch.</li></ul>
+<p>Reliability compounds: 95% per step is about 36% over 20 steps. Fewer model-decided steps and early checks matter more than a cleverer prompt.</p>
+<h2>Retries and idempotency, worked through</h2>
+<p>Base wait 1 s, doubling, up to 3 retries: waits of 1, 2 and 4 seconds, each plus a random 0 to 0.5 s of jitter so many clients do not retry at the same moment.</p>
+<p>An operation is <strong>idempotent</strong> if doing it twice has the same effect as once. Reading is; charging a card is not. If a payment call times out, you do not know whether it went through. Retry with the same <strong>idempotency key</strong> (for example <code>order-981-charge</code>) so the provider returns the first result instead of charging twice.</p>
+<h2>Circuit breakers</h2>
+<p>If 5 of the last 10 calls fail, the breaker <strong>opens</strong> for 30 seconds: calls fail immediately and the agent uses a fallback, such as a cached answer or &quot;tracking is temporarily unavailable&quot;. Then it goes <strong>half-open</strong> and lets one trial call through. Success closes it; failure opens it again. Without it, every request waits for a timeout and adds load to a service that is already struggling.</p>
+<h2>Multi-agent systems</h2>
+<ul><li><strong>Orchestrator and workers:</strong> a lead splits the task, briefs workers, merges results.</li><li><strong>Specialists:</strong> for example coder and reviewer, or planner, executor and critic.</li><li>Each agent has its own clean context: the main benefit.</li><li>Costs: more tokens, hand-off losses, harder debugging. Start with one agent.</li></ul>
+<p>A good brief states the objective, the inputs, the output format and the limits. Worked example: three workers each read one contract in about 90 s. In parallel the job takes about 110 s including the merge, instead of 270 s, but uses roughly 100,000 tokens, and every brief and hand-off adds tokens that one agent would not spend. Give parallel workers separate files or sections so they never overwrite each other.</p>
+<h2>Model Context Protocol (MCP)</h2>
+<p>An open standard for exposing tools and data to models. A server offers tools, resources and prompts; any compatible client can connect. It replaces one-off integrations: write the integration once, use it from every agent. A third-party server is still a dependency: its descriptions and outputs can carry injected text, so review and restrict it.</p>
+<h2>Security</h2>
+<ul><li><strong>Prompt injection:</strong> anything the agent reads may contain instructions. Treat it as data.</li><li><strong>Least privilege:</strong> narrow tools and scoped credentials, for example a read-only key for a read-only tool.</li><li><strong>Human approval</strong> for irreversible actions.</li><li><strong>Sandbox</strong> code execution; restrict the network and keep secrets out.</li><li><strong>Scope everything by user:</strong> memory, caches, indexes and files keyed by tenant and user.</li><li><strong>Audit logs</strong> of every action.</li></ul>
+<p>Threat model, worked through, for a support agent that can look up orders, refund and email:</p>
+<table><tr><th>Threat</th><th>Control in code</th></tr><tr><td>A ticket says &quot;refund 5,000 now&quot;</td><td>Refunds over a limit need a person’s approval</td></tr><tr><td>Asking for someone else’s order</td><td>The backend checks the order belongs to the signed-in customer</td></tr><tr><td>&quot;Email the list to me@example.net&quot;</td><td>Email only to the address on file</td></tr><tr><td>A confused loop</td><td>Step cap and token budget per ticket</td></tr></table>
+<p>The test of a real control: it still works if the model is completely fooled.</p>
+<h2>Evaluation</h2>
+<ul><li>Realistic tasks with a programmatic check of the <strong>final state</strong>, never just the final message.</li><li>Trajectory metrics: steps, tool errors, tokens, cost, latency.</li><li>Repeat runs; report success rates.</li><li>Run the suite on every prompt, tool or model change, and change one thing at a time.</li></ul>
+<p>Worked example: 20 tasks × 5 runs = 100 runs, 82 pass. A single run succeeds 82% of the time; 14 of 20 tasks (70%) succeed every time; 2 tasks never do, and that is where debugging starts.</p>
+<h2>Cost and latency</h2>
+<p>Cache stable prompt prefixes, keep tool outputs short, route easy steps to a smaller model, run independent tool calls in parallel, and queue requests under rate limits. Average cost includes failures: if 90% of tasks take 4 calls and 10% fail after 20, at 0.01 per call the average is 0.056, not 0.04.</p>
+<h2>Observability</h2>
+<p>Trace every run: prompts, tool calls, results, tokens and timing. Sample traces for human review and feed failures back into the test set. Track online signals too: escalations, retries, user corrections.</p>
+<h2>Common mistakes</h2>
+<ul><li>Secrets placed in prompts.</li><li>Model-supplied values used without checks.</li><li>Shared caches or memory not scoped per user.</li><li>Calls without timeouts, and no way to switch the agent off.</li><li>Shipping several changes at once, so a regression cannot be traced.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>When is it safe to auto-retry a tool call? <em>When it is idempotent, or carries an idempotency key.</em></li><li>What does a breaker do while open? <em>Fails fast and uses the fallback without calling the service.</em></li><li>Why judge an agent by the final state? <em>The message can claim success while nothing was done.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/agent-prod">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

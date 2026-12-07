@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C and C++ model deployment: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Production perception, robotics and embedded systems run in C or C++ for speed, memory control and predictable timing. Python trains the model; C++ serves…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/cpp-deploy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="C and C++ model deployment">
+<meta property="og:description" content="Production perception, robotics and embedded systems run in C or C++ for speed, memory control and predictable timing. Python trains the model; C++ serves…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/cpp-deploy/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-cpp-deploy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="C and C++ model deployment: Topic · Deployment: C++, GPU, ECU and cloud">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/cpp-deploy";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"C and C++ model deployment","description":"Production perception, robotics and embedded systems run in C or C++ for speed, memory control and predictable timing. Python trains the model; C++ serves…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/cpp-deploy/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deployment: C++, GPU, ECU and cloud</p>
+<h1>C and C++ model deployment</h1>
+<p class="lead">Production perception, robotics and embedded systems run in C or C++ for speed, memory control and predictable timing. Python trains the model; C++ serves it. In a car, a robot or a phone there may be no Python interpreter at all, and a garbage collector pausing at the wrong moment can miss a deadline. Interviewers for these roles test two things together: whether you can move a model across that boundary without changing its answers, and whether you write C++ that is safe and fast.</p>
+<p><a class="btn primary big" href="../../#/topic/cpp-deploy">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>From Python to a binary <span class="muted small">· 9 steps</span></li><li>Preprocessing parity <span class="muted small">· 10 steps</span></li><li>C++ that interviewers ask about <span class="muted small">· 10 steps</span></li><li>Embedded C and interview level <span class="muted small">· 10 steps</span></li><li>Strides, caches and threads <span class="muted small">· 11 steps</span></li><li>C++ bugs and debugging <span class="muted small">· 12 steps</span></li><li>Case study: a 30 fps inspection camera <span class="muted small">· 12 steps</span></li><li>Interview drill: C++ for deployment <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you deploy a PyTorch model in a C++ application? <span class="lv lv-medium">Medium</span></li><li>What C++ features and practices matter most for production inference code? <span class="lv lv-medium">Medium</span></li><li>You converted a Python model to C and the outputs differ slightly. How do you find the cause? <span class="lv lv-hard">Hard</span></li><li>What is ONNX and why is it useful for deployment? <span class="lv lv-easy">Easy</span></li><li>What is an inference engine, and how does it differ from a training framework? <span class="lv lv-easy">Easy</span></li><li>Why would you deploy in C++ rather than Python? <span class="lv lv-easy">Easy</span></li><li>How do you handle preprocessing correctly when porting a vision model to C++? <span class="lv lv-medium">Medium</span></li><li>How do you run inference safely from several threads in a C++ service? <span class="lv lv-medium">Medium</span></li><li>Your C++ inference service has good average latency but occasional slow requests at the 99th percentile. How do you find the cause? <span class="lv lv-hard">Hard</span></li><li>The ONNX export fails or the target runtime does not support an operator in your model. What do you do? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=cpp-deploy">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/edge-vision">Deploy a vision model on an edge device</a></li><li><a href="../../#/project/tree-to-c">From a Python model to embedded C</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>Why C and C++</h2>
+<p>Production perception, robotics and embedded systems run in C or C++ for speed, memory control and predictable timing. Python trains the model; C++ serves it. In a car, a robot or a phone there may be no Python interpreter at all, and a garbage collector pausing at the wrong moment can miss a deadline. Interviewers for these roles test two things together: whether you can move a model across that boundary without changing its answers, and whether you write C++ that is safe and fast.</p>
+<h2>The route</h2>
+<ol><li><strong>Export</strong> from PyTorch to ONNX (or TorchScript). Fix input shapes where you can.</li><li><strong>Check</strong> the exported model in Python against the original.</li><li><strong>Load</strong> in C++ with a runtime: ONNX Runtime (portable), TensorRT (NVIDIA), OpenVINO (Intel), LibTorch, TFLite.</li><li><strong>Reimplement</strong> preprocessing and postprocessing.</li><li><strong>Verify</strong> tensor by tensor against Python.</li><li><strong>Profile</strong> and tune.</li></ol>
+<h2>An inference loop</h2>
+<pre><code>Ort::Env env;
+Ort::Session session(env, &quot;model.onnx&quot;, options);        // create once
+std::vector&lt;float&gt; input(1 * 3 * 224 * 224);             // allocate once
+
+while (camera.read(frame)) {
+    preprocess(frame, input);                            // BGR-&gt;RGB, resize, HWC-&gt;CHW, normalise
+    auto out = session.Run(run_opts, in_names, &amp;tensor, 1, out_names, 1);
+    postprocess(out);
+}</code></pre>
+<p>Creating the session once matters. Worked example: if loading takes 800 ms and inference 15 ms, 1,000 frames take 815 s with a new session per frame and 15.8 s with one session made at start-up.</p>
+<h2>Preprocessing parity checklist</h2>
+<p>Nine times out of ten, a C++ model that disagrees with Python is fine; the input differs.</p>
+<ul><li>Channel order: OpenCV gives BGR, most models expect RGB.</li><li>Layout: HWC in memory, CHW for the model.</li><li>Resize interpolation and aspect-ratio handling (letterbox padding).</li><li>Scaling to 0..1 and per-channel mean and standard deviation.</li><li>Data type: uint8 to float32, without integer division (1 / 255 is 0 in C++).</li></ul>
+<p>Worked example of layouts: in an image with H = 2, W = 3, C = 3, pixel (1, 2) has its red value at HWC index (1 × 3 + 2) × 3 = 15 but at CHW index 1 × 3 + 2 = 5. Prove parity by dumping both tensors for the same image and comparing element by element.</p>
+<p>Geometry must be undone too. A 1280 × 720 frame letterboxed to 640 × 640 is scaled by 0.5 with 140 pixels of padding above and below, so a model point (320, 300) maps back to (320 ÷ 0.5, (300 − 140) ÷ 0.5) = (640, 320).</p>
+<h2>C++ you will be asked about</h2>
+<ul><li><strong>RAII:</strong> a resource is released by its owner&#39;s destructor. Follow the rule of zero where you can.</li><li><strong>Smart pointers:</strong> <code>unique_ptr</code> by default, <code>shared_ptr</code> when ownership is shared.</li><li><strong>Move semantics</strong> (mark move constructors <code>noexcept</code> so containers use them) and passing by <code>const&amp;</code> to avoid copying tensors. A 602 KB tensor passed by value to four functions at 30 fps copies about 72 MB a second.</li><li><strong>No allocation in the hot loop.</strong> Reuse buffers and <code>reserve</code> vectors.</li><li><code>const</code> correctness, <code>std::vector</code>, <code>std::array</code>, <code>std::span</code>.</li><li>Undefined behaviour: out-of-bounds access, signed overflow, dangling references and views, data races.</li></ul>
+<h2>Memory and threads</h2>
+<p>A tensor is a pointer, a shape and strides. Read memory in order: a 64-byte cache line holds 16 floats, so walking a row-major 1080 × 1920 float image row by row needs about 129,600 line loads, while walking it column by column can need 16 times more. Use <code>size_t</code> for sizes and indices: the last index of a 3 × 30,000 × 30,000 tensor is 2,699,999,999, beyond the 2,147,483,647 an <code>int</code> can hold.</p>
+<p>Do not oversubscribe cores: four sessions with eight threads each on an eight-core machine compete for time. Protect shared data with locks or atomics, or avoid sharing.</p>
+<h2>Throughput and latency</h2>
+<p>Stages of 2, 8, 25 and 4 ms take 39 ms in sequence (25.6 fps). Running each stage on its own thread with bounded queues lets frames overlap, so throughput reaches 1,000 ÷ 25 = 40 fps, while each frame still takes about 39 ms from capture to result. Sign off on the p99 frame time over a long soak test, not the average.</p>
+<h2>Plain C for microcontrollers</h2>
+<p>Tree models become nested <code>if</code> statements. Small networks become loops over <code>static const</code> arrays in flash: a 64 → 32 → 1 dense network is 2,113 floats, about 8.5 KB. No heap, no recursion, fixed-point arithmetic where there is no floating-point unit, and MISRA C rules.</p>
+<h2>Tooling</h2>
+<p>CMake, warnings as errors, address, undefined-behaviour and thread sanitizers, clang-tidy, unit tests with recorded test vectors.</p>
+<h2>Common mistakes</h2>
+<ul><li>Creating the session or allocating buffers inside the loop.</li><li>Forgetting BGR to RGB, or feeding HWC to a CHW model.</li><li>Not undoing letterbox padding and scale on the outputs.</li><li>Keeping a pointer into a vector and then growing the vector.</li><li>Debug build works, release build fails: usually undefined behaviour; rebuild with sanitizers.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Outputs differ from Python. Where do you look first? <em>Preprocessing: channel order, layout, resize, normalisation and data type.</em></li><li>Why mark a move constructor noexcept? <em>So std::vector moves elements when it grows instead of copying them.</em></li><li>What limits the throughput of a pipelined set of stages? <em>The slowest stage.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/cpp-deploy">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

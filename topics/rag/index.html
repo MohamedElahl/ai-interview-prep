@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAG and embeddings: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Retrieval-augmented generation is the most common GenAI system in production. Expect a design question (&quot;walk me through a RAG pipeline&quot;), a tuning question…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/rag/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="RAG and embeddings">
+<meta property="og:description" content="Retrieval-augmented generation is the most common GenAI system in production. Expect a design question (&quot;walk me through a RAG pipeline&quot;), a tuning question…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/rag/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-rag.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RAG and embeddings: Topic · GenAI and LLMs">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/rag";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"RAG and embeddings","description":"Retrieval-augmented generation is the most common GenAI system in production. Expect a design question (\"walk me through a RAG pipeline\"), a tuning question…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/rag/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · GenAI and LLMs</p>
+<h1>RAG and embeddings</h1>
+<p class="lead">Retrieval-augmented generation is the most common GenAI system in production. Expect a design question (&quot;walk me through a RAG pipeline&quot;), a tuning question (&quot;how do you choose chunk size?&quot;) and a debugging question (&quot;it gives bad answers, what do you do?&quot;).</p>
+<p><a class="btn primary big" href="../../#/topic/rag">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why retrieval? <span class="muted small">· 10 steps</span></li><li>Embeddings and search <span class="muted small">· 10 steps</span></li><li>Building the pipeline <span class="muted small">· 10 steps</span></li><li>Debugging and interview level <span class="muted small">· 11 steps</span></li><li>Beyond basic retrieval <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: a service-manual assistant <span class="muted small">· 11 steps</span></li><li>Interview drill: RAG <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Walk me through the architecture of a RAG system. <span class="lv lv-medium">Medium</span></li><li>Your RAG system gives poor answers. How do you diagnose and improve it? <span class="lv lv-hard">Hard</span></li><li>What is an embedding, and how do you choose an embedding model and vector database? <span class="lv lv-medium">Medium</span></li><li>What is chunking in a RAG system and why does it matter? <span class="lv lv-easy">Easy</span></li><li>What is cosine similarity and why is it used with embeddings? <span class="lv lv-easy">Easy</span></li><li>What does a vector database do, and how is it different from a normal database? <span class="lv lv-easy">Easy</span></li><li>Compare dense, sparse and hybrid retrieval. When would you use each? <span class="lv lv-medium">Medium</span></li><li>What is re-ranking in RAG and why add it? <span class="lv lv-medium">Medium</span></li><li>How would you evaluate a RAG system end to end? <span class="lv lv-hard">Hard</span></li><li>Users ask questions that need information from several documents, or a multi-step lookup. Plain top-k retrieval fails. What do you do? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=rag">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a> · <a href="../../roles/aiauto/">AI Consultant / Automation Specialist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/ai-feature-spec">Spec and evaluate an AI feature</a></li><li><a href="../../#/project/rag-assistant">Document question-answering assistant (RAG)</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Retrieval-augmented generation is the most common GenAI system in production. Expect a design question (&quot;walk me through a RAG pipeline&quot;), a tuning question (&quot;how do you choose chunk size?&quot;) and a debugging question (&quot;it gives bad answers, what do you do?&quot;).</p>
+<h2>Why retrieval at all</h2>
+<p>A model answering from memory is sitting a closed-book exam: it may misremember, and it knows nothing private or recent. RAG makes it open-book. First <strong>find</strong> the passages that answer the question, then ask the model to answer <strong>using only them</strong> and to cite them.</p>
+<p>Benefits: answers grounded in your documents, sources the user can check, and knowledge you can update by re-indexing, with no training.</p>
+<h2>The pipeline</h2>
+<p><strong>Offline (indexing)</strong></p>
+<ol><li>Load and clean documents. Parse tables and headings carefully; bad parsing is the most common silent bug.</li><li>Split into chunks, for example 300 to 800 tokens with 10 to 20 percent overlap, preferably on headings and paragraphs.</li><li>Embed each chunk and store the vector with metadata: source, page, date, version, language, access rights.</li></ol>
+<p><strong>Online (query)</strong></p>
+<ol><li>Rewrite the question if it depends on the chat (&quot;and for the M5?&quot; becomes a standalone question).</li><li>Embed it with the <strong>same</strong> embedding model.</li><li>Retrieve the top-k chunks by cosine similarity. <strong>Hybrid search</strong> adds keyword matching (BM25) for exact names, codes and numbers.</li><li>Filter by metadata (permissions, current version) and <strong>re-rank</strong> with a cross-encoder.</li><li>Build the prompt: instructions, retrieved context with source labels, then the question.</li><li>Generate an answer with citations, and check it in code where you can.</li></ol>
+<pre><code>def cosine(a, b):
+    return a @ b / (np.linalg.norm(a) * np.linalg.norm(b))</code></pre>
+<h2>Embeddings and similarity, worked through</h2>
+<p>An embedding model maps text to a vector so that similar meanings land close together. Cosine similarity compares directions and ignores length.</p>
+<p>Query q = [1, 2, 0]:</p>
+<table><tr><th>Doc</th><th>Vector</th><th>Cosine with q</th></tr><tr><td>A</td><td>[2, 4, 0]</td><td>1.00</td></tr><tr><td>B</td><td>[0, 1, 1]</td><td>0.63</td></tr><tr><td>C</td><td>[3, 0, 4]</td><td>0.27</td></tr></table>
+<p>A is longer than q but points the same way, so it is a perfect match. At scale, an approximate nearest-neighbour index such as HNSW finds the closest vectors without comparing against every one.</p>
+<h2>Chunking, worked through</h2>
+<p>A 2,000-token policy, 400-token chunks, 50 tokens of overlap: a chunk starts every 350 tokens (0, 350, 700, 1,050, 1,400, 1,750), so 6 chunks. Smaller chunks are precise but lose context; larger chunks mix topics into one vector and waste prompt tokens. Pick the size by measuring recall on your own questions.</p>
+<h2>Hybrid search and re-ranking</h2>
+<p>Dense vectors match meaning and paraphrases but blur exact strings such as &quot;X-4471-B&quot;. BM25 matches exact words but not synonyms. Run both and merge with <strong>reciprocal rank fusion</strong>: each document scores the sum of 1 / (60 + rank) over the lists. Then a cross-encoder reads the query and each candidate together and re-scores the top 20 to 50, keeping the best few.</p>
+<h2>What goes wrong and the usual fix</h2>
+<table><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr><tr><td>Right document never retrieved</td><td>Chunking, parsing or embedding model</td><td>Fix parsing, change chunk size, hybrid search, query rewriting</td></tr><tr><td>Retrieved but ranked low</td><td>Weak ranking</td><td>Add a re-ranker, retrieve more candidates</td></tr><tr><td>Retrieved, answer still wrong</td><td>Generation</td><td>Tighter prompt, less noise in context, stronger model</td></tr><tr><td>Answer ignores sources</td><td>No grounding instruction</td><td>&quot;Answer only from the context&quot;, require citations</td></tr><tr><td>Outdated answers</td><td>Old versions still indexed</td><td>Re-index on change, filter by version or date</td></tr><tr><td>Users see restricted text</td><td>No access filter</td><td>Filter by permission in the retrieval layer</td></tr></table>
+<p>Always print the retrieved chunks for a failing question before tuning anything.</p>
+<h2>Evaluate the two stages separately</h2>
+<p>Build a <strong>gold set</strong>: real questions, each with the passages that answer it, plus some questions the documents cannot answer.</p>
+<ul><li><strong>Retrieval:</strong> recall@k (is the right chunk in the top k?) and MRR (the average of 1 / rank).</li><li><strong>Generation:</strong> faithfulness to sources, answer relevance, correctness, and correct refusals.</li></ul>
+<p>Worked example with five questions whose right chunk came back at ranks 1, 3, missing, 2 and 7: recall@3 = 3/5 = 0.6, recall@10 = 0.8, MRR ≈ 0.40.</p>
+<h2>Common mistakes</h2>
+<ul><li>Query and documents embedded with different models, or the index not rebuilt after switching models.</li><li>A gold set written by the document authors, which is easier than real questions.</li><li>Raising top-k until the key passage is buried in noise.</li><li>Enforcing access rules in the prompt instead of in retrieval.</li><li>Tuning the prompt when the right chunk was never retrieved.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Recall@5 is 0.95 but answers are wrong. Which stage do you look at? <em>Generation.</em></li><li>Why add a metadata filter when the question already names the product? <em>Filters are exact; similarity is approximate.</em></li><li>What must happen when you change the embedding model? <em>Re-embed every chunk.</em></li></ul>
+<h2>Design points to raise</h2>
+<p>Access control at retrieval time, keeping the index fresh, caching, cost per query, latency of re-ranking and multilingual data (Arabic and English).</p></article>
+<p><a class="btn primary big" href="../../#/topic/rag">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

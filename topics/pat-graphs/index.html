@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: graphs: BFS, DFS, topological sort, union-find: lessons and interview questions…</title>
+<meta name="description" content="A graph is a set of nodes joined by edges. Roads, friendships, course prerequisites, grid cells and words that differ by one letter are all graphs, so the…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-graphs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: graphs: BFS, DFS, topological sort, union-find">
+<meta property="og:description" content="A graph is a set of nodes joined by edges. Roads, friendships, course prerequisites, grid cells and words that differ by one letter are all graphs, so the…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-graphs/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-graphs.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: graphs: BFS, DFS, topological sort, union-find: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-graphs";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: graphs: BFS, DFS, topological sort, union-find","description":"A graph is a set of nodes joined by edges. Roads, friendships, course prerequisites, grid cells and words that differ by one letter are all graphs, so the…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-graphs/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: graphs: BFS, DFS, topological sort, union-find</h1>
+<p class="lead">A graph is a set of nodes joined by edges. Roads, friendships, course prerequisites, grid cells and words that differ by one letter are all graphs, so the first step in a graph question is to say out loud what the nodes and edges are. Then most questions fall into four tools:</p>
+<p><a class="btn primary big" href="../../#/topic/pat-graphs">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Recognising a graph problem <span class="muted small">· 10 steps</span></li><li>Templates: BFS, topological sort, union-find <span class="muted small">· 10 steps</span></li><li>A worked problem traced by hand <span class="muted small">· 10 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Grids as graphs <span class="muted small">· 7 steps</span></li><li>Weighted shortest paths with Dijkstra <span class="muted small">· 7 steps</span></li><li>Cycles in directed graphs <span class="muted small">· 7 steps</span></li><li>Mock interview: can the graph be split in two? <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>When do you choose BFS and when DFS for a graph problem? <span class="lv lv-easy">Easy</span></li><li>Explain how topological sort works and how it detects a cycle. <span class="lv lv-medium">Medium</span></li><li>What is union-find, and how do path compression and union by size make it fast? <span class="lv lv-medium">Medium</span></li><li>You are given a large list of word pairs and need the shortest transformation between two words. How do you keep it from being quadratic? <span class="lv lv-hard">Hard</span></li><li>How do you represent a graph in code, and when would you choose an adjacency matrix over adjacency lists? <span class="lv lv-easy">Easy</span></li><li>How do you count the islands in a grid of land and water? <span class="lv lv-easy">Easy</span></li><li>Explain Dijkstra’s algorithm and its complexity. <span class="lv lv-medium">Medium</span></li><li>How do you check whether an undirected graph is bipartite? <span class="lv lv-medium">Medium</span></li><li>Detect a cycle in a directed graph using DFS. Why is a visited set not enough? <span class="lv lv-hard">Hard</span></li><li>In a grid with walls, empty cells and several exits, compute each empty cell’s distance to its nearest exit. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-graphs">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Build systems and package managers sort tasks and dependencies topologically, so a library is always built after the libraries it needs, and a cycle is reported as an error</li><li>Social networks and network monitoring use union-find and BFS to group connected accounts or machines and to count the hops between two of them</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>A graph is a set of <strong>nodes</strong> joined by <strong>edges</strong>. Roads, friendships, course prerequisites, grid cells and words that differ by one letter are all graphs, so the first step in a graph question is to say out loud what the nodes and edges are. Then most questions fall into four tools:</p>
+<ul><li><strong>Fewest steps</strong> in an unweighted graph: <strong>BFS</strong>, which explores in layers, so the first time it reaches a node it has used the fewest edges.</li><li><strong>Explore, count groups, detect cycles:</strong> <strong>DFS</strong> (or BFS) with a visited set.</li><li><strong>Order with dependencies:</strong> <strong>topological sort</strong>, which exists only if the directed graph has no cycle.</li><li><strong>Groups that merge over time:</strong> <strong>union-find</strong>.</li></ul>
+<p>For weighted edges, BFS is wrong because it counts edges, not cost: use <strong>Dijkstra</strong> (non-negative weights) with a min-heap.</p>
+<p>Store graphs as <strong>adjacency lists</strong>: O(V + E) memory, and BFS or DFS then cost O(V + E). A matrix costs O(V²), which is a trillion cells for a million users.</p>
+<h2>Template: BFS</h2>
+<pre><code>from collections import deque
+dist = {start: 0}
+queue = deque([start])
+while queue:
+    node = queue.popleft()
+    for nxt in adj[node]:
+        if nxt not in dist:           # mark when pushed
+            dist[nxt] = dist[node] + 1
+            queue.append(nxt)</code></pre>
+<h2>Template: Kahn’s topological sort</h2>
+<pre><code>indeg = {v: 0 for v in nodes}
+for u in nodes:
+    for v in adj[u]:
+        indeg[v] += 1
+queue = deque(v for v in nodes if indeg[v] == 0)
+order = []
+while queue:
+    u = queue.popleft()
+    order.append(u)
+    for v in adj[u]:
+        indeg[v] -= 1
+        if indeg[v] == 0:
+            queue.append(v)
+has_cycle = len(order) &lt; len(nodes)</code></pre>
+<h2>Template: union-find</h2>
+<pre><code>def find(x):
+    while parent[x] != x:
+        parent[x] = parent[parent[x]]    # path halving
+        x = parent[x]
+    return x</code></pre>
+<p>Union attaches the smaller tree’s root under the larger one. With both tricks each operation is nearly constant time.</p>
+<h2>Worked example 1: BFS distances</h2>
+<p>Undirected edges A–B, A–C, B–D, C–D, D–E, starting at A.</p>
+<table><tr><th>Pop</th><th>Pushed (distance)</th><th>Queue after</th></tr><tr><td>A</td><td>B (1), C (1)</td><td>B, C</td></tr><tr><td>B</td><td>D (2)</td><td>C, D</td></tr><tr><td>C</td><td>none</td><td>D</td></tr><tr><td>D</td><td>E (3)</td><td>E</td></tr><tr><td>E</td><td>none</td><td>empty</td></tr></table>
+<p>When C is popped, D is already marked, so it is not queued twice. That is why nodes are marked on <strong>push</strong>, not on pop.</p>
+<h2>Worked example 2: course order</h2>
+<p>Edges 0 → 1, 0 → 2, 1 → 3, 2 → 3; in-degrees [0, 1, 1, 2]. The queue starts with 0. Popping 0 frees 1 and 2; popping 1 lowers 3 to 1; popping 2 lowers 3 to 0 and queues it. Output <strong>0, 1, 2, 3</strong>: all four nodes, so no cycle. Add 3 → 0 and no node starts at in-degree 0: the output is empty and the cycle is reported.</p>
+<h2>Worked example 3: union-find</h2>
+<p>Five nodes; edges (0, 1), (2, 3), (1, 3), (0, 2). The first three each merge two groups (5 → 4 → 3 → 2). For (0, 2) both finds return 0, so the edge is <strong>redundant</strong>: it closes a cycle. The final groups are {0, 1, 2, 3} and {4}.</p>
+<h2>Complexity</h2>
+<table><tr><th>Algorithm</th><th>Time</th><th>Space</th></tr><tr><td>BFS, DFS, flood fill</td><td>O(V + E)</td><td>O(V)</td></tr><tr><td>Topological sort (Kahn or DFS)</td><td>O(V + E)</td><td>O(V)</td></tr><tr><td>Union-find, m operations</td><td>about O(m)</td><td>O(V)</td></tr><tr><td>Dijkstra with a binary heap</td><td>O((V + E) log V)</td><td>O(V + E)</td></tr><tr><td>Grid of m × n cells</td><td>O(m · n)</td><td>O(m · n)</td></tr></table>
+<h2>Classic problem types</h2>
+<ul><li>Number of islands, flood fill, rotting oranges and distance to the nearest exit (multi-source BFS).</li><li>Shortest path in a grid or maze, word ladder (wildcard buckets).</li><li>Course schedule and build order (topological sort), cycle detection with three colours.</li><li>Redundant connection, number of provinces, accounts merge (union-find).</li><li>Network delay and cheapest route (Dijkstra), bipartite check (two-colouring).</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>Marking visited on pop</strong> in BFS, so the same node is queued many times.</li><li><strong>A plain visited set for directed cycles:</strong> a diamond reaches a node twice without a cycle; track nodes on the current path.</li><li><strong>Forgetting disconnected parts:</strong> start a search from every unvisited node.</li><li><strong>BFS on weighted edges,</strong> or Dijkstra with negative weights.</li><li><strong>Recursive DFS on a huge component</strong> in Python: RecursionError; use an explicit stack.</li><li><strong>Comparing every pair of words</strong> in a word ladder instead of using buckets.</li></ul>
+<h2>How to talk about it</h2>
+<p>State the model (&quot;nodes are cells, edges join neighbouring land&quot;), name the tool and why it fits, write the template, and give O(V + E). Mention an edge case: a disconnected graph, a self-loop, a repeated edge or a cycle.</p>
+<h2>Check yourself</h2>
+<ul><li>Why does BFS find the fewest edges? <em>It explores in layers, so it reaches each node first along a shortest path.</em></li><li>How does Kahn’s algorithm detect a cycle? <em>Fewer nodes are output than exist, because nodes on a cycle never reach in-degree 0.</em></li><li>When does union-find report an edge as redundant? <em>When both endpoints already have the same root.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-graphs">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPU and CUDA fundamentals: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="A CPU has a few fast cores built for complicated, branching work. A GPU has thousands of simple cores that apply the same operation to many data elements at…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/cuda-gpu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="GPU and CUDA fundamentals">
+<meta property="og:description" content="A CPU has a few fast cores built for complicated, branching work. A GPU has thousands of simple cores that apply the same operation to many data elements at…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/cuda-gpu/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-cuda-gpu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GPU and CUDA fundamentals: Topic · Deployment: C++, GPU, ECU and cloud">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/cuda-gpu";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"GPU and CUDA fundamentals","description":"A CPU has a few fast cores built for complicated, branching work. A GPU has thousands of simple cores that apply the same operation to many data elements at…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/cuda-gpu/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deployment: C++, GPU, ECU and cloud</p>
+<h1>GPU and CUDA fundamentals</h1>
+<p class="lead">A CPU has a few fast cores built for complicated, branching work. A GPU has thousands of simple cores that apply the same operation to many data elements at once. Matrix multiplication and convolution, the heart of neural networks, fit this perfectly. A GPU is not always faster, though: data must be copied to it and every kernel launch has a fixed cost, so small jobs can run better on the CPU.</p>
+<p><a class="btn primary big" href="../../#/topic/cuda-gpu">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>CPU versus GPU <span class="muted small">· 9 steps</span></li><li>Threads, blocks and grids <span class="muted small">· 10 steps</span></li><li>Making training fast <span class="muted small">· 10 steps</span></li><li>Inference and interview level <span class="muted small">· 11 steps</span></li><li>Warps, memory levels and synchronisation <span class="muted small">· 11 steps</span></li><li>GPU bugs and debugging <span class="muted small">· 12 steps</span></li><li>Case study: batching for a photo service <span class="muted small">· 12 steps</span></li><li>Interview drill: GPUs and CUDA <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain the CUDA execution model: kernels, threads, blocks and grids. <span class="lv lv-easy">Easy</span></li><li>Inference on the GPU is slower than you expected. What do you check? <span class="lv lv-medium">Medium</span></li><li>You run out of GPU memory during training. What are your options? <span class="lv lv-medium">Medium</span></li><li>Why are GPUs well suited to deep learning compared with CPUs? <span class="lv lv-easy">Easy</span></li><li>Describe the GPU memory hierarchy and why it matters for performance. <span class="lv lv-easy">Easy</span></li><li>What is a warp, and what is warp divergence? <span class="lv lv-medium">Medium</span></li><li>What does it mean for a GPU kernel to be memory-bound or compute-bound? <span class="lv lv-medium">Medium</span></li><li>How do you profile a slow GPU workload, and what do you look for? <span class="lv lv-hard">Hard</span></li><li>Explain coalesced memory access and how shared-memory tiling speeds up a matrix multiplication kernel. <span class="lv lv-hard">Hard</span></li><li>Compare data parallelism, tensor parallelism and pipeline parallelism for multi-GPU training. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=cuda-gpu">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/edge-vision">Deploy a vision model on an edge device</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/gpu/">GPU memory for an LLM</a></p>
+<h2>Summary</h2><article class="lesson"><h2>Why GPUs</h2>
+<p>A CPU has a few fast cores built for complicated, branching work. A GPU has thousands of simple cores that apply the same operation to many data elements at once. Matrix multiplication and convolution, the heart of neural networks, fit this perfectly. A GPU is not always faster, though: data must be copied to it and every kernel launch has a fixed cost, so small jobs can run better on the CPU.</p>
+<p>Worked example, with illustrative speeds of 100 GFLOP/s for a CPU, 20 TFLOP/s for a GPU and a 16 GB/s link: multiplying two 1024 × 1024 matrices is about 2.15 billion operations, 21.5 ms on the CPU against 0.11 ms of GPU compute plus 0.79 ms to copy 12.6 MB. The GPU wins by a factor of about 24. For 64 × 64 matrices the CPU needs 5.2 µs, while the copies alone take 3.1 µs before the launch overhead, so the GPU gains nothing.</p>
+<h2>The CUDA model</h2>
+<ul><li><strong>Host</strong> is the CPU and its memory. <strong>Device</strong> is the GPU and its memory.</li><li>A <strong>kernel</strong> is a function launched from the host that runs on the device in many <strong>threads</strong>.</li><li>Threads are grouped in <strong>blocks</strong>; blocks form a <strong>grid</strong>. Threads in a block can share fast memory and synchronise.</li><li>Each thread computes its index and handles one element, after a bounds check.</li></ul>
+<pre><code>__global__ void add(const float* a, const float* b, float* c, int n) {
+    int i = blockIdx.x * blockDim.x + threadIdx.x;
+    if (i &lt; n) c[i] = a[i] + b[i];          // bounds check: the grid is rounded up
+}
+// host side
+int threads = 256;
+int blocks = (n + threads - 1) / threads;
+add&lt;&lt;&lt;blocks, threads&gt;&gt;&gt;(d_a, d_b, d_c, n);</code></pre>
+<p>For a 1920 × 1080 image with 16 × 16 blocks you need 120 × 68 = 8,160 blocks; the last row of blocks overhangs the image by 8 rows, so 15,360 threads must do nothing.</p>
+<h2>Warps and memory</h2>
+<p>Threads run in <strong>warps</strong> of 32 that execute one instruction stream. If threads of a warp take different branches, both paths run in turn. Memory levels, from fast to slow: registers, shared memory, caches, global memory, and host memory across the link.</p>
+<p>Reads are fastest when neighbouring threads read neighbouring addresses (<strong>coalesced</strong>). A warp reading a[i] fetches 128 bytes for 128 useful; reading a[32i] fetches 1,024 bytes for the same 128, so only 12.5% of the traffic is useful.</p>
+<p>Keep data on the GPU, batch transfers, and use pinned host memory for faster, asynchronous copies.</p>
+<h2>What matters in deep learning practice</h2>
+<p>Most engineers do not write kernels; they use libraries such as cuDNN and frameworks such as PyTorch. What you need:</p>
+<ul><li><code>tensor.to(&quot;cuda&quot;)</code>, and keeping model and data on the same device.</li><li>GPU calls are <strong>asynchronous</strong>. Synchronise before timing, or you time only the launch.</li><li><strong>Batching</strong> raises throughput; it also raises latency.</li><li><strong>Mixed precision (FP16 or BF16)</strong> roughly halves activation memory and uses faster maths units (FP32 master weights are usually kept for training); FP16 training needs a loss scaler.</li><li><strong>Data loading</strong> is the usual bottleneck when utilisation is low. With 60 ms of loading and 20 ms of compute in sequence the GPU is busy 25% of the time; four parallel loader workers bring it close to 100%.</li><li><strong>Out of memory:</strong> smaller batch with gradient accumulation, mixed precision, gradient checkpointing. Mixed-precision Adam needs about 16 bytes per parameter before activations, so 16 GB for a billion parameters.</li></ul>
+<h2>Inference engines and batching</h2>
+<p>TensorRT compiles a model for a specific GPU: layer fusion, FP16 or INT8, and tuned kernels. ONNX Runtime can use CUDA or TensorRT as a backend. <strong>Dynamic batching</strong> groups requests that arrive within a short wait. Worked example with a 50 ms target, 10 ms of other steps and a 10 ms wait: batch 8 at 24 ms gives a 44 ms worst case and 333 requests per second; batch 16 at 40 ms gives 400 per second but a 60 ms worst case, which breaks the target.</p>
+<h2>Amdahl&#39;s law</h2>
+<p>If a fraction <code>p</code> of the work is sped up <code>n</code> times, the total speed-up is <code>1 / ((1 - p) + p / n)</code>. With 30 ms of preprocessing, 60 ms of inference and 10 ms of postprocessing, a 6 times faster engine gives only 2×, and even infinitely fast inference gives 2.5×. The part left on the CPU sets the limit.</p>
+<h2>Monitoring</h2>
+<p><code>nvidia-smi</code> shows utilisation and memory. A profiler splits time between data loading, transfer and compute.</p>
+<h2>Common mistakes</h2>
+<ul><li>Timing without synchronising.</li><li>Rounding the number of blocks down, so the tail of the data is never processed.</li><li>Forgetting the bounds check, so extra threads write past the end of the buffer.</li><li>Accumulating a loss tensor with its graph, so memory grows every step.</li><li>Moving tensors back to the CPU inside the loop (<code>.item()</code> or printing each step), which forces a synchronisation.</li><li>Choosing the batch size by throughput alone and breaking the latency target.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Utilisation is 30% during training. What do you check first? <em>The input pipeline: data loading and CPU preprocessing.</em></li><li>How many blocks of 256 threads cover 1,000 elements? <em>⌈1000 ÷ 256⌉ = 4, with a bounds check for the 24 extra threads.</em></li><li>Why is a GPU not always faster than a CPU? <em>Copies, launch overheads and small or branching work can outweigh its parallel compute.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/cuda-gpu">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

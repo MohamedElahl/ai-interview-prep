@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RNN, LSTM and GRU: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Recurrent-network questions climb a ladder: explain the hidden state, explain why plain RNNs struggle with long sequences, explain how an LSTM fixes it…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/rnn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="RNN, LSTM and GRU">
+<meta property="og:description" content="Recurrent-network questions climb a ladder: explain the hidden state, explain why plain RNNs struggle with long sequences, explain how an LSTM fixes it…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/rnn/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-rnn.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RNN, LSTM and GRU: Topic · Time series and sequence models">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/rnn";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"RNN, LSTM and GRU","description":"Recurrent-network questions climb a ladder: explain the hidden state, explain why plain RNNs struggle with long sequences, explain how an LSTM fixes it…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/rnn/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Time series and sequence models</p>
+<h1>RNN, LSTM and GRU</h1>
+<p class="lead">Recurrent-network questions climb a ladder: explain the hidden state, explain why plain RNNs struggle with long sequences, explain how an LSTM fixes it, count parameters, and finally say whether you would still use one today and against which alternatives. Have the formulas and a few numbers ready.</p>
+<p><a class="btn primary big" href="../../#/topic/rnn">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why sequences need memory <span class="muted small">· 10 steps</span></li><li>Training and its problem <span class="muted small">· 10 steps</span></li><li>LSTM and GRU <span class="muted small">· 11 steps</span></li><li>RNNs in practice and interview level <span class="muted small">· 11 steps</span></li><li>Shapes, sizes and training tricks <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: predicting pump failures <span class="muted small">· 12 steps</span></li><li>Interview drill: recurrent networks <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain how an LSTM works. <span class="lv lv-medium">Medium</span></li><li>Why do vanilla RNNs struggle with long sequences? <span class="lv lv-medium">Medium</span></li><li>When would you still choose an RNN over a transformer today? <span class="lv lv-hard">Hard</span></li><li>What is a recurrent neural network, and what is the hidden state? <span class="lv lv-easy">Easy</span></li><li>What is the difference between sequence-to-one, one-to-sequence and sequence-to-sequence tasks? Give examples. <span class="lv lv-easy">Easy</span></li><li>How do you handle variable-length sequences in a batch? <span class="lv lv-easy">Easy</span></li><li>How does a GRU differ from an LSTM, and how do you choose between them? <span class="lv lv-medium">Medium</span></li><li>What is truncated backpropagation through time, and why is it used? <span class="lv lv-medium">Medium</span></li><li>What are teacher forcing and exposure bias in sequence generation, and how do you mitigate them? <span class="lv lv-hard">Hard</span></li><li>Explain how attention fixed the bottleneck in encoder-decoder RNN models. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=rnn">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/keyword-spotting">Keyword spotting on a microcontroller budget</a></li><li><a href="../../#/project/predictive-maintenance">Predictive maintenance from sensor data</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Recurrent-network questions climb a ladder: explain the hidden state, explain why plain RNNs struggle with long sequences, explain how an LSTM fixes it, count parameters, and finally say whether you would still use one today and against which alternatives. Have the formulas and a few numbers ready.</p>
+<h2>The idea</h2>
+<p>A recurrent network reads a sequence one step at a time and keeps a <strong>hidden state</strong>: a vector that summarises everything seen so far. At every step it combines the new input with the old state:</p>
+<pre><code>h_t = tanh(x_t @ Wx + h_{t-1} @ Wh + b)</code></pre>
+<p>The same weights are used at every step, which is why one network handles sequences of any length. The output can be read at the last step (many to one, such as sentiment), at every step (many to many, such as tagging or forecasting), or generated from a seed (one to many).</p>
+<h3>Worked example: memory that fades</h3>
+<p>Take a one-number RNN, h = tanh(1.0 × x + 0.5 × h_prev), starting at 0, and feed a single pulse x = [1, 0, 0]. The states are tanh(1) ≈ 0.762, then tanh(0.381) ≈ 0.364, then tanh(0.182) ≈ 0.180. The input has gone but the state still remembers it, halving each step. The recurrent weight sets how quickly the memory fades; with a weight of 0 there would be no memory at all.</p>
+<h2>Training and its problem</h2>
+<p>To train, the network is <strong>unrolled</strong> into one copy per time step and ordinary backpropagation runs back through the copies: <strong>backpropagation through time</strong> (BPTT). Long sequences are cut into chunks (truncated BPTT).</p>
+<p>Going back one step multiplies the gradient by roughly the recurrent weight times the tanh slope. If that factor is 0.375, ten steps leave 0.375¹⁰ ≈ 0.00006 of the gradient: it <strong>vanishes</strong>, and the network cannot learn long-range links. If the factor is 3, ten steps multiply it by 59,049: it <strong>explodes</strong>. <strong>Gradient clipping</strong> by norm, applied after <code>backward()</code> and before <code>step()</code>, handles explosions. Vanishing needs a different design.</p>
+<h2>LSTM</h2>
+<p>The <strong>LSTM</strong> adds a <strong>cell state</strong> <code>c</code>, a conveyor belt of long-term memory, controlled by gates with values between 0 and 1:</p>
+<pre><code>f = sigmoid(...)   # forget gate: how much old memory to keep
+i = sigmoid(...)   # input gate: how much new information to write
+o = sigmoid(...)   # output gate: how much memory to reveal
+g = tanh(...)      # candidate values
+c = f * c + i * g
+h = o * tanh(c)</code></pre>
+<p>Because <code>c</code> is updated by <strong>addition</strong>, information and gradients pass almost unchanged whenever the forget gate stays near 1. Initialising the forget-gate bias to about 1 encourages that early in training.</p>
+<h3>Worked example: one cell update</h3>
+<p>With c = 2.0, f = 0.9, i = 0.3, g = 0.5 and o = 0.8: the kept memory is 0.9 × 2.0 = 1.8, the written memory 0.3 × 0.5 = 0.15, so c = 1.95 and h = 0.8 × tanh(1.95) ≈ 0.768. With nothing new written and f = 0.9, the cell still holds 0.9¹⁰ ≈ 35% of its value after ten steps.</p>
+<h2>GRU and sizes</h2>
+<p>A <strong>GRU</strong> merges the cell and hidden state and uses two gates (update and reset), so it is smaller and often just as accurate. In PyTorch, with two bias vectors per block:</p>
+<table><tr><th>Layer</th><th>Parameters</th></tr><tr><td>LSTM</td><td>4 × hidden × (input + hidden + 2)</td></tr><tr><td>GRU</td><td>3 × hidden × (input + hidden + 2)</td></tr></table>
+<p><code>nn.LSTM(10, 20)</code> has 4 × 20 × 32 = 2,560 parameters. A second stacked layer reads 20 inputs, so it adds 4 × 20 × 42 = 3,360. With <code>batch_first=True</code> the output is (batch, time, hidden), but <code>h_n</code> stays (layers, batch, hidden). A bidirectional layer doubles the output width and needs the whole sequence, so it cannot stream.</p>
+<h2>Training tricks</h2>
+<ul><li><strong>Teacher forcing</strong> feeds the decoder the true previous token; it is stable but causes <strong>exposure bias</strong>, since at inference the model sees its own mistakes. Scheduled sampling and attention reduce it.</li><li><strong>Padding</strong>: batch sequences of unequal length with <code>pack_padded_sequence</code> or masks, and never read the output at a padded position.</li><li><strong>Stateful training</strong>: carry the hidden state between batches only when batches continue the same sequences, and <code>detach()</code> it so memory does not grow.</li></ul>
+<h2>RNNs today</h2>
+<p>Transformers replaced RNNs for language because they process all positions in parallel and link distant positions directly. RNNs remain useful for <strong>streaming</strong> inference with constant memory per step and for <strong>tiny devices</strong>: a GRU with 8 inputs and hidden size 32 has 4,032 parameters, about 4 KB in int8. <strong>Temporal convolutional networks</strong> are a strong rival for sensor streams: causal convolutions with doubling dilations, receptive field 1 + (kernel − 1) × (sum of dilations), so kernel 3 with dilations 1, 2, 4 and 8 sees 31 steps.</p>
+<h2>Common mistakes</h2>
+<ul><li>Judging a forecaster without the naive baseline. Copying the last value often scores very well; a model with MAE 1.4 against a naive 1.5 is only 7% better.</li><li>Shuffling windows while carrying state between batches.</li><li>Forgetting to detach the carried state, so memory grows every batch.</li><li>Reading the last time step of right-padded sequences.</li><li>Using a bidirectional model for live predictions.</li><li>Clipping gradients before <code>backward()</code> or after <code>step()</code>.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why does an LSTM suffer less from vanishing gradients than a plain RNN? <em>Its cell state is updated by addition, gated by a forget value that can stay near 1.</em></li><li>How many parameters does a PyTorch GRU with input 4 and hidden 8 have? <em>3 × 8 × 14 = 336.</em></li><li>When would you still choose an RNN over a transformer? <em>For streaming predictions with constant memory per step, or for very small devices.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/rnn">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Event cameras and event-based vision: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Event cameras appear in research labs, drone detection, robotics and automotive pre-development. Interviewers want to hear how the sensor works, what its…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/event-vision/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Event cameras and event-based vision">
+<meta property="og:description" content="Event cameras appear in research labs, drone detection, robotics and automotive pre-development. Interviewers want to hear how the sensor works, what its…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/event-vision/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-event-vision.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Event cameras and event-based vision: Topic · Research track: event vision, forecasting and uncertainty">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/event-vision";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Event cameras and event-based vision","description":"Event cameras appear in research labs, drone detection, robotics and automotive pre-development. Interviewers want to hear how the sensor works, what its…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/event-vision/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Research track: event vision, forecasting and uncertainty</p>
+<h1>Event cameras and event-based vision</h1>
+<p class="lead">Event cameras appear in research labs, drone detection, robotics and automotive pre-development. Interviewers want to hear how the sensor works, what its output looks like, how you turn that output into something a network can use, and where it fails. Numbers help: microsecond timestamps, a dynamic range quoted above 120 dB, and the trail length of a moving object in a long window.</p>
+<p><a class="btn primary big" href="../../#/topic/event-vision">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>A camera that reports change <span class="muted small">· 8 steps</span></li><li>Events, polarity and timestamps <span class="muted small">· 8 steps</span></li><li>Accumulating events into frames <span class="muted small">· 8 steps</span></li><li>Voxel grids and time surfaces <span class="muted small">· 8 steps</span></li><li>Latency, dynamic range and blur <span class="muted small">· 8 steps</span></li><li>Pitfalls: silence, noise and flicker <span class="muted small">· 8 steps</span></li><li>Detection and tracking with events <span class="muted small">· 8 steps</span></li><li>Common mistakes and interview drill <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How does an event camera work, and what does it output? <span class="lv lv-easy">Easy</span></li><li>What are the main advantages and disadvantages of event cameras compared with frame cameras? <span class="lv lv-easy">Easy</span></li><li>How do you turn an event stream into an input for a convolutional network? <span class="lv lv-easy">Easy</span></li><li>How do you choose the accumulation window for event frames? <span class="lv lv-medium">Medium</span></li><li>Explain the voxel-grid representation with temporal interpolation. <span class="lv lv-medium">Medium</span></li><li>How would you detect and track a small, fast object such as a drone with an event camera? <span class="lv lv-medium">Medium</span></li><li>What noise sources affect event cameras, and how do you filter them? <span class="lv lv-medium">Medium</span></li><li>Design a drone detector that fuses an RGB camera with an event camera. <span class="lv lv-hard">Hard</span></li><li>Your event camera is moved from a fixed mast to a moving vehicle. What changes and how do you adapt the pipeline? <span class="lv lv-hard">Hard</span></li><li>An event-based detector works in the lab but fails outdoors on windy, sunny days. How do you debug it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=event-vision">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Detecting and tracking fast, small objects such as drones and balls</li><li>Vision in high-contrast or low-light scenes where frame cameras saturate or blur</li><li>Low-latency, low-power sensing for robots and wearables</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Event cameras appear in research labs, drone detection, robotics and automotive pre-development. Interviewers want to hear how the sensor works, what its output looks like, how you turn that output into something a network can use, and where it fails. Numbers help: microsecond timestamps, a dynamic range quoted above 120 dB, and the trail length of a moving object in a long window.</p>
+<h2>How an event camera works</h2>
+<p>A frame camera exposes all pixels for the same time and reads out a full image at a fixed rate. An event camera, also called a dynamic vision sensor, has no frames. Each pixel independently remembers the <strong>log brightness</strong> at its last event. When the current log brightness differs from that memory by more than a <strong>contrast threshold</strong> C, the pixel emits an <strong>event</strong> and resets its memory. Because the comparison is in log units, the pixel reacts to relative change: doubling the light counts the same in a dark corner as in sunlight.</p>
+<p>An event is four numbers: <strong>(x, y, t, p)</strong>, the pixel position, a timestamp usually in microseconds, and the <strong>polarity</strong>, ON for brighter and OFF for darker. The output is an asynchronous stream sorted by time. Moving edges produce many events; a still scene seen by a still camera produces almost none.</p>
+<p>Worked example: brightness at one pixel rises from 100 to 300 units and C = 0.25. The log change is ln 3 ≈ 1.10, which crosses the threshold 4 times (1.10 / 0.25 = 4.4), so the pixel fires <strong>4 ON events</strong>. The reverse change would give 4 OFF events.</p>
+<p>Polarity also carries direction. When a dark object moves across a bright background, its leading edge darkens pixels (OFF) and its trailing edge reveals the background again (ON).</p>
+<h2>Why engineers want them</h2>
+<ul><li><strong>Latency.</strong> A change is reported within microseconds to about a millisecond. At 15 m/s a target moves about 0.5 m during one 33 ms video frame, but only about 1.5 cm in 1 ms.</li><li><strong>Dynamic range.</strong> Often quoted above 120 dB (a brightness ratio of a million to one) against about 60 dB (a thousand to one) for typical frame cameras, so a bright sky and dark trees work in one view.</li><li><strong>Little motion blur.</strong> There is no exposure time during which an edge smears.</li><li><strong>Sparse data</strong> in quiet scenes, which saves bandwidth and power.</li></ul>
+<p>The data rate depends on the scene. Eight million events per second at 8 bytes each is 64 MB/s, more than greyscale 720p video at 30 fps (about 28 MB/s). Event data is only cheap when the scene is.</p>
+<h2>From events to network inputs</h2>
+<p>Most detectors and pretrained backbones expect images, so the stream is usually converted:</p>
+<table><tr><th>Representation</th><th>What it stores</th><th>Keeps</th></tr><tr><td>Count frame</td><td>Events per pixel in a window</td><td>Activity</td></tr><tr><td>Polarity frame</td><td>ON and OFF counts, or their signed sum</td><td>Contrast sign</td></tr><tr><td>Voxel grid</td><td>B time bins, events split between neighbouring bins</td><td>Coarse timing</td></tr><tr><td>Time surface</td><td>Most recent timestamp per pixel, decayed</td><td>Recency and direction</td></tr></table>
+<p>Windows are either a <strong>fixed duration</strong>, easy to align with video labels, or a <strong>fixed number of events</strong>, which adapts to activity. Short windows are sparse and noisy; long windows let a moving object leave a trail of speed × window, for example 2 px/ms × 33 ms = 66 px.</p>
+<p>Worked example, voxel grid: a window from 0 to 40 ms with B = 5 bins. An ON event at 13 ms has normalised time 4 × 13 / 40 = 1.3, so bin 1 receives 0.7 and bin 2 receives 0.3. The total weight stays 1, and a tiny shift in time changes the tensor only slightly.</p>
+<p>When accumulating in numpy, use <code>np.add.at(frame, (y, x), values)</code>. The tempting <code>frame[y, x] += values</code> silently counts a repeated pixel only once, and busy pixels are exactly the ones that repeat.</p>
+<h2>Detection and tracking</h2>
+<p>A practical recipe is to accumulate short windows, train a standard detector on them with labels in the same coordinates, and pass detections to a Kalman-filter tracker. Against a static background a moving drone or ball becomes a compact blob on an almost empty frame, even in poor light. Rotors and other periodic motion produce dense, regular events: a two-blade rotor at 6,000 rpm passes a pixel 200 times per second.</p>
+<p>For fusion with an RGB camera, align both <strong>in space</strong> (calibration or a beam splitter) and <strong>in time</strong>. End each event window at the timestamp of the labelled RGB frame; a 4 ms clock offset at 2 px/ms already moves the label by 8 px.</p>
+<h2>Pitfalls</h2>
+<ul><li><strong>Silence.</strong> A static target in front of a static camera disappears. A hovering drone produces few events apart from its rotors, so trackers must coast and fusion with RGB helps.</li><li><strong>Noise.</strong> Background activity grows in low light; hot pixels fire constantly; mains-powered lights flicker at 100 or 120 Hz.</li><li><strong>Ego-motion.</strong> On a moving platform every edge fires, so the background is no longer silent and rates rise sharply.</li><li><strong>Saturation.</strong> Very busy scenes exceed readout bandwidth, delaying or dropping events.</li></ul>
+<p>A neighbourhood filter keeps an event only if an adjacent pixel fired within a short time, which removes isolated noise. It can also remove a real target that covers one or two pixels, so check filters on labelled small targets.</p>
+<h2>Common mistakes</h2>
+<ul><li>Accumulating with fancy indexing, so repeated pixels are undercounted.</li><li>Mixing microseconds and milliseconds in window lengths.</li><li>Swapping x and y, or treating polarity 0 and 1 as −1 and +1 inconsistently.</li><li>Summing ON and OFF into one channel when activity alternates, so it cancels.</li><li>Training with one window length and deploying with another.</li><li>Forgetting that stopped objects vanish.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Brightness falls from 400 to 100 with C = 0.25. How many events, of which polarity? <em>ln 4 ≈ 1.39, so 5 OFF events.</em></li><li>Why can a polarity-sum frame look empty over a spinning propeller? <em>ON and OFF events at the same pixels cancel; use separate channels or counts.</em></li><li>What does a voxel grid keep that a count frame loses? <em>Coarse timing, so the order and direction of motion inside the window.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/event-vision">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

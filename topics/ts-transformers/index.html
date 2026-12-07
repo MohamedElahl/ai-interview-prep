@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transformers for time series: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Interviewers want to know whether you understand what changes when a transformer reads numbers instead of words, where it genuinely helps, and how you would…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/ts-transformers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Transformers for time series">
+<meta property="og:description" content="Interviewers want to know whether you understand what changes when a transformer reads numbers instead of words, where it genuinely helps, and how you would…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/ts-transformers/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-ts-transformers.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Transformers for time series: Topic · Time series and sequence models">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/ts-transformers";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Transformers for time series","description":"Interviewers want to know whether you understand what changes when a transformer reads numbers instead of words, where it genuinely helps, and how you would…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/ts-transformers/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Time series and sequence models</p>
+<h1>Transformers for time series</h1>
+<p class="lead">Interviewers want to know whether you understand what changes when a transformer reads numbers instead of words, where it genuinely helps, and how you would prove that it beats simpler models. Expect questions on tokens and patching, masks and leakage, normalisation, channel handling, probabilistic outputs and deployment size, each usually ending in &quot;how would you measure it?&quot;.</p>
+<p><a class="btn primary big" href="../../#/topic/ts-transformers">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>3</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>From words to measurements <span class="muted small">· 10 steps</span></li><li>Time, order and no peeking <span class="muted small">· 10 steps</span></li><li>The model zoo and a reality check <span class="muted small">· 10 steps</span></li><li>Applications and interview level <span class="muted small">· 11 steps</span></li><li>Normalising windows, counting tokens and choosing a loss <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: day-ahead electricity demand <span class="muted small">· 11 steps</span></li><li>Interview drill: transformers for time series <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you adapt a transformer to time-series forecasting? <span class="lv lv-hard">Hard</span></li><li>What are the weaknesses of transformers for time series? <span class="lv lv-medium">Medium</span></li><li>How would you detect anomalies in multivariate sensor data? <span class="lv lv-hard">Hard</span></li><li>What are the lookback window and the forecast horizon? <span class="lv lv-easy">Easy</span></li><li>What is the difference between a point forecast and a probabilistic forecast? <span class="lv lv-easy">Easy</span></li><li>What is patching in time-series transformers, and why is it useful? <span class="lv lv-easy">Easy</span></li><li>What is channel independence versus channel mixing in multivariate time-series models? <span class="lv lv-medium">Medium</span></li><li>How do you include known future covariates such as calendar features, prices or promotions in a transformer forecaster? <span class="lv lv-medium">Medium</span></li><li>When might you use a pretrained time-series foundation model, and what are its limits? <span class="lv lv-medium">Medium</span></li><li>How do you evaluate a probabilistic forecast? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=ts-transformers">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/predictive-maintenance">Predictive maintenance from sensor data</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Interviewers want to know whether you understand what changes when a transformer reads numbers instead of words, where it genuinely helps, and how you would prove that it beats simpler models. Expect questions on tokens and patching, masks and leakage, normalisation, channel handling, probabilistic outputs and deployment size, each usually ending in &quot;how would you measure it?&quot;.</p>
+<h2>Why transformers for sequences of numbers</h2>
+<p>Attention links any two time steps directly, so long-range patterns, rich covariates and many related series can be modelled together, and all positions are processed in parallel. The catch is that they need plenty of data, careful design and honest comparison: on several public benchmarks a one-layer linear model (DLinear) matched or beat a series of transformer forecasters.</p>
+<h2>Tokens and patching</h2>
+<p>For text a token is a piece of a word. For a time series one point is a poor token: it carries little meaning, and attention cost grows with the square of the number of tokens. <strong>Patching</strong> groups consecutive points into one token and embeds each patch with a shared linear layer. The number of tokens is:</p>
+<pre><code>tokens = floor((L − P) / S) + 1</code></pre>
+<p>for window length L, patch length P and stride S; a stride smaller than P gives overlapping patches.</p>
+<h3>Worked example: what patching saves</h3>
+<p>A 512-point window with patch length 16 and stride 16 gives 32 tokens. Attention then computes 32 × 32 = 1,024 scores per head and layer instead of 512 × 512 = 262,144, which is 256 times fewer. The embedding from 16 values to a width of 128 costs 16 × 128 + 128 = 2,176 parameters, shared by every patch. With stride 8 instead, the same window gives floor(496 / 8) + 1 = 63 overlapping tokens.</p>
+<h2>Order, time and no peeking</h2>
+<p>Attention ignores order, so add <strong>positional encodings</strong> and <strong>time features</strong>. Cyclical features go on a circle: sin and cos of 2π × hour / 24 put hour 23 next to hour 0, and hour 18 becomes (−1, 0). To stop the model reading the answer, either encode only the history and predict the horizon directly, or use a <strong>causal mask</strong> that lets each position attend only to itself and earlier positions. For four positions that is 10 of the 16 pairs. Keep the diagonal visible: a row that masks everything makes softmax return NaN.</p>
+<p><strong>Known-future inputs</strong> such as the calendar or a weather forecast are allowed for the horizon, but train with what will really be available: historical forecasts, not measured values.</p>
+<h2>Normalisation and channels</h2>
+<p>Series drift in level and scale. <strong>Instance normalisation</strong> (RevIN) standardises each input window with its own mean and standard deviation, runs the model, and reverses the transformation on the output. The statistics must come from the input window only; including the target leaks the future.</p>
+<h3>Worked example: reversing the normalisation</h3>
+<p>A window [100, 102, 98, 100] has mean 100 and standard deviation sqrt(2) ≈ 1.414, so the model sees [0, 1.414, −1.414, 0]. If it predicts 0.5, the forecast is 0.5 × 1.414 + 100 ≈ 100.71.</p>
+<p><strong>Channel independence</strong> feeds each variable to the model as its own series with shared weights. With hundreds of variables and limited history it often beats mixing channels, because it has far fewer ways to overfit; iTransformer takes the opposite view and makes each variable a token.</p>
+<h2>Models to know</h2>
+<table><tr><th>Model</th><th>Idea</th></tr><tr><td>Informer / Autoformer</td><td>Cheaper attention for long sequences</td></tr><tr><td>Temporal Fusion Transformer</td><td>Mixes static, known-future and observed inputs; interpretable</td></tr><tr><td>PatchTST</td><td>Patching and channel independence</td></tr><tr><td>iTransformer</td><td>Each variable is a token</td></tr><tr><td>Pre-trained foundation models</td><td>Trained on many series from many domains; forecast new series zero-shot</td></tr></table>
+<p>For a pre-trained model, check whether its training data might overlap your evaluation period, and judge it per series on your own time-based split.</p>
+<h2>Outputs and losses</h2>
+<p>Predict the whole horizon at once (direct) or one step at a time (autoregressive, which compounds errors). For decisions that need a range, predict several <strong>quantiles</strong> with a pinball loss. Score forecasts with MAE or a scaled error and always report <strong>skill</strong> against seasonal naive: 1 − model error / naive error.</p>
+<h2>Beyond forecasting and deployment</h2>
+<p>The same encoder detects <strong>anomalies</strong> (flag errors far outside the normal spread: with a normal error standard deviation of 2 and a 3-sigma rule, an error of 7.2 raises an alarm), <strong>classifies</strong> windows and <strong>imputes</strong> gaps. For devices, shrink the context, enlarge patches, quantise and distil: 25 million parameters take 100 MB in float32 but 25 MB in int8.</p>
+<h2>Common mistakes</h2>
+<ul><li>Normalising a window together with its target.</li><li>Random window splits with stride 1: neighbouring windows share almost every value, so validation copies training. Split by time.</li><li><code>reshape</code> where <code>transpose</code> was needed: the shape is right and the values are scrambled.</li><li>Training with measured covariates that will only be forecasts live.</li><li>Reporting an average gain without seeds, rolling-origin splits or per-series results.</li><li>Skipping the seasonal naive and linear baselines.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>A 336-point window, patch 16, stride 8: how many tokens? <em>floor(320 / 8) + 1 = 41.</em></li><li>Seasonal naive scores MAE 20 and your model 15. What is the skill? <em>1 − 15 / 20 = 0.25.</em></li><li>Why can a linear model beat a transformer on standard benchmarks? <em>The series are short and dominated by trend and seasonality, which a linear map captures with far less chance of overfitting.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/ts-transformers">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

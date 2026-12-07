@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image processing and CNNs: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Vision roles test whether you understand convolution itself rather than only the library call: how output sizes and parameter counts follow from the kernel…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/cv-basics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Image processing and CNNs">
+<meta property="og:description" content="Vision roles test whether you understand convolution itself rather than only the library call: how output sizes and parameter counts follow from the kernel…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/cv-basics/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-cv-basics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Image processing and CNNs: Topic · Computer vision and NLP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/cv-basics";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Image processing and CNNs","description":"Vision roles test whether you understand convolution itself rather than only the library call: how output sizes and parameter counts follow from the kernel…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/cv-basics/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Computer vision and NLP</p>
+<h1>Image processing and CNNs</h1>
+<p class="lead">Vision roles test whether you understand convolution itself rather than only the library call: how output sizes and parameter counts follow from the kernel, why CNNs suit images, which architectures matter, how to train with little data and how to make a model small enough for real hardware.</p>
+<p><a class="btn primary big" href="../../#/topic/cv-basics">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Images are numbers <span class="muted small">· 10 steps</span></li><li>Filters and convolution <span class="muted small">· 10 steps</span></li><li>Convolutional networks <span class="muted small">· 10 steps</span></li><li>Training vision models: interview level <span class="muted small">· 11 steps</span></li><li>Parameters, receptive fields and normalisation <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: finding defects on a production line <span class="muted small">· 12 steps</span></li><li>Interview drill: CNNs and training <span class="muted small">· 10 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain how a convolutional layer works and why it suits images. <span class="lv lv-medium">Medium</span></li><li>How would you make a vision model run in real time on an embedded device? <span class="lv lv-hard">Hard</span></li><li>Describe a computer vision project you built end to end. <span class="lv lv-medium">Medium</span></li><li>How is a digital image represented, and what are colour spaces such as RGB and HSV? <span class="lv lv-easy">Easy</span></li><li>What do stride, padding and pooling do in a CNN? <span class="lv lv-easy">Easy</span></li><li>What is data augmentation for images, and which augmentations would you use? <span class="lv lv-easy">Easy</span></li><li>When would you use classical image processing instead of a neural network? <span class="lv lv-medium">Medium</span></li><li>Explain transfer learning for images and how you apply it with a small dataset. <span class="lv lv-medium">Medium</span></li><li>Your image classifier overfits a small dataset: training accuracy is high, validation accuracy is poor. What do you do? <span class="lv lv-hard">Hard</span></li><li>Compare CNNs and Vision Transformers. How do you choose between them? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=cv-basics">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/image-classifier">Image classifier with transfer learning</a></li><li><a href="../../#/project/object-detector">Real-time object detector</a></li><li><a href="../../#/project/segmentation">Semantic segmentation with U-Net</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Vision roles test whether you understand convolution itself rather than only the library call: how output sizes and parameter counts follow from the kernel, why CNNs suit images, which architectures matter, how to train with little data and how to make a model small enough for real hardware.</p>
+<h2>Images are arrays</h2>
+<p>A digital image is a grid of numbers. A greyscale image has one value per pixel, usually 0 (black) to 255 (white) stored as <code>uint8</code>. A colour image has three values per pixel, so its shape is <code>(height, width, 3)</code>. OpenCV loads the channels in <strong>BGR</strong> order and uses <code>(width, height)</code> for sizes, while most models expect <strong>RGB</strong> and NumPy indexes rows first. Before training, pixels are scaled to 0..1 and normalised with a per-channel mean and standard deviation. Use the same constants in deployment.</p>
+<h2>Convolution</h2>
+<p>A small grid of weights, the <strong>kernel</strong>, slides over the image. At each position it multiplies the pixels under it by its weights and adds the results, producing one number of the output <strong>feature map</strong>. A kernel of all 1/9 blurs; one whose values sum to zero responds only to edges.</p>
+<p>Pick a filter and see what it does to the image.</p>
+<p>The output width for input <code>n</code>, kernel <code>k</code>, stride <code>s</code> and padding <code>p</code> is:</p>
+<pre><code>out = (n + 2p - k) // s + 1</code></pre>
+<p>A layer with <code>C_in</code> input channels and <code>C_out</code> kernels has <code>k × k × C_in × C_out</code> weights plus <code>C_out</code> biases. The count does not depend on the image size, which is the point: the same small kernel is <strong>shared</strong> across every position. That gives far fewer parameters than a fully connected layer and <strong>translation equivariance</strong>: a pattern is detected wherever it appears.</p>
+<h3>Worked example: an edge kernel and a small network</h3>
+<p>Take a 3 × 5 image whose rows are <code>[0, 0, 0, 10, 10]</code> and the kernel with columns −1, 0, 1. Without padding the output is (5 − 3) + 1 = 3 wide and 1 high. The first window sees only zeros and gives 0. The second and third windows each give −0 + 0 + 10 = 10 per row, so 30 for three rows. The output is <strong>[0, 30, 30]</strong>: the kernel fires only where it straddles the edge.</p>
+<p>Now a small classifier on a 32 × 32 × 3 input, with 3 × 3 convolutions and padding 1:</p>
+<table><tr><th>Layer</th><th>Output</th><th>Parameters</th></tr><tr><td>Conv, 16 kernels</td><td>32 × 32 × 16</td><td>3 × 3 × 3 × 16 + 16 = 448</td></tr><tr><td>Max pool 2</td><td>16 × 16 × 16</td><td>0</td></tr><tr><td>Conv, 32 kernels</td><td>16 × 16 × 32</td><td>3 × 3 × 16 × 32 + 32 = 4,640</td></tr><tr><td>Max pool 2</td><td>8 × 8 × 32</td><td>0</td></tr><tr><td>Global average pool</td><td>32</td><td>0</td></tr><tr><td>Fully connected, 10</td><td>10</td><td>330</td></tr></table>
+<p>That is 5,418 parameters in total. Flattening the 8 × 8 × 32 map instead of pooling would need 20,490 parameters in the last layer alone.</p>
+<h2>Receptive field, pooling and normalisation</h2>
+<p>The <strong>receptive field</strong> is the patch of input that can influence one output. Each 3 × 3 stride-1 layer adds 2 pixels, so three layers see 7 × 7 with 27 weights per channel pair instead of 49 for one 7 × 7 kernel. Strides and pooling multiply the step of later layers: with the rule <code>r = r + (k − 1) × j</code> and <code>j = j × stride</code>, a stack of conv 3/1, conv 3/2, conv 3/1, pool 2/2 and conv 3/1 reaches 19 pixels. <strong>Dilation</strong> spaces the taps apart, so a 3 × 3 kernel with dilation 2 covers 5 × 5 using the same nine weights.</p>
+<p><strong>Pooling</strong> shrinks maps and adds tolerance to small shifts; it has no learnable weights. A <strong>1 × 1 convolution</strong> mixes channels at each pixel and is the cheap way to change their number. <strong>Batch normalisation</strong> rescales activations with mini-batch statistics during training and stored running averages at inference, which steadies training and allows larger learning rates; it struggles with very small batches, where group or layer normalisation are safer.</p>
+<h2>Classic image processing</h2>
+<p>Smoothing (Gaussian, median), edges (Sobel, Canny), thresholding, morphology and contours still win when conditions are controlled, data is scarce and behaviour must be easy to validate. Networks win when lighting, clutter and appearance vary.</p>
+<h2>Architectures to know</h2>
+<table><tr><th>Model</th><th>Key idea</th><th>Used for</th></tr><tr><td>VGG</td><td>Stacks of 3×3 convolutions</td><td>Simple baseline</td></tr><tr><td>ResNet</td><td>Skip connections</td><td>Default backbone</td></tr><tr><td>MobileNet</td><td>Depthwise separable convolutions</td><td>Embedded and mobile</td></tr><tr><td>EfficientNet</td><td>Balanced scaling of depth, width, resolution</td><td>Accuracy per compute</td></tr><tr><td>U-Net</td><td>Encoder-decoder with skips</td><td>Segmentation</td></tr><tr><td>Vision Transformer</td><td>Image patches as tokens</td><td>Large-scale pre-training</td></tr></table>
+<p>A <strong>depthwise separable</strong> convolution splits a standard one into a per-channel spatial filter and a 1 × 1 channel mixer. For 128 channels in and out with a 3 × 3 kernel, that is 9 × 128 + 128 × 128 = 17,536 multiply-adds per pixel instead of 147,456, about 8.4 times fewer.</p>
+<h2>Training practice</h2>
+<ul><li>Start from pre-trained weights. With very little data, freeze the backbone and train a new head; with more, unfreeze later blocks at a learning rate about ten times lower.</li><li>Augment with flips, crops and colour jitter, but only where the label stays valid: no horizontal flips for text or arrows, no 180° rotation for 6 and 9.</li><li>Split by object, scene or session, not by image, or near-duplicates leak into the test set.</li><li>A balanced C-class classifier should start near a loss of ln C (2.30 for ten classes).</li></ul>
+<h2>Efficiency</h2>
+<p>At 30 frames per second the budget is about 33 ms per frame. Compute scales with the number of pixels, so moving from 224 to 160 input cuts it to about 0.51 of the original. 8-bit quantisation often gives roughly another 2×, so 80 ms might become about 20 ms; only a measurement on the target device proves it.</p>
+<h2>Common mistakes</h2>
+<ul><li>Feeding BGR images to a model trained on RGB, or skipping the division by 255.</li><li>Passing <code>(height, width)</code> to <code>cv2.resize</code>, which expects <code>(width, height)</code>.</li><li>Adding to <code>uint8</code> arrays, which wrap around: 200 + 100 becomes 44.</li><li>Forgetting <code>model.eval()</code>, so dropout and batch normalisation behave as in training.</li><li>Judging a rare-defect detector by accuracy: always answering &quot;good&quot; scores 99.5% when 1 in 200 parts is bad. Choose the threshold by the cost of misses and false alarms.</li><li>Augmentations that change the label.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>A 64-pixel input passes through two layers with kernel 5, stride 2 and padding 2. What is the output width? <em>32 after the first layer and 16 after the second.</em></li><li>How many parameters does a 3 × 3 convolution from 64 to 128 channels have, with biases? <em>3 × 3 × 64 × 128 + 128 = 73,856.</em></li><li>Why are two 3 × 3 layers preferred to one 5 × 5? <em>Same 5 × 5 receptive field, 18 instead of 25 weights per channel pair and an extra non-linearity.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/cv-basics">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

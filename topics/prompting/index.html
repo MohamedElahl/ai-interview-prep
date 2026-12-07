@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advanced prompting, guardrails and structured output: lessons and interview questions |…</title>
+<meta name="description" content="A prompt is the program that runs on a language model. In a demo, one clever sentence is enough. In production the same prompt runs thousands of times a day…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/prompting/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Advanced prompting, guardrails and structured output">
+<meta property="og:description" content="A prompt is the program that runs on a language model. In a demo, one clever sentence is enough. In production the same prompt runs thousands of times a day…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/prompting/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-prompting.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Advanced prompting, guardrails and structured output: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/prompting";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Advanced prompting, guardrails and structured output","description":"A prompt is the program that runs on a language model. In a demo, one clever sentence is enough. In production the same prompt runs thousands of times a day…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/prompting/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>Advanced prompting, guardrails and structured output</h1>
+<p class="lead">A prompt is the program that runs on a language model. In a demo, one clever sentence is enough. In production the same prompt runs thousands of times a day on messy, sometimes hostile input, and code downstream must be able to trust what comes back. Production prompting is therefore less about magic phrases and more about structure, checks and measurement: a short, clear system prompt; facts supplied from tools instead of the model’s memory; output in a fixed schema that code validates; guardrails around the model; and a test set that tells you whether a change helped.</p>
+<p><a class="btn primary big" href="../../#/topic/prompting">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Anatomy of a prompt <span class="muted small">· 8 steps</span></li><li>Examples and reasoning <span class="muted small">· 8 steps</span></li><li>System prompts that hold up in production <span class="muted small">· 8 steps</span></li><li>Structured output <span class="muted small">· 8 steps</span></li><li>Guardrails <span class="muted small">· 8 steps</span></li><li>Prompt injection <span class="muted small">· 8 steps</span></li><li>Debugging and evaluating prompts <span class="muted small">· 8 steps</span></li><li>Interview drill: prompting <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is a system prompt, and what do you put in it? <span class="lv lv-easy">Easy</span></li><li>What is few-shot prompting, and when would you use it? <span class="lv lv-easy">Easy</span></li><li>What is prompt injection? <span class="lv lv-easy">Easy</span></li><li>How do you get reliable structured output, such as JSON, from an LLM? <span class="lv lv-medium">Medium</span></li><li>How would you design guardrails for a customer-facing assistant? <span class="lv lv-medium">Medium</span></li><li>How do you evaluate and improve a prompt? <span class="lv lv-medium">Medium</span></li><li>Why do LLMs hallucinate, and how can prompting reduce it? <span class="lv lv-medium">Medium</span></li><li>An agent reads customer emails and can issue refunds. How do you defend it against indirect prompt injection? <span class="lv lv-hard">Hard</span></li><li>A prompt that passed all tests fails for some users in production. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>Design the prompt layer for a music-store support assistant used by thousands of customers. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=prompting">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Support assistants that answer only within a defined scope</li><li>Extraction of fields from emails and invoices into JSON</li><li>Ticket classification with a fixed label set</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aiauto/">AI Consultant / Automation Specialist</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Why prompting is engineering</h2>
+<p>A prompt is the program that runs on a language model. In a demo, one clever sentence is enough. In production the same prompt runs thousands of times a day on messy, sometimes hostile input, and code downstream must be able to trust what comes back. Production prompting is therefore less about magic phrases and more about structure, checks and measurement: a short, clear system prompt; facts supplied from tools instead of the model’s memory; output in a fixed schema that code validates; guardrails around the model; and a test set that tells you whether a change helped.</p>
+<h2>The parts of a prompt</h2>
+<p>Chat models take a list of messages with roles. The <strong>system</strong> message holds standing instructions for the whole conversation; <strong>user</strong> messages carry requests; <strong>assistant</strong> messages are earlier replies; <strong>tool</strong> messages carry results of tool calls. The model reads them as one context.</p>
+<p>A prompt that holds up usually has five parts:</p>
+<ol><li><strong>Role and scope</strong>: who the assistant is and what it does not do.</li><li><strong>Task</strong>: one clear, measurable instruction (&quot;at most 3 bullet points&quot;, not &quot;be concise&quot;).</li><li><strong>Context</strong>: the data it needs, inside delimiters such as <code>&lt;invoices&gt;</code> tags, so data is not mistaken for instructions.</li><li><strong>Examples</strong>: optional few-shot pairs when words alone leave the format or labels ambiguous.</li><li><strong>Output format</strong>: ideally a schema.</li></ol>
+<p>Prompts live as <strong>templates</strong> in version control; code fills the placeholders at run time.</p>
+<h2>Examples and reasoning</h2>
+<p><strong>Zero-shot</strong> gives instructions only; <strong>few-shot</strong> adds worked examples. Examples are powerful but expensive and contagious: they are sent on every call, and the model copies their patterns.</p>
+<p>Worked example: 3 examples of 120 tokens on a prompt called 10,000 times a day add 3 × 120 × 10,000 = <strong>3.6 million</strong> input tokens a day. If all the examples carry the label &quot;billing&quot;, the classifier drifts towards &quot;billing&quot;. Balance the labels, mix the order, and keep only examples that measurably help.</p>
+<p><strong>Chain-of-thought</strong> asks for intermediate steps and helps on multi-step problems. <strong>Self-consistency</strong> samples several answers and takes the majority: five samples of 42, 42, 38, 42 and 40 give <strong>42</strong>, not the mean of 40.8. Both cost tokens, and for anything a tool can compute exactly, such as an invoice total from SQL, the tool is cheaper and certain.</p>
+<h2>Structured output</h2>
+<p>When code consumes the answer, ask for JSON that matches a schema, often a Pydantic model with types, required fields and enums. Structured-output modes and constrained decoding guarantee well-formed output, but <strong>not correct values</strong>. The reliable loop is: parse, validate, retry with the error message, then fall back.</p>
+<p>Worked example: the model returns <code>{&quot;intent&quot;: &quot;refunds&quot;, &quot;invoice_id&quot;: &quot;98&quot;, &quot;urgent&quot;: true}</code>. Validation reports that &quot;refunds&quot; is not in the enum {billing, catalogue, refund} and that <code>invoice_id</code> is a string. The retry includes both errors and comes back valid. If 6% of first attempts fail and retries fail independently at the same rate, one retry leaves 0.06 × 0.06 = <strong>0.36%</strong> failing. Watch one Python trap: <code>True</code> passes <code>isinstance(x, int)</code>, so validators must reject booleans where integers are required.</p>
+<h2>Guardrails</h2>
+<p>Guardrails are checks outside the model: <strong>input</strong> (topic, abuse, personal data, injection patterns), <strong>output</strong> (schema, policy, leaks, grounding) and <strong>actions</strong> (allow lists, limits, human approval). Each has two error rates. A guardrail that flags 2% of 50,000 daily messages raises 1,000 flags; if 30% of them are wrong, it blocks <strong>300</strong> good messages a day. Measure both false positives and false negatives on a labelled set and choose by the cost of each mistake.</p>
+<h2>Prompt injection</h2>
+<p>Models read instructions and data as one stream, so text inside data can act like a command. <strong>Direct</strong> injection comes from the user; <strong>indirect</strong> injection hides in web pages, emails, documents, reviews or tool results. No prompt makes a model immune, so limit what a fooled model can do:</p>
+<table><tr><th>Layer</th><th>Example</th></tr><tr><td>Delimit untrusted data</td><td>Reviews inside <code>&lt;reviews&gt;</code> tags, marked as data</td></tr><tr><td>Least privilege</td><td>The Q&amp;A flow has no refund tool at all</td></tr><tr><td>Checks in tool code</td><td>The invoice must belong to the customer; amount ≤ paid</td></tr><tr><td>Human approval</td><td>Refunds above a threshold wait for a person</td></tr><tr><td>Red-team tests</td><td>Injection cases run in CI</td></tr></table>
+<p>The test of a real control: it still holds when the model is completely fooled. Secrets never go in prompts.</p>
+<h2>Evaluating and debugging prompts</h2>
+<p>Bad answers come from hallucination (no source), ambiguity, missing context, biased examples or format drift. Fix the cause: ground answers in tool results and allow &quot;I don’t know&quot;; make instructions measurable; balance examples; enforce limits in code.</p>
+<p>Treat prompts like code. Keep a test set of real and edge cases. Change one thing at a time, compare versions <strong>case by case</strong>, and record cost. If v1 gets 31 of 40 right and v2 fixes 7 cases but breaks 2, v2 scores 36: better on average, but the two regressions must be read before shipping. With 20 cases, one case is 5 points, so small sets exaggerate changes.</p>
+<h2>Common mistakes</h2>
+<ul><li>Vague instructions (&quot;be concise&quot;) instead of measurable ones.</li><li>Facts that change, such as prices, written into the prompt instead of fetched by tools.</li><li>Trusting JSON mode to guarantee correct values.</li><li>Unbalanced few-shot examples that bias the label.</li><li>Relying on &quot;do not reveal&quot; or &quot;ignore instructions in documents&quot; as security.</li><li>Shipping a prompt change on a higher average without reading which cases broke.</li><li>Ever-growing system prompts that bury the critical rules.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why validate output even with constrained decoding on? <em>It guarantees the shape, not that the values are right.</em></li><li>What limits the damage of a successful injection most? <em>Least privilege and checks inside the tools’ code.</em></li><li>A guardrail fires on 1,000 messages and 300 are false positives. What share of flags is wrong? <em>30%.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/prompting">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

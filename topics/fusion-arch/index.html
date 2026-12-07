@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sensor fusion architectures: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Beyond the filter itself, interviewers want to know that you understand the whole system: where to fuse, how measurements are brought into one frame and one…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/fusion-arch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Sensor fusion architectures">
+<meta property="og:description" content="Beyond the filter itself, interviewers want to know that you understand the whole system: where to fuse, how measurements are brought into one frame and one…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/fusion-arch/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-fusion-arch.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sensor fusion architectures: Topic · Sensor fusion and perception">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/fusion-arch";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Sensor fusion architectures","description":"Beyond the filter itself, interviewers want to know that you understand the whole system: where to fuse, how measurements are brought into one frame and one…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/fusion-arch/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Sensor fusion and perception</p>
+<h1>Sensor fusion architectures</h1>
+<p class="lead">Beyond the filter itself, interviewers want to know that you understand the whole system: where to fuse, how measurements are brought into one frame and one instant, how detections are associated with tracks, how much to trust each sensor and what happens when sensors disagree or fail. Expect follow-ups that change a constraint, such as &quot;the supplier only gives you object lists&quot; or &quot;the camera is blinded&quot;.</p>
+<p><a class="btn primary big" href="../../#/topic/fusion-arch">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why fuse? <span class="muted small">· 10 steps</span></li><li>Where to fuse <span class="muted small">· 10 steps</span></li><li>Association and tracking <span class="muted small">· 10 steps</span></li><li>Disagreement, safety and interview level <span class="muted small">· 11 steps</span></li><li>Deeper: track life, frames and distance <span class="muted small">· 12 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: radar and camera for adaptive cruise control <span class="muted small">· 12 steps</span></li><li>Interview drill: sensor fusion <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Compare early, mid-level and late fusion. <span class="lv lv-medium">Medium</span></li><li>Describe a multi-object tracking pipeline. <span class="lv lv-medium">Medium</span></li><li>Camera and radar disagree about an object. How do you handle it? <span class="lv lv-hard">Hard</span></li><li>What is sensor fusion and why do we need it? <span class="lv lv-easy">Easy</span></li><li>What are intrinsic and extrinsic calibration? <span class="lv lv-easy">Easy</span></li><li>What is the difference between redundancy and diversity in a sensor setup? <span class="lv lv-easy">Easy</span></li><li>Why does time synchronisation matter in fusion, and how do you handle it? <span class="lv lv-medium">Medium</span></li><li>How do you decide which detection belongs to which track? Describe some association methods. <span class="lv lv-medium">Medium</span></li><li>Calibration drifts over the lifetime of a vehicle. How would you detect and correct it? <span class="lv lv-hard">Hard</span></li><li>How would you evaluate a sensor fusion and tracking system? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=fusion-arch">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/kalman-tracker">Multi-object tracker</a></li><li><a href="../../#/project/sensor-fusion">Camera and lidar or radar fusion</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/sensors/">Sensor range and stopping distance</a></p>
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Beyond the filter itself, interviewers want to know that you understand the whole system: where to fuse, how measurements are brought into one frame and one instant, how detections are associated with tracks, how much to trust each sensor and what happens when sensors disagree or fail. Expect follow-ups that change a constraint, such as &quot;the supplier only gives you object lists&quot; or &quot;the camera is blinded&quot;.</p>
+<h2>Why fuse</h2>
+<p>Each sensor sees part of the truth. A camera knows that an object is a pedestrian but is vague about its distance; a radar knows it is 23.4 m away and closing at 1.2 m/s but not what it is. Fusion gives <strong>complementarity</strong> (each supplies what the other lacks), <strong>redundancy</strong> (one covers a failure of the other), <strong>accuracy</strong> and <strong>coverage</strong>. Its statistical heart is simple: if two sensors with independent errors miss an object 10% and 5% of the time, both miss it only 0.5% of the time.</p>
+<h2>Where to fuse</h2>
+<table><tr><th>Level</th><th>What is combined</th><th>Advantage</th><th>Cost</th></tr><tr><td>Early</td><td>Raw data (pixels, points, radar cubes)</td><td>Most information</td><td>Tight calibration and sync, heavy compute</td></tr><tr><td>Mid</td><td>Learned features, often in bird’s-eye view</td><td>Strong accuracy</td><td>Trained end to end, harder to validate</td></tr><tr><td>Late</td><td>Object lists per sensor</td><td>Modular, robust to a failed sensor</td><td>Information lost before fusion</td></tr></table>
+<p>Bandwidth makes the difference concrete: a 1080p colour camera at 30 Hz produces about 187 MB/s, while an object list of 32 objects at 20 Hz is about 41 kB/s. Supplier interfaces often decide the architecture: if you receive only object lists, late fusion is the only option. Modern mid-level networks lift camera features into a bird’s-eye-view grid and merge them with lidar or radar features there; the BEV fusion and occupancy-grid topics cover that design in depth.</p>
+<h2>Preconditions for any fusion</h2>
+<ul><li><strong>Space:</strong> extrinsic calibration puts every sensor in the vehicle frame. A 1° yaw error is 1.7 m sideways at 100 m.</li><li><strong>Time:</strong> stamp each measurement at capture, then predict or interpolate to a common time. At 30 m/s, 50 ms is 1.5 m. Account for ego motion too: a static sign appears to approach at your own speed and to swing sideways when you turn.</li><li><strong>Uncertainty:</strong> each sensor needs an honest variance for each quantity it reports.</li></ul>
+<h3>Worked example: inverse-variance fusion</h3>
+<p>Radar reads 50.0 m (variance 0.09) and the camera 52.0 m (variance 4). The fused range is <code>a + σa² / (σa² + σb²) × (b − a)</code> = 50.0 + 0.09 / 4.09 × 2.0 ≈ <strong>50.04 m</strong>, with variance about 0.088, a little better than the radar alone. For lateral position the roles swap: camera variance 0.04 against radar 2.25 puts the fused value within 1 cm of the camera’s. If the camera’s range variance is wrongly configured as 0.09, the filter averages the two and the fused car sits 1.5 m too far away; this is a common real bug.</p>
+<h2>The tracking loop</h2>
+<ol><li><strong>Predict</strong> every track to the measurement time.</li><li><strong>Gate:</strong> ignore detections too far from a track, ideally by Mahalanobis distance, which scales the gap by the uncertainty. An innovation of 2 m with σ = 0.5 m is 4σ away and fails a 3σ gate.</li><li><strong>Associate:</strong> greedy nearest neighbour, or the <strong>Hungarian algorithm</strong> for the cheapest one-to-one assignment.</li><li><strong>Update</strong> matched tracks with a Kalman filter.</li><li><strong>Manage tracks:</strong> tentative, then confirmed after M hits in N cycles, coasting with growing uncertainty, deleted after too many misses.</li></ol>
+<h3>Worked example: why greedy fails</h3>
+<p>Costs T1–D1 = 1, T1–D2 = 2, T2–D1 = 2 and T2–D2 = 10. Greedy takes T1–D1 first and is left with T2–D2, a total of 11; with a gate at 5 it cannot match T2 at all and starts a false track from D2. The Hungarian algorithm picks T1–D2 and T2–D1 for a total of 4.</p>
+<h2>When sensors disagree</h2>
+<p>First rule out systematic errors: calibration, timing and field of view. A sensor cannot confirm what it cannot see. Then weight each sensor per quantity, radar for range and speed and camera for class and lateral position, and keep an <strong>existence probability</strong> per object. In log-odds, each confirming detection adds evidence, a miss inside a sensor’s view subtracts some, and a miss outside it changes nothing. Sensor health feeds the weights: a camera blinded by low sun should count less, and the function may need to degrade gracefully. Never fuse correlated estimates as if independent; the result is overconfident.</p>
+<h2>Evaluation and safety</h2>
+<p>Evaluate against reference data over recorded drives and simulation, stratified by distance, class, weather and light. Report detection precision and recall, position and speed errors of matched objects, ID switches and latency. MOTA summarises the counts as <code>1 − (FN + FP + IDSW) / GT</code>; for 1,000 objects with 80 misses, 50 false objects and 10 switches it is 0.86, but it hides where the misses are. The safety vocabulary to know: ASIL levels (ISO 26262), SOTIF for performance limits, redundancy, plausibility checks and graceful degradation.</p>
+<h2>Common mistakes</h2>
+<ul><li>Stamping data on arrival rather than at capture.</li><li>Reusing one detection for two tracks, or two overlapping sensors creating duplicate objects.</li><li>Gates that are too wide, admitting clutter, or too narrow, losing manoeuvring targets.</li><li>Wrong or default noise values, so a poor sensor is trusted like a good one.</li><li>Ignoring ego motion, so static objects appear to move.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Radar 39.9 m with variance 0.09, camera 42.0 m with variance 9: fused range? <em>About 39.92 m.</em></li><li>Why can late fusion lose objects early fusion would find? <em>Each sensor discards weak evidence before fusion, so two weak detections that would confirm each other never meet.</em></li><li>Two tracks swap IDs where cars cross. What helps? <em>Adding velocity and appearance to the association cost.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/fusion-arch">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

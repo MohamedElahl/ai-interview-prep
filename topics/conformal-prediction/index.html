@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conformal prediction and calibrated uncertainty: lessons and interview questions | AI…</title>
+<meta name="description" content="Safety-minded teams ask how you would put an honest margin around a prediction. You should be able to run split conformal prediction by hand, including the n…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/conformal-prediction/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Conformal prediction and calibrated uncertainty">
+<meta property="og:description" content="Safety-minded teams ask how you would put an honest margin around a prediction. You should be able to run split conformal prediction by hand, including the n…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/conformal-prediction/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-conformal-prediction.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Conformal prediction and calibrated uncertainty: Topic · Research track: event vision, forecasting and uncertainty">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/conformal-prediction";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Conformal prediction and calibrated uncertainty","description":"Safety-minded teams ask how you would put an honest margin around a prediction. You should be able to run split conformal prediction by hand, including the n…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/conformal-prediction/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Research track: event vision, forecasting and uncertainty</p>
+<h1>Conformal prediction and calibrated uncertainty</h1>
+<p class="lead">Safety-minded teams ask how you would put an honest margin around a prediction. You should be able to run split conformal prediction by hand, including the n + 1 correction, state the guarantee and its assumption, explain why coverage and size are both reported, and adapt the method to multi-step forecasts and to drift.</p>
+<p><a class="btn primary big" href="../../#/topic/conformal-prediction">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Why calibrated uncertainty <span class="muted small">· 8 steps</span></li><li>Split conformal step by step <span class="muted small">· 8 steps</span></li><li>The n + 1 correction and the guarantee <span class="muted small">· 8 steps</span></li><li>Coverage and region size <span class="muted small">· 8 steps</span></li><li>Assumptions and what breaks them <span class="muted small">· 8 steps</span></li><li>Adaptive regions <span class="muted small">· 8 steps</span></li><li>Regions for multi-step forecasts <span class="muted small">· 8 steps</span></li><li>Drift, adaptive inference and interview drill <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is split conformal prediction, step by step? <span class="lv lv-easy">Easy</span></li><li>What does the conformal coverage guarantee promise, and what does it not promise? <span class="lv lv-easy">Easy</span></li><li>Why do we report both coverage and region size? <span class="lv lv-easy">Easy</span></li><li>Walk me through computing a conformal radius by hand, including the n + 1 correction. <span class="lv lv-medium">Medium</span></li><li>How would you build conformal regions for a multi-step trajectory forecast? <span class="lv lv-medium">Medium</span></li><li>How can you make conformal regions adapt to how hard each input is? <span class="lv lv-medium">Medium</span></li><li>Compare conformal regions with the covariance from a Kalman filter or a Bayesian model. <span class="lv lv-medium">Medium</span></li><li>How does adaptive conformal inference handle distribution shift? <span class="lv lv-hard">Hard</span></li><li>Your conformal regions cover 82% on the test set instead of 90%. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>Design danger zones around forecast drone positions for a collision-avoidance system. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=conformal-prediction">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Safety margins around predicted positions of vehicles, people and drones</li><li>Prediction intervals for demand, price and medical forecasts</li><li>Sets of plausible labels in classification with a guaranteed error rate</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Safety-minded teams ask how you would put an honest margin around a prediction. You should be able to run split conformal prediction by hand, including the n + 1 correction, state the guarantee and its assumption, explain why coverage and size are both reported, and adapt the method to multi-step forecasts and to drift.</p>
+<h2>The idea</h2>
+<p>A point forecast says where a drone will be; a planner also needs to know how far off it could be. Many models produce uncertainty, but a Kalman covariance or a predicted variance is right only if the model’s assumptions hold, and in practice such regions are often overconfident. <strong>Conformal prediction</strong> sets the size of prediction regions from real errors on held-out data, and guarantees coverage under one main assumption: calibration and test data are exchangeable, for example drawn independently from the same distribution.</p>
+<h2>Split conformal, step by step</h2>
+<ol><li>Train any model on the <strong>training</strong> set.</li><li>On a separate <strong>calibration</strong> set of n examples, compute a <strong>nonconformity score</strong> for each, for example the absolute error, or the Euclidean error of a 2D position.</li><li>Sort the scores and take the k-th smallest, with <strong>k = ⌈(n + 1)(1 − α)⌉</strong>. Call it q̂.</li><li>For a new input, the region is every value whose score would be at most q̂: the interval ŷ ± q̂, or a disc of radius q̂ around a 2D forecast.</li></ol>
+<p>Worked example: nine calibration errors, sorted, are 4, 6, 7, 9, 10, 12, 15, 18 and 25 px. For α = 0.2, k = ⌈10 × 0.8⌉ = 8, so q̂ = 18 px and each forecast gets a disc of area π × 18² ≈ 1,018 px². For α = 0.1, k = 9 and q̂ = 25 px. For α = 0.05, k = ⌈9.5⌉ = 10 &gt; 9, so no finite radius works and more calibration data is needed.</p>
+<h2>Why n + 1, and what is guaranteed</h2>
+<p>Add the new test point to the n calibration points. If all n + 1 are <strong>exchangeable</strong>, for example independent draws from one distribution, the test score is equally likely to take any of the n + 1 ranks. It is at most the k-th calibration score exactly when its rank is at most k, which has probability k / (n + 1). Choosing k as above makes this at least 1 − α:</p>
+<p><strong>P(Y_test in region) ≥ 1 − α</strong>, for any model and any error distribution.</p>
+<p>With continuous scores and no ties, coverage is also at most 1 − α + 1 / (n + 1). For n = 19 and α = 0.1, k = 18 and coverage is exactly 18 / 20 = 0.90. A plain 90th percentile of the 19 values interpolates near the 17.2th value and under-covers.</p>
+<p>The guarantee is <strong>marginal</strong>: averaged over test examples. It says nothing about each kind of input and nothing about region size. It also fails if calibration and test data differ.</p>
+<h2>Coverage and size</h2>
+<p>Report both. <strong>Coverage</strong> checks validity; <strong>size</strong> (mean width, radius or area) checks usefulness. A region as large as the image always covers and never helps, so compare sizes only among methods that reach the target. Measured coverage is itself noisy: its standard error is about √(c(1 − c)/m), roughly one percentage point for 1,000 test points at 90%, and overlapping windows from few sequences make the effective m smaller.</p>
+<p>Conformal calibration does not make a weak model good, but it turns a better model into smaller valid regions: a model with smaller errors gets a smaller q̂.</p>
+<h2>What breaks it</h2>
+<ul><li><strong>Distribution shift:</strong> new conditions, targets or sensors.</li><li><strong>Leakage:</strong> calibration errors measured on training data are too small.</li><li><strong>Correlation:</strong> many overlapping windows from a few sequences behave like few examples.</li><li><strong>Selection:</strong> picking α or the score after looking at test coverage.</li></ul>
+<p>Always slice coverage by groups such as speed or distance. Worked example: 800 slow windows covered at 98% and 200 fast windows at 58% average to exactly 90%, yet fast targets escape 42% of the time. <strong>Group-conditional (Mondrian) calibration</strong> gives each group its own threshold and guarantee.</p>
+<h2>Adaptive regions</h2>
+<p>Any score that is fixed before calibration (not fitted to the calibration data) keeps the guarantee, so design scores that adapt. A <strong>normalised score</strong> divides the error by a predicted difficulty σ̂(x), such as a learned error estimate or a Kalman standard deviation; the radius becomes q̂ × σ̂(x). With q̂ = 1.8, a forecast with σ̂ = 5 px gets 9 px and one with σ̂ = 30 px gets 54 px. <strong>Conformalised quantile regression</strong> calibrates learned lower and upper quantiles in the same spirit.</p>
+<h2>Multi-step forecasts</h2>
+<p>Errors grow with the horizon, so calibrate a radius <strong>per step</strong> or per reported horizon. Each step then has its own marginal guarantee, but these do not combine: five independent 90% steps hold together only about 0.9⁵ ≈ 59% of the time. For <strong>joint</strong> coverage of the whole path, use Bonferroni (α / T per step, conservative) or calibrate one score per trajectory, maxₜ eₜ / σₜ, which uses the real correlation between steps and usually gives smaller regions.</p>
+<h2>Drift: adaptive conformal inference</h2>
+<p>When conditions drift, <strong>ACI</strong> updates a running level after each outcome: αₜ₊₁ = αₜ + γ(α − errₜ), with errₜ = 1 after a miss. With α = 0.1 and γ = 0.05, one miss moves αₜ from 0.1 to 0.055, so the next region is wider; each hit raises it by only 0.005. The long-run miss rate is pushed towards α. ACI needs the true outcomes, which a forecaster receives a moment later, and γ trades reaction speed against stability.</p>
+<h2>Common mistakes</h2>
+<ul><li>np.quantile without the n + 1 correction.</li><li>Calibrating on training data.</li><li>Claiming per-input or per-group coverage from a marginal guarantee.</li><li>Comparing region sizes between methods with different coverage.</li><li>Presenting per-step regions as whole-path regions.</li><li>Choosing α after looking at the test set.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>n = 99 and α = 0.05: which score is the threshold? <em>The 95th smallest, since ⌈100 × 0.95⌉ = 95.</em></li><li>Method A covers 95% with large regions, B 88% with small ones, target 90%. Which is better? <em>A; B is not valid at this target, so its size does not count.</em></li><li>One ACI step from αₜ = 0.1 after a miss, with γ = 0.01? <em>0.1 + 0.01 × (0.1 − 1) = 0.091.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/conformal-prediction">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

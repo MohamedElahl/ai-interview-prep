@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattern: arrays and hashing: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Many array questions have an obvious answer with two nested loops: for each item, scan the others. With n = 100,000 that is about 5 billion pairs, far too…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-arrays/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Pattern: arrays and hashing">
+<meta property="og:description" content="Many array questions have an obvious answer with two nested loops: for each item, scan the others. With n = 100,000 that is about 5 billion pairs, far too…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/pat-arrays/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-pat-arrays.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pattern: arrays and hashing: Topic · Coding interview practice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/pat-arrays";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pattern: arrays and hashing","description":"Many array questions have an obvious answer with two nested loops: for each item, scan the others. With n = 100,000 that is about 5 billion pairs, far too…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/pat-arrays/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Coding interview practice</p>
+<h1>Pattern: arrays and hashing</h1>
+<p class="lead">Many array questions have an obvious answer with two nested loops: for each item, scan the others. With n = 100,000 that is about 5 billion pairs, far too slow. Hashing removes the inner loop. A set or dict remembers what you have already seen, so the question &quot;is the partner I need somewhere earlier?&quot; becomes one lookup that costs O(1) on average. The price is O(n) extra memory.</p>
+<p><a class="btn primary big" href="../../#/topic/pat-arrays">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>6</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Spot the hashing pattern <span class="muted small">· 10 steps</span></li><li>The template: prefix sums and counts <span class="muted small">· 10 steps</span></li><li>Worked problem: trace it by hand <span class="muted small">· 11 steps</span></li><li>Bugs and interview drill <span class="muted small">· 10 steps</span></li><li>Counting and frequency buckets <span class="muted small">· 7 steps</span></li><li>In-place array tricks <span class="muted small">· 7 steps</span></li><li>Prefix and suffix products <span class="muted small">· 7 steps</span></li><li>Mock interview: pairs with a given difference <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain how you turn an O(n²) pair-search problem into O(n) with a hash map. Use two-sum as the example. <span class="lv lv-easy">Easy</span></li><li>Walk me through counting subarrays whose sum equals k when the array has negative numbers. <span class="lv lv-medium">Medium</span></li><li>You solved the problem with a hash map. The interviewer asks about complexity and trade-offs. What do you say? <span class="lv lv-medium">Medium</span></li><li>How would you find the longest run of consecutive integers in an unsorted array in linear time? What can go wrong? <span class="lv lv-hard">Hard</span></li><li>What is a prefix sum, and when would you use one? <span class="lv lv-easy">Easy</span></li><li>When would you use a set rather than a dict in a hashing solution? <span class="lv lv-easy">Easy</span></li><li>How would you group a list of words into anagram groups, and which key would you choose? <span class="lv lv-medium">Medium</span></li><li>Walk me through finding the k most frequent elements in linear time. <span class="lv lv-medium">Medium</span></li><li>Find the length of the longest subarray with equal numbers of 0s and 1s. Explain your approach and its pitfalls. <span class="lv lv-hard">Hard</span></li><li>Compute, for each index, the product of all the other elements without using division. Then the interviewer asks for O(1) extra space. What do you say? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=pat-arrays">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Fraud and deduplication systems keep a hash set of seen transaction ids so each new event is checked in constant time</li><li>Analytics engines compute running totals (prefix sums) so that any date-range total is one subtraction instead of a re-scan</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>The idea</h2>
+<p>Many array questions have an obvious answer with two nested loops: for each item, scan the others. With n = 100,000 that is about 5 billion pairs, far too slow. Hashing removes the inner loop. A <strong>set</strong> or <strong>dict</strong> remembers what you have already seen, so the question &quot;is the partner I need somewhere earlier?&quot; becomes one lookup that costs O(1) on average. The price is O(n) extra memory.</p>
+<p><strong>Prefix sums</strong> are the second tool. A running total turns any slice sum into a subtraction, and combined with a dict of how often each total has appeared, it counts subarrays with a given sum in one pass, even when the numbers are negative.</p>
+<p>Reach for hashing when the question says &quot;have I seen this?&quot;, &quot;find a pair&quot;, &quot;count matches&quot;, &quot;group by&quot;, &quot;first unique&quot; or &quot;duplicates&quot;. Reach for prefix sums when it says &quot;sum of a range&quot; or &quot;number of subarrays with sum k&quot;.</p>
+<h2>Template: one pass with a map</h2>
+<pre><code>seen = {}
+for i, x in enumerate(nums):
+    if target - x in seen:        # check first
+        return [seen[target - x], i]
+    seen[x] = i                    # then store</code></pre>
+<p>Check before storing, so an item never pairs with itself.</p>
+<h2>Template: prefix sums and counts</h2>
+<pre><code>seen = {0: 1}          # the empty prefix
+running = total = 0
+for x in nums:
+    running += x
+    total += seen.get(running - k, 0)
+    seen[running] = seen.get(running, 0) + 1</code></pre>
+<p>A subarray ending at the current item has sum k exactly when an earlier prefix equals <code>running - k</code>. The seed <code>{0: 1}</code> stands for &quot;nothing taken yet&quot; and lets subarrays that start at index 0 match.</p>
+<h2>Worked example 1: two-sum in one pass</h2>
+<p><code>nums = [3, 8, 2, 5]</code>, target 10.</p>
+<table><tr><th>i</th><th>x</th><th>need = 10 − x</th><th>in seen?</th><th>seen after</th></tr><tr><td>0</td><td>3</td><td>7</td><td>no</td><td>{3: 0}</td></tr><tr><td>1</td><td>8</td><td>2</td><td>no</td><td>{3: 0, 8: 1}</td></tr><tr><td>2</td><td>2</td><td>8</td><td>yes, index 1</td><td>return [1, 2]</td></tr></table>
+<p>The pair is found as soon as its second member arrives. Three lookups instead of up to six pair checks; on large inputs the gap is n versus n²/2.</p>
+<h2>Worked example 2: counting subarrays with sum 3</h2>
+<p><code>nums = [1, 2, -2, 3]</code>, k = 3, starting from <code>seen = {0: 1}</code>.</p>
+<table><tr><th>x</th><th>running</th><th>running − k</th><th>added</th><th>total</th><th>seen after</th></tr><tr><td>1</td><td>1</td><td>−2</td><td>0</td><td>0</td><td>{0: 1, 1: 1}</td></tr><tr><td>2</td><td>3</td><td>0</td><td>1</td><td>1</td><td>{0: 1, 1: 1, 3: 1}</td></tr><tr><td>−2</td><td>1</td><td>−2</td><td>0</td><td>1</td><td>{0: 1, 1: 2, 3: 1}</td></tr><tr><td>3</td><td>4</td><td>1</td><td>2</td><td>3</td><td>{0: 1, 1: 2, 3: 1, 4: 1}</td></tr></table>
+<p>Answer <strong>3</strong>: [1, 2], [2, −2, 3] and [3]. At the last step two earlier prefixes equal 1, so two subarrays end there. A sliding window could not do this: the −2 makes the sum go down as the window grows, so there is no rule for when to shrink.</p>
+<h2>Worked example 3: top k by frequency buckets</h2>
+<p><code>nums = [3, 1, 3, 2, 3, 1, 4]</code>, k = 2. Count: {3: 3, 1: 2, 2: 1, 4: 1}. Put each item in the bucket for its count: bucket 3 holds 3, bucket 2 holds 1, bucket 1 holds 2 and 4. Walk from the top: <strong>[3, 1]</strong>. No count can exceed n, so there are n + 1 buckets and the whole method is O(n), against O(n log n) for sorting the counts.</p>
+<h2>Complexity</h2>
+<table><tr><th>Technique</th><th>Time</th><th>Extra space</th></tr><tr><td>Set or dict, one pass</td><td>O(n) average</td><td>O(n)</td></tr><tr><td>Prefix sums, then range queries</td><td>O(n) build, O(1) per query</td><td>O(n)</td></tr><tr><td>Group by sorted letters</td><td>O(n · L log L) for words of length L</td><td>O(n · L)</td></tr><tr><td>Group by 26-count tuple</td><td>O(n · L)</td><td>O(n · L)</td></tr><tr><td>Top k with buckets</td><td>O(n)</td><td>O(n)</td></tr></table>
+<p>Dict and set lookups are O(1) on average and O(n) in the worst case when many keys collide, so say &quot;on average&quot; in an interview.</p>
+<h2>Related in-place tricks</h2>
+<p>When extra memory is forbidden, the usual trade is to sort first (O(n log n)) and use two pointers. Other O(1)-space moves: rotate by k with three reversals, move zeros with a write pointer, find a missing value in 1..n by comparing n(n + 1)/2 with the actual sum, and compute &quot;product of all others&quot; with a left pass and a running right product instead of division.</p>
+<h2>Classic problem types</h2>
+<ul><li>Two-sum and pair counting; pairs with a given difference (use a set, or a Counter when k = 0).</li><li>Duplicates, nearby duplicates (map value to its latest index), first unique character.</li><li>Subarray sum equals k; sums divisible by k (map the remainder); longest balanced 0/1 subarray (map 0 to −1 and store the <strong>first</strong> index of each balance).</li><li>Group anagrams (key: sorted letters or a count tuple).</li><li>Longest consecutive run: put everything in a set and start counting only at numbers whose predecessor is missing, so each run is walked once.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>Storing before checking</strong> in two-sum, so a single 3 pairs with itself for target 6.</li><li><strong>Forgetting the <code>{0: 1}</code> seed</strong>, which silently drops every subarray that starts at index 0.</li><li><strong>Lists as keys:</strong> they are unhashable; use a tuple.</li><li><strong>Last index instead of first</strong> when you want the longest span.</li><li><strong>Sliding window on sums with negatives:</strong> the sum is not monotonic, so use prefix sums.</li><li><strong>Counting pairs with a set when duplicates matter:</strong> use a Counter.</li><li>Claiming O(1) lookups without &quot;on average&quot;.</li></ul>
+<h2>How to talk about it</h2>
+<p>State the brute force and its cost, name the structure that removes the inner loop, code it while explaining what the map holds, test an empty list, a duplicate and a negative number, then give time and space. If the interviewer forbids extra space, offer sort plus two pointers and say what you lose (time, and the original positions).</p>
+<h2>Check yourself</h2>
+<ul><li>Why is the prefix-sum map seeded with <code>{0: 1}</code>? <em>It is the empty prefix, the left edge of every subarray that starts at index 0.</em></li><li>nums = [1, 1, 1], k = 2: how many subarrays sum to 2? <em>Two: indexes 0–1 and 1–2.</em></li><li>Why does grouping by a 26-count tuple beat sorted letters for long words? <em>Counting a word is O(L), sorting it is O(L log L).</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/pat-arrays">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

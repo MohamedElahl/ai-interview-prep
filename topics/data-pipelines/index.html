@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data pipelines and engineering basics: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="A data pipeline moves data from where it is created (application databases, event streams, files from partners) to where it is used (warehouse tables…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/data-pipelines/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Data pipelines and engineering basics">
+<meta property="og:description" content="A data pipeline moves data from where it is created (application databases, event streams, files from partners) to where it is used (warehouse tables…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/data-pipelines/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-data-pipelines.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Data pipelines and engineering basics: Topic · MLOps and system design">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/data-pipelines";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Data pipelines and engineering basics","description":"A data pipeline moves data from where it is created (application databases, event streams, files from partners) to where it is used (warehouse tables…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/data-pipelines/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · MLOps and system design</p>
+<h1>Data pipelines and engineering basics</h1>
+<p class="lead">A data pipeline moves data from where it is created (application databases, event streams, files from partners) to where it is used (warehouse tables, dashboards, model features), cleaning and reshaping it on the way. The hard part is rarely the transformation itself. It is making the pipeline trustworthy: it must run on time, survive failures and retries, notice when its input changes, and never quietly publish wrong numbers. Interviews for data and machine learning roles test exactly that judgement.</p>
+<p><a class="btn primary big" href="../../#/topic/data-pipelines">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>What a data pipeline is <span class="muted small">· 10 steps</span></li><li>Batch, streaming and where data lives <span class="muted small">· 11 steps</span></li><li>ETL, ELT and a first quality check <span class="muted small">· 11 steps</span></li><li>Idempotency and orchestration <span class="muted small">· 11 steps</span></li><li>Late data, delivery guarantees and schema change <span class="muted small">· 11 steps</span></li><li>Debugging broken pipelines <span class="muted small">· 11 steps</span></li><li>Case study: the nightly orders load <span class="muted small">· 11 steps</span></li><li>Interview drill: pipelines <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you make a daily batch pipeline reliable? <span class="lv lv-medium">Medium</span></li><li>Batch or streaming: how do you decide? <span class="lv lv-hard">Hard</span></li><li>Explain data warehouses, data lakes and lakehouses. <span class="lv lv-easy">Easy</span></li><li>What is the difference between ETL and ELT? <span class="lv lv-easy">Easy</span></li><li>What is a DAG, and what does a workflow orchestrator do? <span class="lv lv-easy">Easy</span></li><li>What is idempotency and how do you make a pipeline idempotent? <span class="lv lv-medium">Medium</span></li><li>How do you make sure data quality is good in a pipeline? <span class="lv lv-medium">Medium</span></li><li>An upstream source changes its schema without warning. How do you protect the pipeline and handle the change? <span class="lv lv-medium">Medium</span></li><li>A pipeline silently loaded wrong numbers for two weeks before anyone noticed. How do you investigate, fix and prevent it? <span class="lv lv-hard">Hard</span></li><li>Design a pipeline for events that can arrive late or be delivered more than once, where totals must still be correct. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=data-pipelines">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Nightly warehouse loads that feed reports and model training</li><li>Streaming event pipelines for fraud detection and live metrics</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/mlops/">MLOps Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What a pipeline does</h2>
+<p>A data pipeline moves data from where it is created (application databases, event streams, files from partners) to where it is used (warehouse tables, dashboards, model features), cleaning and reshaping it on the way. The hard part is rarely the transformation itself. It is making the pipeline <strong>trustworthy</strong>: it must run on time, survive failures and retries, notice when its input changes, and never quietly publish wrong numbers. Interviews for data and machine learning roles test exactly that judgement.</p>
+<h2>Batch and streaming</h2>
+<table><tr><th></th><th>Batch</th><th>Streaming</th></tr><tr><td>Freshness</td><td>Hours or a day</td><td>Seconds</td></tr><tr><td>Complexity</td><td>Lower: easy to rerun and test</td><td>Higher: state, ordering, late data</td></tr><tr><td>Example</td><td>Nightly revenue report</td><td>Blocking a fraudulent card payment</td></tr></table>
+<p>Start by asking how fresh the data must be and what a delay costs. Choose streaming only when a decision loses its value within seconds.</p>
+<h2>ETL, ELT and storage</h2>
+<p><strong>ETL</strong> transforms data before loading it. <strong>ELT</strong> loads raw data first and transforms it inside the warehouse with SQL, which keeps an untouched raw copy: if a transform has a bug, you fix it and rebuild from raw. A <strong>warehouse</strong> holds structured tables for fast analytical SQL, a <strong>lake</strong> holds cheap files of any shape, and a <strong>lakehouse</strong> adds tables with transactions and schemas on top of lake files.</p>
+<p>Two storage ideas save most of the cost. <strong>Partitioning</strong> splits a table into folders, usually by date, so a query or a rerun touches only the dates it needs. <strong>Columnar formats</strong> such as Parquet let a query read only the columns it uses.</p>
+<h3>Worked example: what a query reads</h3>
+<p>An events table has 365 daily partitions of 2 GB (730 GB) and 30 columns of similar size. A report on 3 columns for the last 7 days reads 7 × 2 GB = 14 GB of partitions and 10% of the columns: 1.4 GB, about 520 times less than a full scan. Over 30 days it would read 6 GB.</p>
+<h2>Reliable by design</h2>
+<ul><li><strong>Idempotent tasks.</strong> Running a task twice must give the same result as running it once. Overwrite the run date&#39;s partition, or upsert (MERGE) on a key; never blind-append. A table with ids 1 to 5 that receives ids 4 to 7 twice by upsert ends with 7 rows; by append, with 13.</li><li><strong>Parameterise by run date.</strong> A task for 1 March must use 1 March even when rerun on 9 March. That makes <strong>backfills</strong> (reruns for past dates) routine.</li><li><strong>Incremental extraction.</strong> Read only rows changed since the last successful run (a watermark on <code>updated_at</code>, or change data capture from the database log), with a small overlap to catch late commits, and move the watermark only after the load succeeds.</li><li><strong>Stage, check, then publish.</strong> Land raw data in staging, run checks, and stop with an alert when a serious check fails, so yesterday&#39;s good data stays on the dashboard.</li><li><strong>Orchestration.</strong> A DAG of tasks with dependencies, schedules, retries, timeouts and alerts.</li></ul>
+<h3>Worked example: a backfill and a volume check</h3>
+<p>A bug corrupted 1 to 14 March. Each daily run takes 20 minutes and the orchestrator allows 3 in parallel: 14 / 3 rounded up is 5 waves, so 100 minutes. Because each task overwrites its own partition, a date that is run twice is harmless.</p>
+<p>For the volume check, the last seven loads averaged 200,000 rows. A ±30% band accepts 140,000 to 260,000 rows: 210,000 passes, 135,000 stops the load. Tune bands on history so alerts are rare and real.</p>
+<h2>Data quality</h2>
+<p>Check row counts against history, duplicate keys, nulls in required columns, value ranges, referential integrity, and freshness. Quarantine bad rows with a reason instead of silently dropping them, and log the count removed at each step so a sudden change is visible.</p>
+<h2>Streaming details</h2>
+<p>Events carry an <strong>event time</strong> (when it happened) that differs from processing time. Windows are computed by event time, and a <strong>watermark</strong> decides how long to wait for stragglers before closing a window: a longer wait is more complete but slower. Queues usually guarantee <strong>at-least-once</strong> delivery, so consumers deduplicate on an event id; <strong>at-most-once</strong> may lose messages. End-to-end exactly-once also needs an idempotent or transactional sink.</p>
+<h2>Common mistakes</h2>
+<ul><li>Blind appends, so a retry doubles revenue.</li><li>Fan-out joins: orders worth 100 and 50, with order 1 paid in two parts, sum to 250 instead of 150 unless payments are aggregated first.</li><li><code>BETWEEN</code> on timestamps, counting midnight in two days.</li><li>Using <code>today()</code> inside a task, so reruns compute the wrong day.</li><li>Moving the watermark before the load finishes, so failed rows are never read again.</li><li>Treating a job that exits without error as proof that its data is right.</li><li>Renamed upstream columns with no data contract, loading nulls for weeks.</li></ul>
+<h2>Check yourself</h2>
+<ol><li>20 million rows change by 2% a day. How many rows does an incremental extract read each day? <em>400,000, fifty times fewer than a full reload.</em></li><li>Why keep the raw copy in an ELT pipeline? <em>So a buggy transform can be fixed and the clean tables rebuilt from the original data.</em></li><li>A queue delivers 1,000 messages, 30 of them redeliveries. How many events remain after deduplication on event id? <em>970.</em></li></ol></article>
+<p><a class="btn primary big" href="../../#/topic/data-pipelines">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

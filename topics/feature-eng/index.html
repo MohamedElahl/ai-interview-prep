@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feature engineering with pandas: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="On tabular data, good features usually beat a cleverer model. Interviewers ask you to write pandas live, to explain how you treat missing values and…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/feature-eng/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Feature engineering with pandas">
+<meta property="og:description" content="On tabular data, good features usually beat a cleverer model. Interviewers ask you to write pandas live, to explain how you treat missing values and…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/feature-eng/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-feature-eng.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Feature engineering with pandas: Topic · Core machine learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/feature-eng";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Feature engineering with pandas","description":"On tabular data, good features usually beat a cleverer model. Interviewers ask you to write pandas live, to explain how you treat missing values and…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/feature-eng/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Core machine learning</p>
+<h1>Feature engineering with pandas</h1>
+<p class="lead">On tabular data, good features usually beat a cleverer model. Interviewers ask you to write pandas live, to explain how you treat missing values and categories, and above all to show judgement: do you ask what is known at the moment of prediction, do you measure whether a feature helps, and do you think about serving it in production?</p>
+<p><a class="btn primary big" href="../../#/topic/feature-eng">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Meet the DataFrame <span class="muted small">· 10 steps</span></li><li>Group, join and reshape <span class="muted small">· 10 steps</span></li><li>Missing values, categories and scales <span class="muted small">· 10 steps</span></li><li>Feature ideas and interview level <span class="muted small">· 11 steps</span></li><li>Deeper features: scaling, cycles and smoothing <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: will this user buy this week? <span class="muted small">· 12 steps</span></li><li>Interview drill: feature engineering <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you handle missing values? <span class="lv lv-medium">Medium</span></li><li>How do you encode categorical features, especially ones with many categories? <span class="lv lv-medium">Medium</span></li><li>Tell me about feature engineering that made a real difference in a project. <span class="lv lv-hard">Hard</span></li><li>What is the difference between standardisation and min-max scaling, and when do you scale at all? <span class="lv lv-easy">Easy</span></li><li>How do you spot and handle outliers? <span class="lv lv-easy">Easy</span></li><li>What is the difference between feature selection and feature extraction? <span class="lv lv-easy">Easy</span></li><li>How do you create useful features from date and time columns? <span class="lv lv-medium">Medium</span></li><li>What problems can happen when you merge tables in pandas, and how do you guard against them? <span class="lv lv-medium">Medium</span></li><li>How do you use target encoding without leaking the label? <span class="lv lv-hard">Hard</span></li><li>How do you make sure features are computed identically at training time and in production? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=feature-eng">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/churn-prediction">Customer churn prediction</a></li><li><a href="../../#/project/fraud-detection">Card fraud detection</a></li><li><a href="../../#/project/demand-forecast">Retail demand forecasting</a></li><li><a href="../../#/project/recsys">Two-stage recommender</a></li><li><a href="../../#/project/sql-analytics">E-commerce analytics in SQL</a></li><li><a href="../../#/project/customer-segmentation">Customer segmentation</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>On tabular data, good features usually beat a cleverer model. Interviewers ask you to write pandas live, to explain how you treat missing values and categories, and above all to show judgement: do you ask <strong>what is known at the moment of prediction</strong>, do you <strong>measure</strong> whether a feature helps, and do you think about <strong>serving</strong> it in production?</p>
+<h2>pandas you must be fluent in</h2>
+<p>A DataFrame is a table of typed columns. Work on whole columns at once rather than looping over rows, and check row counts after every merge, filter and group.</p>
+<pre><code>df[&quot;total&quot;] = df[&quot;price&quot;] * df[&quot;quantity&quot;]
+df.groupby(&quot;user_id&quot;)[&quot;amount&quot;].agg(n=&quot;count&quot;, total=&quot;sum&quot;, avg=&quot;mean&quot;).reset_index()
+df.merge(users, on=&quot;user_id&quot;, how=&quot;left&quot;, validate=&quot;m:1&quot;)
+df[&quot;month&quot;] = pd.to_datetime(df[&quot;ts&quot;]).dt.month
+df[&quot;prev&quot;] = df.sort_values(&quot;ts&quot;).groupby(&quot;user_id&quot;)[&quot;amount&quot;].shift(1)
+df.pivot_table(index=&quot;user&quot;, columns=&quot;category&quot;, values=&quot;amount&quot;, aggfunc=&quot;sum&quot;, fill_value=0)</code></pre>
+<p><code>agg</code> returns one row per group; <code>transform</code> and <code>shift</code> return one value per original row, which is what you need to put a per-user feature next to every order.</p>
+<h2>The prediction moment</h2>
+<p>Most feature tables are built around a <strong>cutoff date</strong>: one row per entity per cutoff, features from strictly before the cutoff, and a label from a window after it. Stack many cutoffs (every Monday for a year, say) to get more rows and cover seasonality. Then validate the way the model will be used: train on earlier cutoffs, test on later ones, and keep all rows of one user in the same fold.</p>
+<h3>Worked example: two rows for one user</h3>
+<p>A user ordered on 5 September (40), 18 September (25), 20 September (35) and 3 October (50). Features use the 30 days before the cutoff; the label is &quot;ordered in the next 7 days&quot;.</p>
+<table><tr><th>cutoff</th><th>orders counted</th><th>n_30d</th><th>spend_30d</th><th>days since last</th><th>label</th></tr><tr><td>1 Oct</td><td>5, 18, 20 Sep</td><td>3</td><td>100</td><td>11</td><td>1</td></tr><tr><td>8 Oct</td><td>18, 20 Sep, 3 Oct</td><td>3</td><td>110</td><td>5</td><td>0</td></tr></table>
+<p>The 8 October window starts on 8 September, so the earliest order drops out. If you had computed &quot;average spend&quot; over the user’s whole history, the 1 October row would include the 3 October order: leakage.</p>
+<h2>Missing values</h2>
+<p>First ask <strong>why</strong> a value is missing; absence is often a signal (no income given, no previous order). Then drop rows if there are few, or impute: the <strong>median</strong> for skewed numbers, the most frequent value or &quot;unknown&quot; for categories, plus an <strong>indicator column</strong>. Fit the fill value on training data only. For incomes of 30, 45, 1,000 and 40 (thousands) with two gaps, the median is 42.5 while the mean is 278.75; the mean would invent two wealthy customers.</p>
+<h2>Categories</h2>
+<ul><li><strong>One-hot</strong> for a handful of categories, especially for linear models.</li><li><strong>Ordinal</strong> codes only when there is a real order.</li><li><strong>Frequency</strong> or <strong>target encoding</strong> for hundreds or thousands of values, computed inside each training fold.</li><li>The <strong>hashing trick</strong> for millions of values, accepting collisions; <strong>embeddings</strong> in deep models.</li></ul>
+<p>Target encoding needs <strong>smoothing</strong> so rare categories do not get extreme values: <code>(n × category_mean + m × global_mean) / (n + m)</code>.</p>
+<h3>Worked example: smoothing</h3>
+<p>With a global rate of 0.10 and m = 20, category A (n = 200, mean 0.30) becomes 62 / 220 = 0.282, while category B (n = 2, mean 1.0) becomes 4 / 22 = 0.182. B’s perfect raw score rested on two rows; after smoothing it ranks below A, which is the honest answer.</p>
+<h2>Numeric features</h2>
+<p>Scale for k-nearest neighbours, SVMs, neural networks and penalised linear models; trees do not need it. <strong>StandardScaler</strong> gives mean 0 and standard deviation 1, <strong>MinMaxScaler</strong> maps to 0 to 1, and <strong>RobustScaler</strong> uses the median and interquartile range so outliers matter less. Use <code>log(1 + x)</code> for long right tails with zeros. Encode cyclic values such as the hour with sine and cosine of 2π × hour / 24, so 23:00 and 00:00 end up close; you need both, because sine alone gives two hours the same value.</p>
+<h2>Features that often help</h2>
+<ul><li><strong>Aggregates per entity:</strong> count, sum, mean, max over a window.</li><li><strong>Recency:</strong> days since the last order. <strong>Frequency</strong> and <strong>monetary</strong> value complete the classic RFM trio.</li><li><strong>Ratios and trends:</strong> spend in the last 30 days divided by total spend.</li><li><strong>Time parts:</strong> hour, weekday, holiday. <strong>Interactions:</strong> price per square metre.</li></ul>
+<h2>Measuring a feature</h2>
+<p>Compare cross-validated scores with and without the feature on the <strong>same folds</strong>, and look at the per-fold differences. If the baseline AUC moves by ±0.014 across folds but the new feature wins in all five folds by an average of 0.02, that is evidence; a mean gain of 0.002 with a spread of 0.01 is not. Add feature groups one at a time and keep only what helps.</p>
+<h2>Training and serving</h2>
+<p>The feature must be computed the same way, with the same data freshness, at training time and at prediction time. Two separate implementations drift apart; a <strong>feature store</strong> or shared feature code prevents this <strong>training-serving skew</strong>.</p>
+<h2>Common mistakes</h2>
+<ul><li>Features that use the future, such as an average over all of a user’s orders.</li><li>Fitting imputers, scalers or encoders on the full dataset before splitting.</li><li>Join explosions from duplicate keys: 1,000 orders becoming 1,090 rows.</li><li>Inner joins silently dropping rows; use <code>how=&quot;left&quot;</code> and assert the row count.</li><li>Chained assignment (<code>df[mask][&quot;col&quot;] = 1</code>) instead of <code>df.loc[mask, &quot;col&quot;] = 1</code>.</li><li>Dates stored as strings, so &quot;2024-10&quot; sorts before &quot;2024-9&quot;.</li><li>Filling &quot;days since last order&quot; with 0 for new users, which says &quot;just ordered&quot;.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why add a missing-indicator column after imputing? <em>Because the fact that a value was missing can itself predict the target.</em></li><li>A category has n = 9 rows with mean 0.6, the global mean is 0.1 and m = 1. What is the smoothed encoding? <em>(5.4 + 0.1) / 10 = 0.55.</em></li><li>How do you build &quot;previous order amount&quot; without leakage? <em>Sort by time, group by user and <code>shift(1)</code>.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/feature-eng">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

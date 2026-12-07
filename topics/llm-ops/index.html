@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM systems in production: deployment, monitoring and cost: lessons and interview…</title>
+<meta name="description" content="Getting an LLM application to work is half the job; keeping it fast, reliable, observable and affordable for months is the other half. LLM systems add their…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/llm-ops/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="LLM systems in production: deployment, monitoring and cost">
+<meta property="og:description" content="Getting an LLM application to work is half the job; keeping it fast, reliable, observable and affordable for months is the other half. LLM systems add their…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/llm-ops/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-llm-ops.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LLM systems in production: deployment, monitoring and cost: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/llm-ops";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"LLM systems in production: deployment, monitoring and cost","description":"Getting an LLM application to work is half the job; keeping it fast, reliable, observable and affordable for months is the other half. LLM systems add their…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/llm-ops/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>LLM systems in production: deployment, monitoring and cost</h1>
+<p class="lead">Getting an LLM application to work is half the job; keeping it fast, reliable, observable and affordable for months is the other half. LLM systems add their own twists to ordinary operations: latency is dominated by model calls and their token counts, the provider’s rate limit is often the real capacity ceiling, cost scales with tokens rather than servers, and a system with no errors can still be giving bad answers. Interviewers want to hear how you would deploy such a system, see inside it, notice problems early and bring the bill down without hurting quality.</p>
+<p><a class="btn primary big" href="../../#/topic/llm-ops">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Deployment architecture <span class="muted small">· 8 steps</span></li><li>External APIs and webhooks <span class="muted small">· 8 steps</span></li><li>Logs, metrics and traces <span class="muted small">· 8 steps</span></li><li>The four signals of an LLM service <span class="muted small">· 8 steps</span></li><li>Alerts, SLOs and error budgets <span class="muted small">· 8 steps</span></li><li>Bottlenecks and scaling <span class="muted small">· 8 steps</span></li><li>Cost optimisation <span class="muted small">· 8 steps</span></li><li>Case study: an incident at the music store <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is the difference between logs, metrics and traces? <span class="lv lv-easy">Easy</span></li><li>What would you monitor for an LLM application in production? <span class="lv lv-easy">Easy</span></li><li>How do you handle configuration and secrets when deploying an LLM service? <span class="lv lv-easy">Easy</span></li><li>A request to your assistant takes 9 seconds. How do you find the bottleneck? <span class="lv lv-medium">Medium</span></li><li>Compare exact-match and semantic caching for LLM responses. <span class="lv lv-medium">Medium</span></li><li>How do you release a new model or prompt version safely? <span class="lv lv-medium">Medium</span></li><li>How do you secure an incoming webhook, for example a refund-completed notification? <span class="lv lv-medium">Medium</span></li><li>Design the deployment architecture for a store assistant used by thousands of customers. <span class="lv lv-hard">Hard</span></li><li>Leadership asks you to halve the LLM bill without hurting quality. What is your plan? <span class="lv lv-hard">Hard</span></li><li>At peak time, latency and errors spike for your assistant. Walk me through the incident. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=llm-ops">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Dashboards of latency, tokens, cost and errors for an assistant in production</li><li>Tracing agent runs to find slow or failing steps</li><li>Cutting model spend with caching and routing between model tiers</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a></p>
+
+<h2>Calculators</h2><p><a href="../../tools/gpu/">GPU memory for an LLM</a> · <a href="../../tools/cost/">LLM cost and throughput</a></p>
+<h2>Summary</h2><article class="lesson"><h2>Why it matters</h2>
+<p>Getting an LLM application to work is half the job; keeping it fast, reliable, observable and affordable for months is the other half. LLM systems add their own twists to ordinary operations: latency is dominated by model calls and their token counts, the provider’s rate limit is often the real capacity ceiling, cost scales with tokens rather than servers, and a system with no errors can still be giving bad answers. Interviewers want to hear how you would deploy such a system, see inside it, notice problems early and bring the bill down without hurting quality.</p>
+<h2>Deployment architecture</h2>
+<p>A production assistant is a set of services: <strong>stateless API containers</strong> behind a load balancer; <strong>workers</strong> fed by a <strong>queue</strong> for long jobs; <strong>stores</strong> for the database, vectors, cache and conversation checkpoints; and the model provider or a self-hosted model server. The same image moves through dev, staging and production, and only configuration differs. Secrets come from a secret manager, never from images, code or logs, and the service <strong>fails fast</strong> at start-up if a setting is missing. Version everything that changes behaviour: API paths, prompts and model ids. Staging should use the same model version as production, or its test results mean little.</p>
+<p><strong>Webhooks</strong> from other services, such as a payment provider reporting <code>refund.completed</code>, arrive at a public URL, so verify them: recompute the HMAC of the raw body with the shared secret and compare in constant time; reject timestamps outside a tolerance such as 5 minutes to stop replays; process each event id once; acknowledge quickly and work from a queue.</p>
+<h2>Logs, metrics and traces</h2>
+<p><strong>Logs</strong> are individual events, written as structured JSON. <strong>Metrics</strong> are numbers over time: counters, histograms and gauges for dashboards and alerts. <strong>Traces</strong> show one request as a tree of timed spans; OpenTelemetry is the open standard, and LLM-focused tools such as LangSmith or Langfuse add prompts, tool calls and tokens per span. A <strong>trace id</strong> created at the edge and passed through every hop joins them up. Redact personal data, never log keys, and add a test that checks it.</p>
+<p>Worked example: a 6.0 s request breaks down into retrieval 0.3 s, model call 4.5 s, SQL tool 0.7 s and a final model call 0.4 s. The first model call is 75% of the time, and its 3,800 input tokens come mostly from 20 old turns of history. Trimming the history to 6 turns brings the request to about 3.7 s.</p>
+<h2>The four signals</h2>
+<table><tr><th>Signal</th><th>Examples</th></tr><tr><td>Latency</td><td>Time to first token, total time, p50, p95, p99</td></tr><tr><td>Tokens and cost</td><td>Per request, per feature, per day</td></tr><tr><td>Errors</td><td>Provider 5xx, 429s, timeouts, validation and tool errors</td></tr><tr><td>Quality</td><td>Feedback, escalations, judge scores on samples</td></tr></table>
+<p>Use percentiles, not just averages. By nearest rank, the p-th percentile of n sorted values is the k-th smallest with k = ceil(p / 100 × n).</p>
+<p>Worked example: of 20 sorted latencies, p50 is the 10th (700 ms) and p95 the 19th (2,600 ms), while the mean is 1,156 ms, pulled up by one 7,400 ms request whose trace shows three retries after rate-limit errors.</p>
+<p>Alert on sustained symptoms, such as an error rate above 2% for 5 minutes, linked to a dashboard and a runbook. A <strong>service level objective</strong> of 99.5% success over 200,000 monthly requests leaves an <strong>error budget</strong> of 1,000 failures; when it is nearly spent, slow down risky releases.</p>
+<h2>Bottlenecks and scaling</h2>
+<p>Find the bottleneck in traces before adding hardware: long inputs or outputs, too many sequential steps, rate-limit retries, slow tools, or blocking calls in async code. LLM APIs mostly wait on the network, so scale on concurrent requests or queue depth, not CPU. <strong>Little’s law</strong> sizes the system: at 20 requests per second and 4 s each, 80 requests are in flight, which is about 4 replicas at 25 each, plus a spare. But 20 requests per second is 1,200 provider calls a minute; if the limit is 1,000, replicas cannot help: queue, cache, route or raise the quota.</p>
+<h2>Cost optimisation</h2>
+<p>Cost = requests × tokens per request × price. Levers: trim inputs (prompts, history, tool results), cap outputs, cache exact repeats, use prefix caching for long shared prompts, route easy requests to a smaller model, batch offline work, and set budgets with alerts. Semantic caches raise hit rates but can confuse &quot;invoice 98&quot; with &quot;invoice 99&quot;; every cache needs a time to live and invalidation.</p>
+<p>Worked example: 1,000,000 requests a month at 0.002 dollars cost 2,000 dollars. A 20% exact-cache hit rate leaves 800,000 calls. Routing 75% of those to a model at 0.0002 gives 120 + 400 = 520 dollars; re-running the small model’s 5% failures on the large one adds 60, for <strong>580 dollars</strong>, a 71% cut, checked against the evaluation set at each step.</p>
+<p>Release changes safely: pinned versions, the offline evaluation first, then a canary or shadow traffic, metric comparison and a quick rollback.</p>
+<h2>Common mistakes</h2>
+<ul><li>Secrets in images or logs; staging on a different model version from production.</li><li>Unsigned or replayable webhooks; parsing JSON before verifying the signature.</li><li>Averages without percentiles; no quality signals at all.</li><li>Alerts on single failures that nobody trusts.</li><li>Scaling on CPU, or adding replicas when the provider limit is the bottleneck.</li><li>Immediate retries that turn an outage into a retry storm.</li><li>Semantic caches on questions with identifiers; caches without expiry.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Which value is the nearest-rank p95 of 40 sorted latencies? <em>The 38th.</em></li><li>20 requests per second at 4 s each: how many are in flight? <em>80.</em></li><li>The bill doubled but requests did not. What grew? <em>Tokens per request.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/llm-ops">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

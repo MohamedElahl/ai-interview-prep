@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python and SQL playground with ready-to-run ML examples | AI Interview Prep</title>
+<meta name="description" content="Run Python (numpy, pandas, scikit-learn) and SQL in your browser, with ready-to-run examples: gradient descent, Kalman filter, attention, quantisation…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/playground/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Python and SQL playground">
+<meta property="og:description" content="Run Python (numpy, pandas, scikit-learn) and SQL in your browser, with ready-to-run examples: gradient descent, Kalman filter, attention, quantisation…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/playground/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/playground.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python and SQL playground: AI interview prep">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/playground";var r=q.toString();location.replace('../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../topics/">Topics</a><a href="../roles/">Job roadmaps</a><a href="../tools/">Calculators</a><a href="../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">AI interview prep</p>
+<h1>Python and SQL playground</h1>
+<p class="lead">Run Python and SQL in your browser, with nothing to install. Start from a ready-made example and change it.</p>
+<p><a class="btn primary big" href="../#/playground">Open the playground</a></p>
+<h2>Examples</h2><ul><li><a href="../#/playground?ex=pandas-sales"><b>pandas: summarise sales by region</b></a> <span class="muted small">Python</span>: Group, aggregate and pivot a small sales table.</li><li><a href="../#/playground?ex=gradient-descent"><b>Gradient descent from scratch</b></a> <span class="muted small">Python</span>: Fit a straight line with plain NumPy and watch the loss fall.</li><li><a href="../#/playground?ex=imbalanced-metrics"><b>scikit-learn: metrics on imbalanced data</b></a> <span class="muted small">Python</span>: Train a classifier on rare positives, then see why accuracy misleads and how the threshold trades precision for recall.</li><li><a href="../#/playground?ex=no-leakage"><b>scikit-learn: a pipeline without leakage</b></a> <span class="muted small">Python</span>: Scale inside a pipeline so cross-validation never sees the test fold.</li><li><a href="../#/playground?ex=kalman-1d"><b>Kalman filter: track a moving object</b></a> <span class="muted small">Python</span>: A constant-velocity Kalman filter smooths noisy position readings.</li><li><a href="../#/playground?ex=attention"><b>Attention from scratch</b></a> <span class="muted small">Python</span>: Scaled dot-product attention in NumPy, with the weights each token gives the others.</li><li><a href="../#/playground?ex=int8-quant"><b>Quantise weights to INT8</b></a> <span class="muted small">Python</span>: Symmetric INT8 quantisation of a weight matrix: size saved and error added.</li><li><a href="../#/playground?ex=tfidf-search"><b>Search documents with TF-IDF</b></a> <span class="muted small">Python</span>: The retrieval step of RAG with classic vectors: rank documents by cosine similarity.</li><li><a href="../#/playground?ex=forecast-baseline"><b>Time series: beat the naive forecast</b></a> <span class="muted small">Python</span>: Compare naive, seasonal-naive and moving-average forecasts on a daily series.</li><li><a href="../#/playground?ex=bfs-grid"><b>Shortest path on a grid with BFS</b></a> <span class="muted small">Python</span>: Breadth-first search finds the fewest steps through a maze.</li><li><a href="../#/playground?lang=sql&ex=sql-window"><b>Window functions: running totals and ranks</b></a> <span class="muted small">SQL</span>: Running total per customer and the rank of each order, without collapsing rows.</li><li><a href="../#/playground?lang=sql&ex=sql-top-n"><b>Top N per group with a CTE</b></a> <span class="muted small">SQL</span>: The best-selling product in each category, a classic interview question.</li><li><a href="../#/playground?lang=sql&ex=sql-join-having"><b>JOIN, GROUP BY and HAVING</b></a> <span class="muted small">SQL</span>: Orders and spend for every customer, including one with no orders. Then uncomment HAVING to filter the groups.</li></ul>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../">Open the app</a> · <a href="../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

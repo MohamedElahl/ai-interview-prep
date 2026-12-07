@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud deployment for ML: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Cloud deployment questions test whether you can turn a model into a service that stays up, scales with traffic, costs what it should and is safe to change…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/cloud-deploy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Cloud deployment for ML">
+<meta property="og:description" content="Cloud deployment questions test whether you can turn a model into a service that stays up, scales with traffic, costs what it should and is safe to change…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/cloud-deploy/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-cloud-deploy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cloud deployment for ML: Topic · Deployment: C++, GPU, ECU and cloud">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/cloud-deploy";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Cloud deployment for ML","description":"Cloud deployment questions test whether you can turn a model into a service that stays up, scales with traffic, costs what it should and is safe to change…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/cloud-deploy/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Deployment: C++, GPU, ECU and cloud</p>
+<h1>Cloud deployment for ML</h1>
+<p class="lead">Cloud deployment questions test whether you can turn a model into a service that stays up, scales with traffic, costs what it should and is safe to change. The ideas below are the same on every provider. Provider-specific services, names and set-up steps are covered in the Cloud AI platforms module (one topic per major provider, plus a topic on choosing between them), so this summary stays neutral.</p>
+<p><a class="btn primary big" href="../../#/topic/cloud-deploy">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Containers <span class="muted small">· 9 steps</span></li><li>Where to run it <span class="muted small">· 10 steps</span></li><li>Scaling and reliability <span class="muted small">· 11 steps</span></li><li>Cost, security and interview level <span class="muted small">· 11 steps</span></li><li>Stateless services, queues and limits <span class="muted small">· 11 steps</span></li><li>Container and API bugs <span class="muted small">· 12 steps</span></li><li>Case study: real-time fraud scoring <span class="muted small">· 12 steps</span></li><li>Interview drill: cloud deployment <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How would you deploy an ML model as an API in the cloud? <span class="lv lv-medium">Medium</span></li><li>How do you control the cost of ML workloads in the cloud? <span class="lv lv-medium">Medium</span></li><li>When would you choose serverless, containers on Kubernetes, or a managed ML endpoint? <span class="lv lv-hard">Hard</span></li><li>What is a container, and why are containers used for ML services? <span class="lv lv-easy">Easy</span></li><li>What is autoscaling and which signals would you use to trigger it? <span class="lv lv-easy">Easy</span></li><li>What is infrastructure as code and why use it? <span class="lv lv-easy">Easy</span></li><li>Explain blue-green and canary deployments for a model API, and how rollback works. <span class="lv lv-medium">Medium</span></li><li>How do you serve GPU-based models efficiently, including large language models? <span class="lv lv-medium">Medium</span></li><li>Traffic to your GPU-backed model endpoint is spiky and cold starts are slow. How do you design for that? <span class="lv lv-hard">Hard</span></li><li>How would you secure a multi-tenant ML inference API in the cloud? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=cloud-deploy">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/model-api">Model as a production API</a></li><li><a href="../../#/project/ml-pipeline">Training pipeline with monitoring</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Cloud deployment questions test whether you can turn a model into a service that stays up, scales with traffic, costs what it should and is safe to change. The ideas below are the same on every provider. Provider-specific services, names and set-up steps are covered in the <strong>Cloud AI platforms</strong> module (one topic per major provider, plus a topic on choosing between them), so this summary stays neutral.</p>
+<h2>The building blocks</h2>
+<ul><li><strong>Container:</strong> your code, dependencies and system libraries in one image.</li><li><strong>Registry:</strong> where images are stored and versioned.</li><li><strong>Orchestrator (Kubernetes):</strong> runs containers, restarts them, scales them, routes traffic.</li><li><strong>Managed ML endpoint:</strong> upload a model and get an autoscaled URL with monitoring built in.</li><li><strong>Serverless:</strong> functions or containers that scale to zero and bill per request.</li></ul>
+<h2>A minimal model service</h2>
+<pre><code>from fastapi import FastAPI
+app = FastAPI()
+model = load_model()                 # once, at start-up
+
+@app.get(&quot;/health&quot;)
+def health(): return {&quot;ok&quot;: True}
+
+@app.post(&quot;/predict&quot;)
+def predict(item: Item): return {&quot;score&quot;: float(model.predict(item.features))}</code></pre>
+<pre><code>FROM python:3.12-slim
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+CMD [&quot;uvicorn&quot;, &quot;app:app&quot;, &quot;--host&quot;, &quot;0.0.0.0&quot;, &quot;--port&quot;, &quot;8080&quot;]</code></pre>
+<p>Order matters: dependencies first, code last, so a code change rebuilds a 2 MB layer in seconds instead of reinstalling a 900 MB one. Bind to 0.0.0.0, pin versions instead of <code>latest</code>, and keep the service <strong>stateless</strong> so any replica can answer any request.</p>
+<h2>Choosing where to run</h2>
+<table><tr><th>Option</th><th>Good for</th><th>Watch out for</th></tr><tr><td>Serverless</td><td>Low or spiky traffic, small models</td><td>Cold starts, limits, GPUs</td></tr><tr><td>Managed endpoint</td><td>Getting live fast, built-in scaling</td><td>Unit cost, less control</td></tr><tr><td>Kubernetes</td><td>Many services, GPUs, full control</td><td>Needs operating skills</td></tr><tr><td>Batch job</td><td>Predictions that can wait</td><td>Not for interactive use</td></tr></table>
+<p>Worked example with made-up prices: an always-on endpoint at 0.50 an hour costs about 365 a month; serverless at 0.0001 per request breaks even at 3,650,000 requests a month. An internal tool with 600 requests a month pays 0.06 serverless; a service with 10 million pays 1,000 serverless and should stay always-on.</p>
+<h2>Scaling</h2>
+<ul><li><strong>Horizontal:</strong> more replicas. <code>desired = ceil(current * metric / target)</code>.</li><li><strong>Vertical:</strong> bigger machines.</li><li>Scale on a metric that tracks load: requests per second, queue length, GPU utilisation.</li><li>Readiness probes keep traffic away until the model is loaded; minimum replicas hide cold starts.</li></ul>
+<p>Worked example: four pods at 90% CPU with a 60% target become ceil(6.0) = 6; six pods at 30% would drop to 3 but stay at the minimum of 4. For slow work, use a <strong>queue</strong>: with 10 jobs arriving per second and 8 workers finishing one each per second, 1,200 jobs are waiting after 10 minutes. Scale workers on queue length.</p>
+<p>Memory must be sized too: two worker processes, each with its own 1.5 GB model and 0.3 GB of runtime, plus 0.4 GB of server overhead, need 4.0 GB. A 2 GB limit ends in OOMKilled restarts.</p>
+<h2>Reliability and release</h2>
+<p>Load balancer, health checks, rate limiting, timeouts and retries with capped exponential back-off and jitter. Give every dependency a timeout and a fallback: capping a feature lookup at 40 ms keeps a 100 ms budget intact even when that lookup sometimes takes 300 ms. Availability targets translate into minutes: 99.9% over 30 days allows 43.2 minutes of downtime, and two 99.9% services in series give about 99.8%.</p>
+<p>Release with rolling, blue-green or canary deployments and keep rollback to one step. Define infrastructure as code and deploy through CI/CD. Drain in-flight requests when a pod is stopped, and make job-creating calls idempotent so retries do not double-charge.</p>
+<h2>Cost</h2>
+<p>Right-size, autoscale, scale to zero. Spot or preemptible capacity for training and batch work. Cheaper models: quantise, distil, batch, cache. Worked example with an illustrative 3.00 per GPU-hour: two always-on GPUs at 8% utilisation cost 4,380 a month for a million predictions, 4.38 per thousand; one batched GPU halves it, and switching off at night halves it again.</p>
+<h2>Security</h2>
+<p>Secrets in a secret manager, least-privilege roles, private networking, authentication on every endpoint, no personal data in logs.</p>
+<h2>Common mistakes</h2>
+<ul><li>Loading the model inside the request handler.</li><li>Keeping session state in one replica’s memory.</li><li>Scaling a GPU service on CPU, or a queue worker on anything but queue length.</li><li>Retrying immediately and in lock-step, which multiplies load on a struggling dependency.</li><li>Planning pods for ten times the traffic and forgetting the database connections and quotas they share.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why scale a queue worker on queue length? <em>CPU can look normal while the backlog, and the waiting time, keep growing.</em></li><li>What does a readiness probe protect against? <em>Traffic reaching a pod before its model has loaded.</em></li><li>Where are provider-specific services covered? <em>In the Cloud AI platforms module.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/cloud-deploy">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

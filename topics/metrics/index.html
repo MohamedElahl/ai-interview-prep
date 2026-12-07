@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evaluation metrics: lessons and interview questions | AI Interview Prep</title>
+<meta name="description" content="Choosing the wrong metric is a classic way to fail a case question. Interviewers want to hear you tie the metric to the cost of each kind of error, notice…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/metrics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Evaluation metrics">
+<meta property="og:description" content="Choosing the wrong metric is a classic way to fail a case question. Interviewers want to hear you tie the metric to the cost of each kind of error, notice…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/metrics/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-metrics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evaluation metrics: Topic · Core machine learning">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/metrics";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Evaluation metrics","description":"Choosing the wrong metric is a classic way to fail a case question. Interviewers want to hear you tie the metric to the cost of each kind of error, notice…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/metrics/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Core machine learning</p>
+<h1>Evaluation metrics</h1>
+<p class="lead">Choosing the wrong metric is a classic way to fail a case question. Interviewers want to hear you tie the metric to the cost of each kind of error, notice class imbalance, and separate the model’s ranking quality from the threshold that turns scores into decisions. Expect to compute precision, recall and F1 by hand from a small table.</p>
+<p><a class="btn primary big" href="../../#/topic/metrics">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Right and wrong: the confusion matrix <span class="muted small">· 10 steps</span></li><li>Precision, recall and F1 <span class="muted small">· 10 steps</span></li><li>Thresholds, ROC and PR curves <span class="muted small">· 10 steps</span></li><li>Regression, ranking and interview level <span class="muted small">· 11 steps</span></li><li>Deeper metrics: specificity, F-beta, probabilities <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 12 steps</span></li><li>Case study: fraud detection with limited reviewers <span class="muted small">· 12 steps</span></li><li>Interview drill: metrics <span class="muted small">· 12 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>How do you evaluate a classifier on a heavily imbalanced dataset? <span class="lv lv-hard">Hard</span></li><li>Explain precision and recall, and when you would favour one over the other. <span class="lv lv-medium">Medium</span></li><li>What does ROC AUC measure, and when can it mislead you? <span class="lv lv-medium">Medium</span></li><li>What is a confusion matrix and what can you read from it? <span class="lv lv-easy">Easy</span></li><li>What are MAE, MSE and RMSE, and how do you choose between them for regression? <span class="lv lv-easy">Easy</span></li><li>What does R-squared tell you, and what are its limits? <span class="lv lv-easy">Easy</span></li><li>What is the F1 score, why is it a harmonic mean, and when would you use F-beta instead? <span class="lv lv-medium">Medium</span></li><li>How do you choose the classification threshold for a probabilistic model? <span class="lv lv-medium">Medium</span></li><li>What is model calibration, how do you check it, and how do you fix a poorly calibrated model? <span class="lv lv-hard">Hard</span></li><li>How would you evaluate a recommendation or ranking system, offline and online? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=metrics">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/mle/">Machine Learning Engineer</a> · <a href="../../roles/ds/">Data Scientist</a> · <a href="../../roles/da/">Data Analyst</a> · <a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/mlops/">MLOps Engineer</a> · <a href="../../roles/cv/">Computer Vision Engineer</a> · <a href="../../roles/nlp/">NLP Engineer</a> · <a href="../../roles/auto/">Perception / ADAS Engineer</a> · <a href="../../roles/edge/">Embedded / Edge AI Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/churn-prediction">Customer churn prediction</a></li><li><a href="../../#/project/fraud-detection">Card fraud detection</a></li><li><a href="../../#/project/recsys">Two-stage recommender</a></li><li><a href="../../#/project/ab-test">A/B test analysis</a></li><li><a href="../../#/project/ml-pipeline">Training pipeline with monitoring</a></li><li><a href="../../#/project/text-classifier">Text classification: baseline to transformer</a></li><li><a href="../../#/project/predictive-maintenance">Predictive maintenance from sensor data</a></li><li><a href="../../#/project/fairness-audit">Fairness audit of a classifier</a></li></ul>
+<h2>Calculators</h2><p><a href="../../tools/metrics/">Metrics from a confusion matrix</a></p>
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Choosing the wrong metric is a classic way to fail a case question. Interviewers want to hear you tie the metric to the <strong>cost of each kind of error</strong>, notice <strong>class imbalance</strong>, and separate the model’s <strong>ranking</strong> quality from the <strong>threshold</strong> that turns scores into decisions. Expect to compute precision, recall and F1 by hand from a small table.</p>
+<h2>The confusion matrix</h2>
+<p>Every yes/no prediction lands in one of four cells. A <strong>true positive</strong> (TP) is a correct alarm, a <strong>false positive</strong> (FP) a false alarm, a <strong>false negative</strong> (FN) a miss and a <strong>true negative</strong> (TN) a correct all-clear. Every classification metric is a ratio of these counts.</p>
+<table><tr><th>Metric</th><th>Formula</th><th>Answers</th></tr><tr><td>Accuracy</td><td>(TP + TN) / all</td><td>How often am I right overall?</td></tr><tr><td>Precision</td><td>TP / (TP + FP)</td><td>Of what I flagged, how much was right?</td></tr><tr><td>Recall (TPR)</td><td>TP / (TP + FN)</td><td>Of the real positives, how many did I find?</td></tr><tr><td>Specificity</td><td>TN / (TN + FP)</td><td>Of the real negatives, how many did I clear?</td></tr><tr><td>F1</td><td>2PR / (P + R)</td><td>One number that needs both P and R</td></tr></table>
+<p>Accuracy works when classes are balanced and errors cost the same. With 1% positives, a model that always says &quot;no&quot; is 99% accurate and useless. <strong>F1</strong> is a harmonic mean, so it is dragged down by whichever of precision and recall is weaker. <strong>F-beta</strong> weights recall beta times as much as precision: F2 for screening, F0.5 when false alarms hurt. F1 ignores true negatives entirely.</p>
+<h3>Worked example: a spam filter</h3>
+<p>A test set has 200 emails, 20 of them spam. The filter flags 25, and 15 of those are spam. So TP = 15, FP = 10, FN = 5 and TN = 170.</p>
+<ul><li>Accuracy = 185 / 200 = 92.5%, against 90% for a filter that never flags anything.</li><li>Precision = 15 / 25 = 0.60 and recall = 15 / 20 = 0.75.</li><li>F1 = 2 × 0.60 × 0.75 / 1.35 = 0.667.</li></ul>
+<p>A second filter flags only 5 emails, all spam: precision 1.0 but recall 0.25, so F1 = 0.5 / 1.25 = 0.40. The plain average (0.625) would have hidden how much spam it misses.</p>
+<h2>Thresholds, ROC and PR curves</h2>
+<p>Most models output a score. The <strong>threshold</strong> turns it into a decision: lower it and you flag more, so recall rises and precision usually falls. The model does not choose the threshold; the cost of errors does. With calibrated probabilities, flag when p × cost(miss) &gt; (1 − p) × cost(false alarm). If a miss costs 9 and a false alarm 1, flag when p &gt; 0.1. If reviewers can only check 500 cases a day, the threshold is simply &quot;the top 500&quot;.</p>
+<p>Move the threshold and watch the confusion matrix change.</p>
+<p>The <strong>ROC curve</strong> plots recall against the false-positive rate (1 − specificity) at every threshold. <strong>ROC AUC</strong> is the probability that a random positive scores above a random negative: 0.5 is chance, 1.0 is perfect, and a value well below 0.5 means the scores are inverted. AUC only sees ranking, so it ignores the threshold and calibration.</p>
+<p>With rare positives, the false-positive rate is relative to a huge negative class, so ROC can look excellent while most alarms are false. The <strong>precision-recall curve</strong> shows that directly; its random baseline is the positive rate, not 0.5.</p>
+<h3>Worked example: AUC by counting pairs</h3>
+<p>Ten cases, sorted by score: 0.95 P, 0.85 P, 0.70 N, 0.60 P, 0.45 N, 0.40 P, 0.30 N, 0.20 N, 0.10 N, 0.05 N. There are 4 × 6 = 24 positive-negative pairs. The top two positives beat all 6 negatives, 0.60 beats 5 and 0.40 beats 4, so AUC = 21 / 24 = 0.875. At a threshold of 0.5 you flag four cases: TP = 3, FP = 1, so precision and recall are both 0.75 and the false-positive rate is 1 / 6.</p>
+<h2>Probabilities and calibration</h2>
+<p>A model is <strong>calibrated</strong> if, among cases scored 0.8, about 80% are positive. Calibration matters whenever the probability drives a decision: pricing, expected cost, or a threshold derived from costs. Check it with a reliability diagram, <strong>log-loss</strong> (which punishes confident wrong answers) or the <strong>Brier score</strong>, the mean of (p − y)². Fix it on held-out data with Platt scaling or isotonic regression.</p>
+<h2>Regression metrics</h2>
+<ul><li><strong>MAE</strong>: average absolute error, in the target’s units, robust to outliers.</li><li><strong>RMSE</strong>: square root of the mean squared error; large errors dominate.</li><li><strong>R²</strong>: 1 − (residual sum of squares / total sum of squares). 0 equals the mean baseline; negative is worse than it.</li><li><strong>MAPE</strong> divides by the actual value, so avoid it when actuals can be zero; use MAE or a scaled error such as MASE.</li></ul>
+<h3>Worked example: five deliveries</h3>
+<p>Actual times 20, 30, 25, 35 and 40 minutes; errors +1, −1, +2, −2 and +10. MAE = 16 / 5 = 3.2. MSE = 110 / 5 = 22, so RMSE ≈ 4.69. The mean actual is 30, giving a total sum of squares of 250, so R² = 1 − 110 / 250 = 0.56. One bad delivery contributes 100 of the 110 squared error; fixing it alone lifts R² to 0.96. A large gap between RMSE and MAE is a quick sign of a few big misses.</p>
+<h2>Ranking, generation and the business</h2>
+<p>For search and recommendation use <strong>precision@k, recall@k, MRR</strong> and <strong>NDCG</strong>. For text, use exact match or token F1 for short answers and human or LLM-judge review for open-ended output. For multi-class problems, <strong>macro</strong> averaging gives every class equal weight, while <strong>micro</strong> averaging is dominated by large classes.</p>
+<p>An offline metric is a proxy. Evaluate at the <strong>operating point</strong> the business uses (for example, precision in the top 100 alerts), report uncertainty (on 200 test cases an accuracy of 87% has a standard error of about 2.4 points), and confirm with an A/B test on the business metric.</p>
+<h2>Common mistakes</h2>
+<ul><li>Reporting accuracy on imbalanced data.</li><li>Swapping arguments: <code>precision_score(y_pred, y_true)</code> returns recall.</li><li>Passing hard labels to <code>roc_auc_score</code> instead of scores.</li><li>Tuning the threshold, or picking the best of many models, on the test set.</li><li>Oversampling (for example SMOTE) before the split, so near-copies leak into the test set.</li><li>Trusting a model with great AUC whose probabilities are badly calibrated.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>TP = 8, FP = 2, FN = 8. What are precision and recall? <em>Precision 0.8, recall 0.5.</em></li><li>A miss costs 20 and a false alarm 1. Above what calibrated probability should you flag? <em>1 / 21, about 0.05.</em></li><li>Why can ROC AUC be 0.98 while precision is 2%? <em>With about 1,000 negatives per positive, even a tiny false-positive rate produces far more false alarms than hits.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/metrics">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

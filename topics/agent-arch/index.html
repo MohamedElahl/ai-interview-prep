@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent architectures: loops, planning, memory: lessons and interview questions | AI…</title>
+<meta name="description" content="An LLM in a loop with tools. The model decides the next action, your code runs it, the result goes back to the model, and this repeats until the task is done.">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/agent-arch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Agent architectures: loops, planning, memory">
+<meta property="og:description" content="An LLM in a loop with tools. The model decides the next action, your code runs it, the result goes back to the model, and this repeats until the task is done.">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/agent-arch/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-agent-arch.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent architectures: loops, planning, memory: Topic · AI agents">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/agent-arch";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Agent architectures: loops, planning, memory","description":"An LLM in a loop with tools. The model decides the next action, your code runs it, the result goes back to the model, and this repeats until the task is done.","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/agent-arch/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · AI agents</p>
+<h1>Agent architectures: loops, planning, memory</h1>
+<p class="lead">An LLM in a loop with tools. The model decides the next action, your code runs it, the result goes back to the model, and this repeats until the task is done.</p>
+<p><a class="btn primary big" href="../../#/topic/agent-arch">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>From chatbot to agent <span class="muted small">· 10 steps</span></li><li>Workflows and reasoning patterns <span class="muted small">· 10 steps</span></li><li>Memory <span class="muted small">· 10 steps</span></li><li>Designing agents: interview level <span class="muted small">· 11 steps</span></li><li>Deeper: state, planning and stopping <span class="muted small">· 11 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 11 steps</span></li><li>Case study: a support triage agent <span class="muted small">· 11 steps</span></li><li>Interview drill: agent architecture <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain the ReAct pattern and its alternatives. <span class="lv lv-medium">Medium</span></li><li>How do you give an agent memory? <span class="lv lv-medium">Medium</span></li><li>What makes agents fail, and how do you make them reliable? <span class="lv lv-hard">Hard</span></li><li>What is an AI agent, and how is it different from a chatbot or a fixed workflow? <span class="lv lv-easy">Easy</span></li><li>How do you stop an agent from looping forever or running up a huge bill? <span class="lv lv-easy">Easy</span></li><li>What is chain-of-thought or a reasoning model, and how does it help agents? <span class="lv lv-easy">Easy</span></li><li>What is reflection or self-critique in an agent, and when does it help? <span class="lv lv-medium">Medium</span></li><li>Compare common workflow patterns: prompt chaining, routing, parallelisation and orchestrator-workers. <span class="lv lv-medium">Medium</span></li><li>Design an agent that fixes bugs in a code repository. What tools and safeguards does it need? <span class="lv lv-hard">Hard</span></li><li>Your agent gets the right answer but costs ten times more and takes far longer than you expected. How do you fix that? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=agent-arch">Practise them out loud in a voice mock interview</a></p>
+
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aigov/">AI Governance and Security Specialist</a> · <a href="../../roles/aiauto/">AI Consultant / Automation Specialist</a></p>
+<h2>Portfolio projects</h2><ul><li><a href="../../#/project/tool-agent">A tool-using agent with evaluation</a></li></ul>
+
+<h2>Summary</h2><article class="lesson"><h2>What an agent is</h2>
+<p>An LLM in a loop with tools. The model decides the next action, your code runs it, the result goes back to the model, and this repeats until the task is done.</p>
+<pre><code>messages = [system, user_task]
+for step in range(MAX_STEPS):
+    reply = llm(messages, tools)
+    if not reply.tool_calls:
+        return reply.text                      # final answer
+    messages.append(reply)                     # keep the request in the history
+    for call in reply.tool_calls:
+        result = run_tool(call)                # validate, execute, catch errors
+        messages.append(tool_result(call, result))</code></pre>
+<p>Notice what lives where. The <strong>model</strong> chooses actions. <strong>Your code</strong> owns everything else: the message list, which tools exist, whether a call is allowed, how errors are reported, and when the loop stops.</p>
+<h2>An agent run, worked through</h2>
+<p>Task: &quot;How much did customer 42 spend last month, and is it above their average?&quot;</p>
+<table><tr><th>Step</th><th>Model output</th><th>Your code</th></tr><tr><td>1</td><td>call <code>get_orders(42, &quot;2025-10&quot;)</code></td><td>returns 120, 80, 200</td></tr><tr><td>2</td><td>call <code>get_monthly_average(42)</code></td><td>returns 250</td></tr><tr><td>3</td><td>final answer</td><td>shown to the user</td></tr></table>
+<p>Answer: 400, which is 150 (60%) above the average. Three model calls, two tool calls, and nobody scripted the order of the steps.</p>
+<h2>Workflow or agent?</h2>
+<table><tr><th></th><th>Workflow</th><th>Agent</th></tr><tr><td>Control</td><td>Your code decides the steps</td><td>The model decides</td></tr><tr><td>Best for</td><td>Known, repeatable processes</td><td>Open-ended tasks</td></tr><tr><td>Cost and latency</td><td>Lower, predictable</td><td>Higher, variable</td></tr><tr><td>Debugging</td><td>Easy</td><td>Harder</td></tr></table>
+<p>Common workflow patterns: <strong>prompt chaining</strong> (step after step), <strong>routing</strong> (classify, then hand to the right prompt), <strong>parallel calls</strong> (independent pieces at once) and <strong>evaluator-optimiser</strong> loops (one call writes, another critiques).</p>
+<p>A quick test: if you can write the steps on a whiteboard before seeing the input, build a workflow. &quot;Translate 2,000 product descriptions&quot; is a loop. &quot;Find out why order 7781 never arrived and fix it&quot; is an agent, because each next step depends on what the last lookup found.</p>
+<h2>Reasoning patterns</h2>
+<ul><li><strong>ReAct:</strong> thought, action, observation, repeated. Adapts to surprises; spends tokens on every step.</li><li><strong>Plan and execute:</strong> write a plan first, then carry it out; replan on failure. Cheaper on long, predictable tasks, and the plan can be shown to a person.</li><li><strong>Reflection:</strong> the model critiques and revises its own output. Catches errors, costs extra calls.</li><li><strong>Native tool calling:</strong> structured calls from the API, no text parsing.</li></ul>
+<h2>Memory</h2>
+<ul><li><strong>Short-term:</strong> the context window. Trim, summarise or compact old turns.</li><li><strong>Working:</strong> a scratchpad or task file for long jobs, with key facts kept as structured fields.</li><li><strong>Long-term:</strong> an external store (database, files, vector index) with retrieval.</li></ul>
+<p>Budgeting the window, worked through: 32,000 tokens, minus 2,000 for the system prompt, 3,000 for tool definitions and 2,000 reserved for the answer, leaves 25,000. At 1,500 tokens per turn, about 16 turns fit. Shrinking tool results to 300 tokens makes each turn 700 tokens and about 35 turns fit.</p>
+<p>Decide what to write, when, and how to keep it correct. Never store secrets, and do not let one user’s claims become shared memory without checks.</p>
+<h2>State and the cost of history</h2>
+<p>The model is stateless: every step resends the whole message list. Starting at 2,000 tokens and adding 1,000 per step, 10 steps send 65,000 input tokens in total, although only 11,000 distinct tokens were written. Caching the unchanging prefix and shrinking old tool results are the main defences.</p>
+<h2>Tools</h2>
+<ul><li>Few, clearly named, with precise descriptions and schemas.</li><li>Say when to use each tool <strong>and when not to</strong>, naming the alternative.</li><li>Return concise results and helpful error messages.</li><li>Prefer one well-designed tool over many overlapping ones.</li></ul>
+<p>A bad description: &quot;search: searches stuff&quot;. A good one names the object, the inputs with examples, the allowed values and the boundary with neighbouring tools.</p>
+<h2>Limits and stop conditions</h2>
+<p>Cap steps, time and spend. Detect loops, such as the same call with the same arguments twice in a row. Checkpoint long tasks. Before accepting &quot;done&quot;, check the goal in code where possible.</p>
+<h2>Common mistakes</h2>
+<ul><li><strong>Swallowed errors:</strong> an exception becomes an empty string and the model invents a result.</li><li><strong>Missing request:</strong> the tool result is appended without the assistant message that asked for it.</li><li><strong>Huge results:</strong> one tool dumps tens of thousands of tokens and the instructions lose focus.</li><li><strong>Look-alike tools:</strong> two tools with near-identical descriptions.</li><li>Reaching for an agent when a workflow would do.</li></ul>
+<p>When an agent misbehaves, read the trace first. Fix the tool description, then the tool result, then the prompt, and only then blame the model.</p>
+<h2>Check yourself</h2>
+<ul><li>What does your code own in the agent loop? <em>The history, the tools, validation, errors and stopping.</em></li><li>Why is plan-and-execute cheaper on predictable tasks? <em>It plans once instead of reasoning before every step.</em></li><li>An agent says &quot;done&quot; but nothing changed. What was missing? <em>A goal check on the final state.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/agent-arch">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

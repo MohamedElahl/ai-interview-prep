@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Localisation, path planning and control: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="Every mobile robot, from a floor cleaner to a self-driving car, runs the same loop many times a second. Localisation answers &quot;where am I?&quot;, producing a pose…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/localization-planning/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Localisation, path planning and control">
+<meta property="og:description" content="Every mobile robot, from a floor cleaner to a self-driving car, runs the same loop many times a second. Localisation answers &quot;where am I?&quot;, producing a pose…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/localization-planning/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-localization-planning.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Localisation, path planning and control: Topic · Sensor fusion and perception">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/localization-planning";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Localisation, path planning and control","description":"Every mobile robot, from a floor cleaner to a self-driving car, runs the same loop many times a second. Localisation answers \"where am I?\", producing a pose…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/localization-planning/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Sensor fusion and perception</p>
+<h1>Localisation, path planning and control</h1>
+<p class="lead">Every mobile robot, from a floor cleaner to a self-driving car, runs the same loop many times a second. Localisation answers &quot;where am I?&quot;, producing a pose (x, y and heading in 2D). Mapping describes the world, and SLAM builds the map while localising in it. Planning finds a path from the pose to the goal that avoids obstacles. Control turns the path into steering and speed commands and keeps the robot on it despite slip, slopes and delays. Each block has its classic method, and interviews test whether you can explain the mechanism with a small numerical example and name what breaks it.</p>
+<p><a class="btn primary big" href="../../#/topic/localization-planning">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Sense, plan, act: how a robot moves <span class="muted small">· 10 steps</span></li><li>Maps, grids and noisy sensors <span class="muted small">· 11 steps</span></li><li>Path planning: BFS, Dijkstra and A* <span class="muted small">· 11 steps</span></li><li>Control: the PID controller <span class="muted small">· 11 steps</span></li><li>Deeper: particle filters, motion and windup <span class="muted small">· 11 steps</span></li><li>Debugging localisation, planning and control <span class="muted small">· 11 steps</span></li><li>Case study: a warehouse robot <span class="muted small">· 11 steps</span></li><li>Interview drill: localisation, planning and control <span class="muted small">· 11 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain how a particle filter localises a robot. <span class="lv lv-medium">Medium</span></li><li>How does A* work, and how is planning for a real vehicle different? <span class="lv lv-medium">Medium</span></li><li>Explain PID control and how you tune it. <span class="lv lv-easy">Easy</span></li><li>What is the difference between localisation, mapping and SLAM? <span class="lv lv-easy">Easy</span></li><li>What is an occupancy grid and where is it used? <span class="lv lv-easy">Easy</span></li><li>Compare a Kalman filter with a particle filter for localisation. <span class="lv lv-medium">Medium</span></li><li>How do you combine GNSS, an IMU and wheel odometry to estimate a vehicle pose? <span class="lv lv-medium">Medium</span></li><li>A robot is picked up and put down somewhere else, or loses track of its position. How can it recover? <span class="lv lv-hard">Hard</span></li><li>A PID-controlled system oscillates or saturates and never settles. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>How would you plan a path for a vehicle among moving obstacles such as pedestrians and other cars? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=localization-planning">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Navigation of robot vacuum cleaners and warehouse robots</li><li>Lane keeping and adaptive cruise control in driver-assistance systems</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Sense, plan, act</h2>
+<p>Every mobile robot, from a floor cleaner to a self-driving car, runs the same loop many times a second. <strong>Localisation</strong> answers &quot;where am I?&quot;, producing a <strong>pose</strong> (x, y and heading in 2D). <strong>Mapping</strong> describes the world, and <strong>SLAM</strong> builds the map while localising in it. <strong>Planning</strong> finds a path from the pose to the goal that avoids obstacles. <strong>Control</strong> turns the path into steering and speed commands and keeps the robot on it despite slip, slopes and delays. Each block has its classic method, and interviews test whether you can explain the mechanism with a small numerical example and name what breaks it.</p>
+<h2>Maps and sensors</h2>
+<p>An <strong>occupancy grid</strong> divides the floor into square cells, each storing the probability that it is occupied. A 60 m by 40 m warehouse at 0.1 m resolution has 600 × 400 = 240,000 cells; halving the cell size multiplies that by 4. Cells are stored in <strong>log-odds</strong>, L = ln(p / (1 − p)), so each sensor reading is an addition: a lidar hit might add +0.85 and a beam passing through −0.4. Starting from L = 0, the sequence hit, hit, miss, hit gives L = 2.15 and p ≈ 0.90.</p>
+<p>Sensors fail in different ways. <strong>Wheel odometry</strong> is smooth but drifts (1% of 200 m is 2 m). An <strong>IMU</strong> measures acceleration and rotation, but integrated errors grow. <strong>GNSS</strong> is noisy and poor indoors. <strong>Lidar and cameras</strong> see the surroundings and can be matched against a map. Fusion combines them so each corrects the others.</p>
+<h2>Localisation</h2>
+<p>A <strong>Kalman filter</strong> keeps the belief as a Gaussian: a mean and a variance. In one dimension, a prediction with variance P and a measurement with variance R combine with gain K = P / (P + R).</p>
+<h3>Worked example: one Kalman update</h3>
+<p>Odometry predicts 10.0 m with variance 4; lidar measures 12.0 m with variance 1. K = 4 / 5 = 0.8, so the estimate is 10.0 + 0.8 × 2.0 = 11.6 m, and the new variance is (1 − 0.8) × 4 = 0.8, smaller than either input. With equal variances the estimate is the midpoint, 11.0 m.</p>
+<p>A <strong>particle filter</strong> keeps hundreds or thousands of pose guesses. Each cycle it <strong>predicts</strong> (moves every particle with the motion model plus noise), <strong>weighs</strong> each particle by how well its expected sensor reading matches the real one, <strong>normalises</strong>, and <strong>resamples</strong> in proportion to weight when the effective sample size 1 / Σw² falls too low. Particles can cluster in several places, so a particle filter can represent &quot;one of two identical corridors&quot;, which a single Gaussian cannot. In a corridor where four particles at 2, 3, 4 and 5 m expect wall distances of 8, 7, 6 and 5 m and the sensor reads 6 m, the weights come out at about 0.06, 0.26, 0.43 and 0.26, the estimate is 3.88 m, and the effective sample size is 3.1 of 4.</p>
+<h2>Planning</h2>
+<p>Planners search a graph whose nodes are cells and whose edges are moves. <strong>BFS</strong> finds the fewest moves when all moves cost the same; <strong>Dijkstra</strong> finds the cheapest path when costs differ; <strong>A\</strong>* expands the node with the lowest f = g + h, where g is the cost so far and h estimates the cost to go. If h never overestimates (it is <strong>admissible</strong>), A* returns an optimal path; with h = 0 it is Dijkstra. Manhattan distance suits 4-connected grids; on 8-connected grids with diagonal cost √2, use the <strong>octile</strong> distance, because Manhattan overestimates (6 instead of 4.24 from (0, 0) to (3, 3)). Inflating h by ε speeds the search but only guarantees a path within ε times the optimum.</p>
+<h3>Worked example: A* around a wall</h3>
+<p>On a grid with columns 0 to 4 and rows 0 to 2, start at (0, 0), goal (4, 0), walls at (2, 0) and (2, 1), unit moves. The optimal path climbs over the wall in 8 moves. Along it, (1, 1) has g = 2, h = 4, f = 6; (3, 2) has g = 5, h = 3, f = 8. The start&#39;s estimate of 4 was below the true 8, so the heuristic was admissible.</p>
+<p>Before planning, obstacles are <strong>inflated</strong> by the robot&#39;s radius (0.3 m on a 0.1 m grid is 3 cells). Real cars cannot turn on the spot, so planners such as <strong>Hybrid A\</strong>* and <strong>state lattices</strong> search over feasible motions, and the result is smoothed. Moving obstacles need prediction and frequent replanning.</p>
+<h2>Control</h2>
+<p>A <strong>PID</strong> controller computes u = Kp·e + Ki·Σe·dt + Kd·de/dt from the error e = setpoint − measurement. P reacts to the present error, I removes steady error, and D damps overshoot.</p>
+<h3>Worked example: why the I term matters</h3>
+<p>If a motor holds speed u for command u and the controller is P only, the speed settles at v = Kp / (1 + Kp) of the target: 0.80 for Kp = 4, 0.90 for Kp = 9, 0.95 for Kp = 19. The gap shrinks but never closes, and high gains oscillate. Adding I removes it. One full step with Kp = 2, Ki = 0.5, Kd = 1, dt = 0.5, previous error 3, current error 2 and integral 1.0: the integral becomes 2.0 and the derivative −2, so u = 4 + 1 − 2 = 3.</p>
+<p>The I term has a trap: while the motor is saturated it keeps accumulating (<strong>windup</strong>). With Ki = 0.5, two seconds at an average error of 0.8 store an extra command of 0.8, which causes overshoot; clamping the integral or pausing it during saturation fixes this. Tune by raising P until the response is quick, adding D to damp overshoot, then adding I for the last bit of error, changing one gain at a time.</p>
+<h2>Common mistakes</h2>
+<ul><li>A heuristic that overestimates, such as Manhattan with diagonal moves.</li><li>No visited set, so A* re-expands cells endlessly.</li><li>The controller&#39;s error with the wrong sign, or dt in milliseconds instead of seconds.</li><li>An overconfident sensor model that drives every particle weight to zero.</li><li>Resampling at every step, which wipes out particle diversity.</li><li>Integral windup when the actuator saturates.</li></ul>
+<h2>Check yourself</h2>
+<ol><li>What is f for a cell with g = 2 at (1, 1) when the goal is (3, 2) on a 4-connected grid? <em>h = 2 + 1 = 3, so f = 5.</em></li><li>Which PID term removes a constant steady-state error? <em>The integral term.</em></li><li>Why can a particle filter handle &quot;one of two identical corridors&quot;? <em>Its particles can form two clusters, one per corridor, until the evidence decides.</em></li></ol></article>
+<p><a class="btn primary big" href="../../#/topic/localization-planning">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building AI apps: Streamlit, FastAPI and agent UIs: lessons and interview questions | AI…</title>
+<meta name="description" content="An agent in a notebook helps one developer. To help a shop’s staff or its customers, it needs a user interface, a service that other programs can call, and…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/ai-apps/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Building AI apps: Streamlit, FastAPI and agent UIs">
+<meta property="og:description" content="An agent in a notebook helps one developer. To help a shop’s staff or its customers, it needs a user interface, a service that other programs can call, and…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/ai-apps/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-ai-apps.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Building AI apps: Streamlit, FastAPI and agent UIs: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/ai-apps";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Building AI apps: Streamlit, FastAPI and agent UIs","description":"An agent in a notebook helps one developer. To help a shop’s staff or its customers, it needs a user interface, a service that other programs can call, and…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/ai-apps/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>Building AI apps: Streamlit, FastAPI and agent UIs</h1>
+<p class="lead">An agent in a notebook helps one developer. To help a shop’s staff or its customers, it needs a user interface, a service that other programs can call, and the plumbing between them: validation, streaming, memory per conversation, security and clear errors. The message to remember is that the UI does not change the agent; it wraps it. Interviewers check whether you can build that wrapping in Python with tools such as Streamlit and FastAPI, and whether you know where it breaks.</p>
+<p><a class="btn primary big" href="../../#/topic/ai-apps">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Streamlit and the rerun model <span class="muted small">· 8 steps</span></li><li>A chat interface in Streamlit <span class="muted small">· 8 steps</span></li><li>FastAPI basics <span class="muted small">· 8 steps</span></li><li>REST design for agents <span class="muted small">· 8 steps</span></li><li>Streaming across the boundary <span class="muted small">· 8 steps</span></li><li>Keys, CORS and rate limits <span class="muted small">· 8 steps</span></li><li>Connecting agents to the UI <span class="muted small">· 8 steps</span></li><li>Case study: the store assistant goes live <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>Explain how Streamlit runs an app, and what session state is for. <span class="lv lv-easy">Easy</span></li><li>Why would you put an agent behind a FastAPI service rather than calling it straight from the UI? <span class="lv lv-easy">Easy</span></li><li>What role does Pydantic play in a FastAPI application? <span class="lv lv-easy">Easy</span></li><li>How do you stream an agent’s answer to a web UI? <span class="lv lv-medium">Medium</span></li><li>How would you design the REST endpoints for a chat agent with memory? <span class="lv lv-medium">Medium</span></li><li>How do you secure an API that exposes an AI agent? <span class="lv lv-medium">Medium</span></li><li>How do you test an AI application end to end? <span class="lv lv-medium">Medium</span></li><li>Design a full-stack assistant for a music store: UI, API and agent. <span class="lv lv-hard">Hard</span></li><li>Users say the AI app sometimes hangs. How do you debug it across UI, API and agent? <span class="lv lv-hard">Hard</span></li><li>Your AI app grows from 10 to 1,000 users. What changes? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=ai-apps">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Internal chat assistants for staff built with Streamlit</li><li>Agent back ends served as REST APIs with FastAPI</li><li>Streaming chat front ends connected to an agent service</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a> · <a href="../../roles/fde/">Forward-Deployed AI Engineer</a> · <a href="../../roles/aipm/">AI Product Manager</a> · <a href="../../roles/aiauto/">AI Consultant / Automation Specialist</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>Why it matters</h2>
+<p>An agent in a notebook helps one developer. To help a shop’s staff or its customers, it needs a user interface, a service that other programs can call, and the plumbing between them: validation, streaming, memory per conversation, security and clear errors. The message to remember is that the UI does not change the agent; it wraps it. Interviewers check whether you can build that wrapping in Python with tools such as Streamlit and FastAPI, and whether you know where it breaks.</p>
+<h2>Streamlit</h2>
+<p>Streamlit turns a Python script into a web app. Its central idea is the <strong>rerun model</strong>: every interaction runs the whole script again, top to bottom. Ordinary variables are therefore reset each time:</p>
+<ul><li><code>st.session_state</code>: one user’s values across reruns, such as chat history and the thread id.</li><li><code>@st.cache_resource</code>: one shared object for all users, such as a model or a built agent.</li><li><code>@st.cache_data</code>: cached results of data functions.</li></ul>
+<p>Worked example: a counter written as <code>count = 0</code> followed by <code>if st.button(&quot;Add&quot;): count += 1</code> shows 1 after every click, because each click reruns <code>count = 0</code>. Kept in <code>st.session_state</code>, three clicks show 1, 2, 3. A chat history in a plain list has the same bug; one in a module-level list is worse, because it is shared between all users.</p>
+<p>For chat: <code>st.chat_input</code> reads the new message, <code>st.chat_message</code> draws bubbles, <code>st.write_stream</code> shows streamed text and returns the full answer, and <code>st.status</code> shows live steps such as tool calls. Good AI interfaces show their work and fail visibly: plain-language errors with a retry, never a traceback.</p>
+<h2>FastAPI</h2>
+<p>FastAPI builds APIs from Python type hints. Pydantic models declare the request (for example a <code>question</code> of 1 to 2,000 characters and an optional <code>thread_id</code>) and the response. FastAPI validates every body before your function runs, returns <strong>422</strong> with field errors when it fails, serialises responses through the declared model (dropping undeclared fields) and generates documentation at <code>/docs</code>.</p>
+<table><tr><th>Code</th><th>Use</th></tr><tr><td>422</td><td>Body failed validation</td></tr><tr><td>400</td><td>Valid shape, rejected by a business rule</td></tr><tr><td>401 / 403</td><td>Not authenticated / not allowed</td></tr><tr><td>404</td><td>Unknown thread or resource</td></tr><tr><td>429</td><td>Rate limited, with Retry-After</td></tr><tr><td>500 / 503</td><td>Server error / unavailable</td></tr></table>
+<p>A REST design for a chat agent: <code>POST /v1/ask</code> with the question and thread id, a streaming variant, <code>GET</code> and <code>DELETE /v1/threads/{id}</code>, and <code>/health</code>. The server keeps each thread’s history, so clients send only the new question. Version the paths so breaking changes can go to <code>/v2</code> while <code>/v1</code> keeps working.</p>
+<p>Long work needs care. If the UI waits 30 s and the agent needs 40 s, the user sees a timeout, retries, and the server does the work twice. Stream progress, or use a background job that the client polls, and cancel work when the client disconnects. In <code>async</code> endpoints, never call blocking clients: they stall every request on the worker.</p>
+<h2>Streaming across the boundary</h2>
+<p>The API returns <code>text/event-stream</code>: events made of <code>data:</code> lines followed by a blank line, comments starting with <code>:</code>, and a final <code>data: [DONE]</code>. The client reads line by line and feeds the text to <code>st.write_stream</code>.</p>
+<p>Worked example: the stream <code>data: Invoice 98</code>, blank, <code>data:  was 3.96</code>, blank, <code>: keep-alive</code>, blank, <code>data: [DONE]</code> gives the events &quot;Invoice 98&quot; and &quot; was 3.96&quot;. Only one space after the colon is removed, so the text reads &quot;Invoice 98 was 3.96&quot;. Proxies that buffer turn a stream into one late burst; an error midway should send an error event, and the UI should mark the partial answer.</p>
+<h2>Security and limits</h2>
+<p>Authenticate with API keys or user tokens (stored hashed, rotated); authorise with scopes and by scoping every tool to the caller’s own data; restrict CORS to the front ends you own and never combine <code>*</code> with credentials; validate input sizes; keep keys out of logs.</p>
+<p>Each request spends money, so rate-limit per key. Worked example with a sliding window of 5 requests per 60 s: requests at 0, 10, 20, 30 and 40 s are allowed; one at 50 s gets 429 with Retry-After 0 + 60 − 50 = <strong>10 s</strong>; one at 65 s is allowed because the request from 0 s has left the window. Rejected requests are not recorded.</p>
+<h2>Connecting and testing</h2>
+<p>The full path is Streamlit → FastAPI → agent with tools, retrieval and per-thread memory. Each failure gets its own message: API down (connection refused), timeout, 422, 404, 429 and 500, the last with a reference id that matches the logs. Test each layer with the one below faked: the agent with a fake model, the API with <code>TestClient</code>, the UI with <code>AppTest</code>, then a few real round trips through Docker Compose.</p>
+<h2>Common mistakes</h2>
+<ul><li>Chat history in plain or global variables instead of <code>st.session_state</code> and server-side threads.</li><li>Reloading models on every rerun instead of <code>st.cache_resource</code>.</li><li>Provider keys in front-end code; open CORS with credentials; no per-key limits.</li><li>Timeouts that do not match between UI and server; blocking calls in async endpoints.</li><li>Buffered streams; partial answers shown as complete.</li><li>Tracebacks shown to users; no tests for failure paths.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>Why does a Streamlit counter in a plain variable never pass 1? <em>The script reruns and resets it on every click.</em></li><li>What status does FastAPI return for a body missing a required field? <em>422.</em></li><li>With 5 requests per 60 s at 0 to 40 s, when may the next one go? <em>At 60 s.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/ai-apps">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

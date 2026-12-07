@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-weight LLMs and running them locally: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="Hosted LLM APIs are convenient, but many teams cannot or should not send every piece of text to an outside service, and at high volume per-token fees add up…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/local-llms/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Open-weight LLMs and running them locally">
+<meta property="og:description" content="Hosted LLM APIs are convenient, but many teams cannot or should not send every piece of text to an outside service, and at high volume per-token fees add up…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/local-llms/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-local-llms.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open-weight LLMs and running them locally: Topic · Building GenAI and agent systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/local-llms";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Open-weight LLMs and running them locally","description":"Hosted LLM APIs are convenient, but many teams cannot or should not send every piece of text to an outside service, and at high volume per-token fees add up…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/local-llms/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · Building GenAI and agent systems</p>
+<h1>Open-weight LLMs and running them locally</h1>
+<p class="lead">Hosted LLM APIs are convenient, but many teams cannot or should not send every piece of text to an outside service, and at high volume per-token fees add up. Open-weight models, whose trained weights anyone can download, let a company run language models on its own laptops and servers. Doing that well is mostly arithmetic and evaluation: will it fit, how fast will it be, how much quality does quantisation cost, and does it pass our own tests? Interviewers want to see that you can do those sums and design around the weaknesses of smaller models.</p>
+<p><a class="btn primary big" href="../../#/topic/local-llms">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>The open-weight landscape <span class="muted small">· 8 steps</span></li><li>Comparing models <span class="muted small">· 8 steps</span></li><li>Memory arithmetic <span class="muted small">· 8 steps</span></li><li>Quantisation <span class="muted small">· 8 steps</span></li><li>Running models locally <span class="muted small">· 8 steps</span></li><li>A local model inside an agent <span class="muted small">· 8 steps</span></li><li>Local or hosted? <span class="muted small">· 8 steps</span></li><li>Interview drill: open and local models <span class="muted small">· 8 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is an open-weight model, and why would a company use one? <span class="lv lv-easy">Easy</span></li><li>What is quantisation, and what does it cost you? <span class="lv lv-easy">Easy</span></li><li>How would you run an LLM on your own machine? <span class="lv lv-easy">Easy</span></li><li>How would you compare open models for a specific use case? <span class="lv lv-medium">Medium</span></li><li>How do you estimate the memory needed to serve an LLM? <span class="lv lv-medium">Medium</span></li><li>What changes when an agent runs on a small local model instead of a large hosted one? <span class="lv lv-medium">Medium</span></li><li>How do you decide between a hosted LLM API and a self-hosted open model? <span class="lv lv-medium">Medium</span></li><li>Design a private assistant for a company’s sales database that runs entirely on its own servers. <span class="lv lv-hard">Hard</span></li><li>After switching to a 4-bit version of your model, answer quality drops on some tasks. How do you investigate? <span class="lv lv-hard">Hard</span></li><li>You need to serve 50 concurrent staff users from one GPU. How do you plan it? <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=local-llms">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Assistants for confidential documents that must stay on company servers</li><li>Offline coding and writing helpers on laptops</li><li>Cheap high-volume classification with a small self-hosted model</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/genai/">GenAI / LLM Engineer</a> · <a href="../../roles/agent/">AI Agent Engineer</a></p>
+
+<h2>Calculators</h2><p><a href="../../tools/gpu/">GPU memory for an LLM</a> · <a href="../../tools/quant/">Quantisation: size and speed</a></p>
+<h2>Summary</h2><article class="lesson"><h2>Why it matters</h2>
+<p>Hosted LLM APIs are convenient, but many teams cannot or should not send every piece of text to an outside service, and at high volume per-token fees add up. Open-weight models, whose trained weights anyone can download, let a company run language models on its own laptops and servers. Doing that well is mostly arithmetic and evaluation: will it fit, how fast will it be, how much quality does quantisation cost, and does it pass our own tests? Interviewers want to see that you can do those sums and design around the weaknesses of smaller models.</p>
+<h2>The landscape</h2>
+<p><strong>Open weights</strong> are not the same as open source or unrestricted use: the training data may be private, and licences range from permissive to non-commercial or conditional. Models come in size classes: about 1 to 3B parameters for on-device features, 7 to 14B for laptops and single-GPU servers, 30 to 70B and more for harder server-side work. <strong>Instruct</strong> versions are tuned to follow requests; <strong>base</strong> versions are raw pretrained models for fine-tuning. <strong>Mixture-of-experts</strong> models keep all experts in memory but use only a few per token.</p>
+<p>Choose by constraints first (licence, size, language, context length), then by <strong>your own evaluation</strong>. Public benchmarks are a filter: questions may have leaked into training data and the tasks rarely match yours. Compare the quantised builds you would deploy, with identical prompts, templates and sampling, on the target hardware.</p>
+<h2>Memory arithmetic</h2>
+<p>Weights take <strong>parameters × bytes per weight</strong>: an 8B model is 16 GB in 16-bit, 8 GB in 8-bit and about 4 GB in 4-bit, plus a little for scales. A 70B model needs about 35 GB even at 4 bits.</p>
+<p>The <strong>KV cache</strong> grows with context and users: <code>2 × layers × kv_heads × head_dim × bytes</code> per token.</p>
+<p>Worked example: 32 layers, 8 KV heads, head dimension 128, 16-bit values:</p>
+<table><tr><th>Step</th><th>Result</th></tr><tr><td>Per token</td><td>2 × 32 × 8 × 128 × 2 = 131,072 bytes = 128 KB</td></tr><tr><td>One 8,192-token conversation</td><td>1 GB</td></tr><tr><td>Weights at 4 bits</td><td>about 4.5 GB</td></tr><tr><td>Four users at 8K, plus 1 GB overhead</td><td>4.5 + 4 + 1 = 9.5 GB</td></tr></table>
+<p>That fits a 12 GB card but not an 8 GB one; capping context at 4K halves the cache.</p>
+<h2>Quantisation</h2>
+<p>Each weight becomes a small integer times a shared scale. For symmetric 4-bit, qmax is 7, the block’s scale is max|w| / 7, and q = round(w / scale), clipped to ±7. The error is at most half a step. Formats such as GGUF give every small block its own scale, so an outlier only coarsens its own block.</p>
+<p>Worked example: block [0.70, −0.30, 0.10, 0.00] has scale 0.1 and becomes [7, −3, 1, 0], exact on the way back. Block [7.0, 0.5, −3.5, 1.0] has scale 1.0 and becomes [7, 0, −4, 1]. With one shared scale of 1.0, the first block would collapse to [1, 0, 0, 0]. Quality usually drops a little at 4 bits for 7B-plus models, more for small ones and on arithmetic, code and long contexts; measure it, and remember that a larger model at 4 bits often beats a smaller one at 8.</p>
+<h2>Running locally</h2>
+<p><strong>Ollama</strong> downloads and serves a model behind a local API in one command; <strong>llama.cpp</strong> runs GGUF files on CPU, GPU or both; inference servers such as <strong>vLLM</strong> add continuous batching and paged KV memory for many concurrent users. Many expose an API compatible with common chat clients, so switching between hosted and local is a change of base URL. Set the chat template, context length and sampling explicitly: different runtimes have different defaults.</p>
+<p>Single-user speed is bound by memory bandwidth, since each token reads all the weights: tokens per second ≈ bandwidth / model size. A 4.5 GB model gives at most about 13 tokens per second on 60 GB/s laptop memory and about 222 on a 1,000 GB/s GPU.</p>
+<h2>Local models in agents</h2>
+<p>Small models follow formats and choose tools less reliably, and errors compound: 0.85 per step over 5 steps is 44% task success. Give them fewer, clearer tools, short prompts, validation with retries, constrained decoding, step limits and, where the steps are known, a fixed workflow. In one example the same 8B model went from 44% to 86% by moving to a 3-step workflow with validation.</p>
+<h2>Local or hosted</h2>
+<p>Decide on data rules, measured quality, cost and operations. Break-even volume is fixed monthly cost divided by hosted cost per request: 600 / 0.0004 = 1.5 million requests a month, before counting engineering time. Hybrid routing, local for most traffic and a larger model or a person for hard cases, is common.</p>
+<h2>Common mistakes</h2>
+<ul><li>Treating &quot;open weights&quot; as &quot;any use allowed&quot; without reading the licence.</li><li>Choosing from a leaderboard instead of your own evaluation.</li><li>Sizing memory for the weights and forgetting the KV cache per user.</li><li>Comparing a 16-bit build with a 4-bit build of another model.</li><li>A wrong chat template in the runtime, so the system prompt is ignored.</li><li>Giving a small model many overlapping tools and long free-form plans.</li><li>Forgetting engineering time in the cost comparison.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>How much do a 70B model’s weights take at 4 bits? <em>About 35 GB.</em></li><li>Why does a separate scale per block help? <em>An outlier only coarsens its own block.</em></li><li>What bounds single-user speed? <em>Memory bandwidth divided by model size.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/local-llms">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

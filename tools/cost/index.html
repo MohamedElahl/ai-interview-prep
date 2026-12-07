@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM cost and throughput calculator | AI Interview Prep</title>
+<meta name="description" content="Monthly bill, response time and rate limits for an LLM feature. Free calculator with the formulas explained and what to say in an interview.">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/tools/cost/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="LLM cost and throughput">
+<meta property="og:description" content="Monthly bill, response time and rate limits for an LLM feature. Free calculator with the formulas explained and what to say in an interview.">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/tools/cost/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/tool-cost.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LLM cost and throughput: AI engineering calculator">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/tools/cost";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">AI engineering calculator</p>
+<h1>LLM cost and throughput</h1>
+<p class="lead">Monthly bill, response time and rate limits for an LLM feature.</p>
+<p><a class="btn primary big" href="../../#/tools/cost">Open the calculator</a></p>
+<h2>What you enter</h2><p>Requests per day · Input tokens per request · Output tokens per request · Input price · Output price · Peak requests per minute · Output speed · Time to first token · Your tokens-per-minute limit</p>
+<h2>How it is worked out</h2><article class="lesson"><ul><li><strong>Cost per request</strong> = input tokens × input price + output tokens × output price, with prices per million tokens. The defaults are example prices: check your provider&#39;s pricing page.</li><li><strong>Response time</strong> ≈ time to first token + output tokens ÷ output speed. Long answers dominate it, which is why streaming makes apps feel faster.</li><li><strong>Rate limits</strong> are often set in tokens per minute (TPM) as well as requests. Peak TPM = peak requests per minute × tokens per request.</li><li>Cost levers: shorter prompts, prompt caching, a smaller model for easy requests (routing), and limits on output length.</li></ul></article>
+<h2>Say it in an interview</h2><p>I estimate cost per request from token counts, multiply by traffic, then cut it with caching, prompt trimming and routing easy requests to a smaller model. I size for peak tokens per minute, not the daily average.</p>
+<h2>Learn more</h2><ul><li><a href="../../topics/llm-ops/">LLM systems in production: deployment, monitoring and cost</a></li><li><a href="../../topics/llm-apis/">Calling LLM APIs: requests, JSON, streaming and retries</a></li><li><a href="../../topics/cloud-ai-choice/">Choosing a cloud AI platform: equivalents, trade-offs and cost</a></li></ul>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>

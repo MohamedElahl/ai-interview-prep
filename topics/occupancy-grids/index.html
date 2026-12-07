@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Occupancy grids and free-space mapping: lessons and interview questions | AI Interview…</title>
+<meta name="description" content="Parking, robotics and drone roles ask how you build a map of free and occupied space from noisy sensors: the Bayes update in log-odds, the inverse sensor…">
+<link rel="canonical" href="https://mohamedelahl.github.io/ai-interview-prep/topics/occupancy-grids/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Interview Prep">
+<meta property="og:title" content="Occupancy grids and free-space mapping">
+<meta property="og:description" content="Parking, robotics and drone roles ask how you build a map of free and occupied space from noisy sensors: the Bayes update in log-odds, the inverse sensor…">
+<meta property="og:url" content="https://mohamedelahl.github.io/ai-interview-prep/topics/occupancy-grids/">
+<meta property="og:image" content="https://mohamedelahl.github.io/ai-interview-prep/og/topic-occupancy-grids.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Occupancy grids and free-space mapping: Topic · 3D perception and open-vocabulary vision">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M9 22l5-12h4l5 12h-3.2l-1-2.6h-5.6l-1 2.6z M14.2 16.8h3.6L16 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../css/style.css?v=d594f56185">
+<script>try{var t=JSON.parse(localStorage.getItem('aiprep.v1')||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>/* Share links (?s=1) go straight to the interactive page, keeping any calculator or code values. */
+(function(){var q=new URLSearchParams(location.search);if(!q.has('s'))return;q.delete('s');var h="#/topic/occupancy-grids";var r=q.toString();location.replace('../../'+h+(r?(h.indexOf('?')<0?'?':'&')+r:''));})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Occupancy grids and free-space mapping","description":"Parking, robotics and drone roles ask how you build a map of free and occupied space from noisy sensors: the Bayes update in log-odds, the inverse sensor…","url":"https://mohamedelahl.github.io/ai-interview-prep/topics/occupancy-grids/","learningResourceType":"Lesson","isAccessibleForFree":true,"inLanguage":"en"}</script>
+</head>
+<body class="static">
+<header class="top"><a class="brand" href="../../">AI Interview Prep</a>
+<nav class="static-nav"><a href="../../topics/">Topics</a><a href="../../roles/">Job roadmaps</a><a href="../../tools/">Calculators</a><a href="../../playground/">Playground</a></nav></header>
+<main id="app">
+<p class="muted small">Topic · 3D perception and open-vocabulary vision</p>
+<h1>Occupancy grids and free-space mapping</h1>
+<p class="lead">Parking, robotics and drone roles ask how you build a map of free and occupied space from noisy sensors: the Bayes update in log-odds, the inverse sensor model, ray casting, moving objects and how the grid feeds a planner.</p>
+<p><a class="btn primary big" href="../../#/topic/occupancy-grids">Start the interactive lessons</a></p>
+<div class="stats"><div class="stat"><b>8</b><span class="muted small">lessons</span></div><div class="stat"><b>30</b><span class="muted small">quiz questions</span></div><div class="stat"><b>2</b><span class="muted small">coding tasks</span></div><div class="stat"><b>10</b><span class="muted small">interview questions</span></div></div>
+<h2>Lessons, from beginner to expert</h2><ol><li>Space as a grid <span class="muted small">· 8 steps</span></li><li>Log-odds and Bayes <span class="muted small">· 8 steps</span></li><li>Casting rays <span class="muted small">· 8 steps</span></li><li>Dynamic worlds and fusion <span class="muted small">· 7 steps</span></li><li>Occupancy for planning and 3D <span class="muted small">· 7 steps</span></li><li>Common mistakes and debugging <span class="muted small">· 7 steps</span></li><li>Case study: automated parking <span class="muted small">· 7 steps</span></li><li>Interview drill: occupancy grids <span class="muted small">· 7 steps</span></li></ol>
+<h2>Interview questions you will practise</h2><ul><li>What is an occupancy grid? <span class="lv lv-easy">Easy</span></li><li>Explain the log-odds update for occupancy grids. <span class="lv lv-easy">Easy</span></li><li>What is an inverse sensor model, and what does it look like for a LiDAR beam? <span class="lv lv-easy">Easy</span></li><li>How do you handle moving objects in an occupancy grid? <span class="lv lv-medium">Medium</span></li><li>How do you choose the resolution and size of an occupancy grid? <span class="lv lv-medium">Medium</span></li><li>How would you fuse ultrasonic, radar and LiDAR into one occupancy grid? <span class="lv lv-medium">Medium</span></li><li>Compare occupancy grids with 3D object detection for driving. <span class="lv lv-medium">Medium</span></li><li>Your parking system’s occupancy grid shows obstacles that are not there. How do you debug it? <span class="lv lv-hard">Hard</span></li><li>How do learned 3D semantic occupancy networks work, and how would you evaluate one? <span class="lv lv-hard">Hard</span></li><li>Design the free-space perception for an automated parking feature with cameras and ultrasonic sensors. <span class="lv lv-hard">Hard</span></li></ul>
+<p><a href="../../#/interview?topic=occupancy-grids">Practise them out loud in a voice mock interview</a></p>
+<h2>Where this is used</h2><ul><li>Free-space and parking maps in driver assistance</li><li>Navigation of warehouse and service robots</li><li>Drone obstacle avoidance</li></ul>
+<h2>Jobs that need it</h2><p><a href="../../roles/auto/">Perception / ADAS Engineer</a></p>
+
+
+<h2>Summary</h2><article class="lesson"><h2>What interviewers check</h2>
+<p>Parking, robotics and drone roles ask how you build a map of free and occupied space from noisy sensors: the Bayes update in log-odds, the inverse sensor model, ray casting, moving objects and how the grid feeds a planner.</p>
+<h2>The idea</h2>
+<p>An <strong>occupancy grid</strong> splits space into cells and stores for each the probability that it is occupied. It needs no object classes: a car, a kerb and a fallen branch are all occupied cells. Three states matter: <strong>occupied</strong>, <strong>free</strong> and <strong>unknown</strong>. Unknown is not free: a planner should avoid driving into space nobody has seen.</p>
+<p>Memory grows fast: 20 m by 20 m at 0.1 m is 40,000 cells; halving the cell size quadruples a 2D grid and multiplies a 3D grid by eight.</p>
+<h2>Log-odds updates</h2>
+<p>Store <code>l = log(p / (1 − p))</code>. A Bayesian update multiplies odds, so in log-odds it <strong>adds</strong>: <code>l_new = l_old + l_measurement − l_prior</code>, and with a 0.5 prior the prior term is 0. Read back with <code>p = 1 − 1 / (1 + exp(l))</code>.</p>
+<p>Worked example with hit +0.85, miss −0.4, clamp [−2, 3.5]:</p>
+<table><tr><th>Scan</th><th>Event</th><th>Log-odds</th><th>Probability</th></tr><tr><td>start</td><td></td><td>0</td><td>0.50</td></tr><tr><td>1</td><td>hit</td><td>0.85</td><td>0.70</td></tr><tr><td>2</td><td>hit</td><td>1.70</td><td>0.85</td></tr><tr><td>3</td><td>miss</td><td>1.30</td><td>0.79</td></tr></table>
+<p><strong>Clamping</strong> keeps the map changeable: from 3.5, nine misses bring a cell below zero when a parked car leaves.</p>
+<h2>Inverse sensor model and ray casting</h2>
+<p>One beam gives evidence for many cells: the cells it passed through are probably <strong>free</strong>, the hit cell is probably <strong>occupied</strong>, and cells behind the hit get <strong>no update</strong>. Bresenham’s algorithm lists the cells: from (0, 0) to (4, 2) it gives (0, 0), (1, 1), (2, 1), (3, 2), (4, 2). A beam with no return marks cells free up to a trusted range and nothing occupied.</p>
+<p>Each sensor needs its own model: thin, strong evidence for LiDAR; wide, weak arcs for ultrasonic; smeared, moderate evidence for radar, which also produces multipath ghosts.</p>
+<h2>Fusion and moving objects</h2>
+<p>Independent sensors combine by <strong>adding log-odds</strong>. Example: LiDAR p = 0.8 (log 4 ≈ 1.39) and radar p = 0.6 (log 1.5 ≈ 0.41) give 1.79, so p ≈ 0.86, or in odds 4 × 1.5 = 6 to 1. Evidence that is not independent, such as the same reflection twice, is overcounted.</p>
+<p>A static grid leaves trails behind moving objects. Remedies: clamping and slow decay, masking tracked objects out of the static map, or <strong>dynamic grids</strong> that estimate velocity per cell. Everything depends on an accurate vehicle <strong>pose</strong>; pose errors blur and double obstacles.</p>
+<h2>From grid to planner and to 3D</h2>
+<p>A <strong>costmap</strong> inflates obstacles by the robot radius plus a margin so the planner can treat the robot as a point; unknown cells get a high cost. In 3D, dense voxel arrays explode (a 100 m cube at 0.1 m is a billion voxels), so <strong>octrees</strong> or hashed voxels store only observed space. Learned <strong>semantic occupancy networks</strong> predict occupancy and class per voxel from cameras, scored with per-class voxel IoU and mIoU.</p>
+<p>Grids complement detectors: detection and tracking give classes and velocities for prediction; the grid catches any geometry, including objects no detector was trained on.</p>
+<h2>Common mistakes</h2>
+<ul><li><code>[x, y]</code> and <code>[y, x]</code> indexing mixed, so the map is mirrored.</li><li>Truncation instead of floor for cell indices.</li><li>Misses as strong as hits, so thin poles vanish: in a 0.25 m cell, 2 hits and 12 misses per scan add −3.1.</li><li>No clamp, so old obstacles never fade.</li><li>Unknown treated as free.</li></ul>
+<h2>Check yourself</h2>
+<ul><li>What is the log-odds of 0.5? <em>Zero.</em></li><li>What do cells behind a hit receive? <em>Nothing; they are hidden.</em></li><li>Two independent sensors each say 0.75. Fused? <em>Odds 3 × 3 = 9, so 0.9.</em></li></ul></article>
+<p><a class="btn primary big" href="../../#/topic/occupancy-grids">Start the interactive lessons</a></p>
+</main>
+<footer class="static-foot"><p class="small muted">AI Interview Prep: free interview preparation for AI jobs, from zero to interview level. Progress stays in your browser; no account needed. <a href="../../">Open the app</a> · <a href="../../topics/">All topics</a> · <a href="https://github.com/MohamedElahl/ai-interview-prep/issues">Report a problem</a></p></footer>
+</body>
+</html>
